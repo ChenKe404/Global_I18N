@@ -1,0 +1,13 @@
+{
+  "version": "0.2.1",
+  "defaults": {},
+  "configurations": [
+    {
+        "type": "dll",
+        "exe": "${workspaceRoot}\\out\\debug\\ConflictGlobal.exe",
+        "project": "CMakeLists.txt",
+        "projectTarget": "Global.dll (I:\\Global_I18N\\out\\debug\\Global.dll)",
+        "name": "Global.dll (I:\\Global_I18N\\out\\debug\\Global.dll)"
+    }
+  ]
+}
