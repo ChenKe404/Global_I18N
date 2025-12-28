@@ -1,0 +1,47 @@
+﻿{
+    "configurations": [
+        {
+            "name": "x86-Debug",
+            "generator": "Ninja",
+            "configurationType": "Debug",
+            "buildRoot": "${projectDir}\\out\\build\\${name}",
+            "installRoot": "${projectDir}\\out\\install\\${name}",
+            "cmakeCommandArgs": "",
+            "buildCommandArgs": "",
+            "ctestCommandArgs": "",
+            "inheritEnvironments": [ "msvc_x86" ],
+            "variables": [
+                {
+                    "name": "CMAKE_PREFIX_PATH",
+                    "value": "D:\\Develop\\debug\\x86",
+                    "type": "STRING"
+                },
+                {
+                    "name": "BINK_DIR",
+                    "value": "D:\\Develop\\radsdk",
+                    "type": "PATH"
+                },
+                {
+                    "name": "DX9_DIR",
+                    "value": "D:\\Develop\\Microsoft DirectX SDK (June 2010)",
+                    "type": "PATH"
+                },
+                {
+                    "name": "ZLIB_BUILD_EXAMPLES",
+                    "value": "OFF",
+                    "type": "BOOL"
+                },
+                {
+                    "name": "ZLIB_BUILD_TESTING",
+                    "value": "OFF",
+                    "type": "BOOL"
+                },
+                {
+                    "name": "ZLIB_BUILD_SHARED",
+                    "value": "OFF",
+                    "type": "BOOL"
+                }
+            ]
+        }
+    ]
+}
