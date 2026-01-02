@@ -32,16 +32,16 @@ if("${DX9_DIR}" STREQUAL "")
     message(FATAL_ERROR ">> Please set \"DX9_DIR\" as DirectX9 sdk(Jun10)'s root directory! <<")
 endif()
 
-#add_subdirectory(3rd/zlib)
-#add_subdirectory(3rd/ckfont)
-#add_subdirectory(3rd/cktext)
+add_subdirectory(3rd/zlib)
+add_subdirectory(3rd/ckfont)
+add_subdirectory(3rd/cktext)
 add_subdirectory(3rd/hack)
 
-#include(cmake/minizip.cmake)
+include(cmake/minizip.cmake)
 
 add_definitions(
   -DAUTHOR_URL="https://space.bilibili.com/269891505"
-  -DCODE_URL="https://github.com/ChenKe404/Vietnam_I18N"
+  -DCODE_URL="https://github.com/ChenKe404/Global_I18N"
 )
 
 file(GLOB_RECURSE SOURCE
@@ -60,7 +60,9 @@ target_include_directories(DLL PRIVATE src 3rd
 target_link_directories(DLL PUBLIC ${DX9_DIR}/lib/x86)
 target_link_libraries(DLL PRIVATE 
     d3d9 d3dx9 dxguid
-    hack
+    ckfont cktext hack
+    zlibstatic
+    minizip
 )
 target_precompile_headers(DLL PRIVATE src/pch.h)
 set_target_properties(DLL PROPERTIES OUTPUT_NAME "Global")
