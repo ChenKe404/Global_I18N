@@ -1,9 +1,42 @@
-#include <hack/patch.h>
+ï»¿#include <hack/patch.h>
 #include <hack/hook.h>
 #include <game/texture/TexturePage.h>
 
+struct Fetch
+{
+    const wchar_t* Fetch_Message(int rid) {
+        // WARNING: ç›¸åŒridåœ¨æ¯ä¸€å—å¯¹åº”çš„å­—ç¬¦ä¸²å¯èƒ½ä¸åŒ
+        auto str = H_Fetch_Message(this, rid);
+        if (wcscmp(str, L"LOAD PROFILE") == 0)
+            return L"åŠ è½½æ¡£æ¡ˆ";
+
+        return str;
+        /*
+        auto str = H_patch_Fetch_Message(this, rid);
+        auto grp = g_text.get();
+        if (!grp) return str;
+
+        std::lock_guard<std::mutex> lck(g_mtx);
+        auto it = g_cache.find(str);
+        if (it != g_cache.end())
+            return it->second.c_str();
+
+        std::string u8;
+        wide_to_u8(str, u8);
+        auto trs = grp->u8(u8.c_str());
+        if (!trs) return str;
+        auto& loc = g_cache[str];
+        u8_to_wide(trs, loc);
+
+        return loc.c_str();
+        */
+    }
+    DEF_HOOKMEM(0x00686A10, &Fetch::Fetch_Message, false, H_Fetch_Message)
+};
+
+
 struct CTextRender {
-    // µØÃæµÀ¾ßµÈÃû³ÆÓÃµ½
+    // åœ°é¢é“å…·ç­‰åç§°ç”¨åˆ°
     void CTextRender::DrawStringW(wchar_t* lpString, int a3, int a4, int a5) {
         H_DrawStringW(this, lpString, a3, a4, a5);
     }
@@ -26,7 +59,7 @@ struct CTextRender {
 	//DEF_HOOKMEM(0x0054554E, &CTextRender::AddTexture, false, H_AddTexture)
 };
 
-// ²Ëµ¥ÎÄ±¾µÈ, »áÓĞÎÄ±¾´Ó×óµ½ÓÒÉÁË¸³öÏÖµÄĞ§¹û
+// èœå•æ–‡æœ¬ç­‰, ä¼šæœ‰æ–‡æœ¬ä»å·¦åˆ°å³é—ªçƒå‡ºç°çš„æ•ˆæœ
 NAKED_FUNC_NOINLINE
 void DrawStringW(
     wchar_t* lpString,
@@ -41,7 +74,7 @@ void DrawStringW(
         //pop     edi
         //pop     ebx
         //pop     esi
-        leave  // »Ö¸´µ÷ÓÃÕßÕ»Ö¡
+        leave  // æ¢å¤è°ƒç”¨è€…æ ˆå¸§
         retn 34h
     }
 }
@@ -49,6 +82,9 @@ DEF_HOOK(0x00413E3E, DrawStringW, false, H_DrawStringW);
 
 void patch_text() {
     using namespace ck;
+    Fetch::H_Fetch_Message.hook();
+
+
     //CTextRender::H_DrawStringW.hook();
     //CTextRender::H_DrawStringA.hook();
     //H_DrawStringW.hook();

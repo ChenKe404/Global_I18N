@@ -15,19 +15,19 @@ struct CKrnData
 	int nColorDepth;
 	int field_14;
 	int field_18;
-	int nX;
-	int field_20;
+	int nLineHeight;
+	int nY;
 	int field_24;
 	int nSpcaing;
 	int field_2C;
 	uint16_t** CharIdTable;
 	__int16 nRow;
-	__int16 iEnd;
+	__int16 chMax;
 	__int16 field_38;
 	int field_3C;
 	int field_40;
-	int field_44;
-	int field_48;
+	char* field_44; // char[10]
+	char* field_48;	// char[3072]
 	int bValid;
 	int nColorOld;
 	int bColorFlag;

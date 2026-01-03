@@ -1,4 +1,4 @@
-#include <game/global.h>
+Ôªø#include <game/global.h>
 #include <game/render/TextRender.h>
 #include <hack/patch.h>
 #include "font.h"
@@ -23,7 +23,7 @@ struct Re_TextRender : public CTextRender
 		if (!_fnt)
 			return H_GetScaleCharWidth(this, c);
 		auto& ch = _fnt->c(c);
-		return ch.xadvance * rdr->fScaleH;
+		return ch.xadvance * rdr->fScaleH + krn.nSpcaing;
 	}
 	DEF_HOOKMEM(0x00536946, &Re_TextRender::GetScaleCharWidth, false, H_GetScaleCharWidth);
 
@@ -41,14 +41,14 @@ struct Re_TextRender : public CTextRender
 	}
 	DEF_HOOKMEM(0x00536443, &Re_TextRender::GetTextHeight, false, H_GetTextHeight);
 
-	BOOL LoadKrn(const char*) {
-		// Ω˚”√LoadKrn, ∑Ò‘Ú”Œœ∑ª· π”√¥”.krn∂¡»°µΩµƒ‘≠ º◊÷ÃÂ◊÷∑˚ÀÆ∆Ω∆´“∆(kerning)
-		// µº÷¬◊÷∑˚≤ºæ÷≤ª’˝»∑
+	BOOL LoadKrn(const char* lpName) {
+		// Á¶ÅÁî®LoadKrn, Âê¶ÂàôÊ∏∏Êàè‰ºö‰ΩøÁî®‰ªé.krnËØªÂèñÂà∞ÁöÑÂéüÂßãÂ≠ó‰ΩìÂ≠óÁ¨¶Ê∞¥Âπ≥ÂÅèÁßª(kerning)
+		// ÂØºËá¥Â≠óÁ¨¶Â∏ÉÂ±Ä‰∏çÊ≠£Á°Æ
 		return false;
 	}
 	DEF_HOOKMEM(0x005364DA, &Re_TextRender::LoadKrn, false, H_LoadKrn);
 
-	int Bind(CSpriteRender* render, int chStart, int chEnd, int nCharWidth, int nSpacing, int bIsHiFont) {
+	int Bind(CSpriteRender* render, int chStart, int chEnd, int nDefaultWidth, int nSpacing, int bIsHiFont) {
 		_fnt = nullptr;
 		if (render == g_srdr_font_s)
 			_fnt = g_srdr_font_s->_fnt;
@@ -63,10 +63,17 @@ struct Re_TextRender : public CTextRender
 		else if (render == g_srdr_font_l)
 			_fnt = g_srdr_font_l->_fnt;
 
-		if (_fnt)
-			nSpacing = _fnt->header().spacingX;
-
-		return H_Bind(this, render, chStart, chEnd, nCharWidth, nSpacing, bIsHiFont);
+		auto ret = H_Bind(this, render, chStart, chEnd, nDefaultWidth, nSpacing, bIsHiFont);
+		if (_fnt) {
+			auto& hdr = _fnt->header();
+			krn.nSpcaing = hdr.spacingX;
+			krn.nDefaultWidth = hdr.maxWidth * 0.5;
+			krn.nLineHeight = hdr.lineHeight + hdr.padding[1] + hdr.padding[3];
+		}
+		//krn.field_18 = 0;
+		//krn.nY = 0;
+		//krn.field_24 = 0;
+		return ret;
 	}
 	DEF_HOOKMEM(0x00536728, &Re_TextRender::Bind, false, H_Bind);
 
@@ -92,7 +99,7 @@ void patch_text_render() {
 	Re_TextRender::H_Bind.hook();
 	//Re_TextRender::H_DrawStringW.hook();
 
-	//  π”Œœ∑¥¥Ω®Re_TextRender∂‘œÛ
+	// ‰ΩøÊ∏∏ÊàèÂàõÂª∫Re_TextRenderÂØπË±°
 	write_op(0x0059AAC6, patch_DoAllocate, OP_CALL);
 	write_op(0x0059AB57, patch_DoAllocate, OP_CALL);
 }

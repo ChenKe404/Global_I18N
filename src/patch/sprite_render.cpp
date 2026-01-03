@@ -40,17 +40,17 @@ BOOL Re_CSpriteRender::Load(const char* lpName, int nFlag, int a4, int a5, int a
 		g_srdr_font_s = this;
 	}
 	else if (equal(lpName, "FONT_M")) {
-		name = "font_m";
+		name = "font_s";
 		_fnt = &g_font_m;
 		g_srdr_font_m = this;
 	}
 	else if (equal(lpName, "FONT_L")) {
 		_fnt = &g_font_l;
-		name = "font_l";
+		name = "font_s";
 		g_srdr_font_l = this;
 	}
 	else {
-		name = "font_m";
+		name = "font_s";
 		_fnt = &g_font_m;
 		g_srdr_font_m = this;
 	}
@@ -87,7 +87,9 @@ BOOL Re_CSpriteRender::Load(const char* lpName, int nFlag, int a4, int a5, int a
 		it.nWidth = c.width;
 		it.nHeight = c.height;
 		it.nXofs = 0;
-		it.nYofs = -(hdr.lineHeight - hdr.padding[1] - hdr.padding[3]) + c.yoffset;
+		//it.nYofs = -(hdr.lineHeight - hdr.padding[1] - hdr.padding[3]) + c.yoffset;
+		//it.nYofs = -(hdr.lineHeight + hdr.padding[1] + hdr.padding[3] + c.yoffset);
+		it.nYofs = -hdr.lineHeight - hdr.padding[1];// -c.xoffset;
 
 		memcpy(tmp, (void*)&c.code, 4);
 		tmp[4] = 0;
