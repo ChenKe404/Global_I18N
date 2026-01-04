@@ -80,9 +80,46 @@ void DrawStringW(
 }
 DEF_HOOK(0x00413E3E, DrawStringW, false, H_DrawStringW);
 
+/*
+std::mutex g_mtx;
+ck::HookItPtr H_CreateBuffer;
+ck::HookItPtr H_Play;
+
+HRESULT WINAPI patch_Play(LPDIRECTSOUNDBUFFER that, DWORD dwReserved1, DWORD dwPriority, DWORD dwFlags) {
+    std::lock_guard<std::mutex> lock(g_mtx);
+    H_Play->unhook();
+    auto hr = that->Play(dwReserved1, dwPriority, dwFlags);
+    H_Play->hook();
+    return hr;
+}
+
+HRESULT WINAPI patch_CreateSoundBuffer(LPDIRECTSOUND8 that, __in LPCDSBUFFERDESC pcDSBufferDesc, __out LPDIRECTSOUNDBUFFER* ppDSBuffer, __null LPUNKNOWN pUnkOuter) {
+    H_CreateBuffer->unhook();
+    auto hr = that->CreateSoundBuffer(pcDSBufferDesc, ppDSBuffer, pUnkOuter);
+    if (ppDSBuffer && *ppDSBuffer) {
+        std::lock_guard<std::mutex> lock(g_mtx);
+        H_Play = ck::make_hook(*ppDSBuffer, 13, patch_Play);
+        H_Play->hook();
+    }
+    return hr;
+}
+
+HRESULT WINAPI patch_DirectSoundCreate8(__in_opt LPCGUID pcGuidDevice, __deref_out LPDIRECTSOUND8* ppDS8, __null LPUNKNOWN pUnkOuter);
+DEF_HOOK(0x006B9480, patch_DirectSoundCreate8, false, H_DirectSoundCreate8);
+HRESULT WINAPI patch_DirectSoundCreate8(__in_opt LPCGUID pcGuidDevice, __deref_out LPDIRECTSOUND8* ppDS8, __null LPUNKNOWN pUnkOuter) {
+    auto hr = H_DirectSoundCreate8(pcGuidDevice, ppDS8, pUnkOuter);
+    if (ppDS8 && *ppDS8) {
+        H_CreateBuffer = ck::make_hook(*ppDS8, 4, patch_CreateSoundBuffer);
+        H_CreateBuffer->hook();
+    }
+
+    return hr;
+}
+*/
+
 void patch_text() {
     using namespace ck;
-    Fetch::H_Fetch_Message.hook();
+    //Fetch::H_Fetch_Message.hook();
 
 
     //CTextRender::H_DrawStringW.hook();

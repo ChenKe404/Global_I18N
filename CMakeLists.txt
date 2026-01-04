@@ -51,7 +51,7 @@ add_definitions(-DOUTPUT_MANGLED_NAMES -DNOMINMAX)
 add_definitions(-DPROJECT_VERSION="${PROJECT_VERSION}")
 add_library(DLL SHARED ${SOURCE} 
     src/resource.rc
-)
+ "src/game/file/FileSch.h")
 target_include_directories(DLL PRIVATE src 3rd
     ${BINK_DIR}
     ${DX9_DIR}/include
@@ -59,7 +59,7 @@ target_include_directories(DLL PRIVATE src 3rd
 )
 target_link_directories(DLL PUBLIC ${DX9_DIR}/lib/x86)
 target_link_libraries(DLL PRIVATE 
-    d3d9 d3dx9 dxguid
+    d3d9 d3dx9 dxguid dsound
     ckfont cktext hack
     zlibstatic
     minizip
