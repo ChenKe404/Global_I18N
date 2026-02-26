@@ -12,6 +12,7 @@ extern std::mutex g_mtx_bink;
 extern std::map<uint32_t, AudioState> g_audio_states;
 extern std::map<uint32_t, BinkState> g_bink_states;
 CSubtitleDrawer g_sub_dwr;
+CFontDrawer g_font_dwr;
 CFont g_font_sub;
 SMAA* smaa = nullptr;
 FPSLimiter limiter(60);
@@ -176,53 +177,7 @@ static void custom_draw() {
 			}
 		}
 		g_sub_dwr.end(FL::FL_BKG);
-
-
-		// 次要声音字幕
-		/*
-		{
-			static std::map<std::wstring, DWORD> map;
-			g_font_dwr.setFont(&g_font_12r);
-			RECT rc{ 10,10, 0, 0 };
-			rc.right = (200 * rh) - 10;
-			rc.bottom = (100 * rv) - 10;
-			g_sub_dwr.setRect(rc);
-			g_sub_dwr.setAlign(ck::FontDrawer::AL_LEFT | ck::FontDrawer::AL_TOP);
-			const DWORD now = GetTickCount();
-			for (auto& st : secondary)
-			{
-				if (!st->sub.fetch(st->progress, g_str))
-					continue;
-				for (auto& it : g_str)
-					map[*it] = now;	// 刷新时间
-			}
-			constexpr auto timeout = 5000;
-			// 按开始时间排序的
-			std::vector<std::pair<DWORD, const std::wstring*>> sorted;
-			auto iter = map.begin();
-			while (iter != map.end())
-			{
-				if ((now - iter->second) > timeout)	// 超时删除
-					iter = map.erase(iter);
-				else
-				{
-					sorted.push_back({ iter->second,&iter->first });
-					++iter;
-				}
-			}
-			// 按时间顺序排序
-			std::sort(sorted.begin(), sorted.end(), [](auto& a, auto& b) { return a.first < b.first; });
-			g_sub_dwr.begin();
-			for (auto& it : sorted)
-			{
-				auto opacoity = 1 - float(now - it.first) / timeout;	// 在超时的时间内添加半透明过渡效果
-				g_sub_dwr.add(it.second, opacoity);
-			}
-			g_sub_dwr.end(FL::FL_BKG | FL::FL_BKG_TOTAL);
-		}
-		*/
 	}
-
 
 	// bink
 	if (g_cfg.sub_movie)
@@ -239,6 +194,7 @@ static void custom_draw() {
 		g_sub_dwr.setRect(rc);
 		g_sub_dwr.setAlign(ck::FontDrawer::AL_HCENTER | ck::FontDrawer::AL_BOTTOM);
 		g_sub_dwr.begin();
+
 		for (auto& it : g_bink_states)
 		{
 			auto& st = it.second;
@@ -277,6 +233,8 @@ New_CreateDevice(LPDIRECT3D9 pDx9,
 	D3DPRESENT_PARAMETERS* pPresentsentationParameters,
 	IDirect3DDevice9** pPresentturnedDeviceInterface
 ) {
+	g_width = pPresentsentationParameters->BackBufferWidth;
+	g_height = pPresentsentationParameters->BackBufferHeight;
 	pPresentsentationParameters->Windowed = g_windowed;
 	H_CreateDevice->unhook();
 	auto hr = pDx9->CreateDevice(Adapter, DeviceType, hFocusWindow, BehaviorFlags, pPresentsentationParameters, pPresentturnedDeviceInterface);
@@ -285,10 +243,11 @@ New_CreateDevice(LPDIRECT3D9 pDx9,
 		H_EndScene = ck::make_hook(dev, 43, New_EndScene);
 		H_EndScene->hook();
 
-		g_sub_dwr.attach(&g_font_dwr);
 		const bool small_size = g_width <= 1024;
 		auto dat = g_zip_loc.read(small_size ? "font_sub_s.ckf" : "font_sub_l.ckf");
 		if (dat) g_font_sub.load(dat.get(), dat.size(), dev);
+		g_font_dwr.initialize(dev);
+		g_sub_dwr.attach(&g_font_dwr);
 	}
 	return hr;
 }

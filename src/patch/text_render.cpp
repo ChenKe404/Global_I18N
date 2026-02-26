@@ -56,8 +56,8 @@ struct Re_TextRender : public CTextRender
 		else if (render == g_srdr_font_m)
 		{
 			_fnt = g_srdr_font_m->_fnt;
-			g_font_dwr.initialize(g_d3d9_dev);
-			g_font_dwr.setFont(_fnt);
+			//g_font_dwr.initialize(g_d3d9_dev);
+			//g_font_dwr.setFont(_fnt);
 		}
 
 		else if (render == g_srdr_font_l)

@@ -94,7 +94,7 @@ struct Re_CSoundPlayer : public CSoundPlayer
 
 		return ret;
 	}
-	DEF_HOOKMEM(0x00527E4A, &Re_CSoundPlayer::Frame, false, H_Frame)
+	DEF_HOOKMEM(0x0052CA17, &Re_CSoundPlayer::Frame, false, H_Frame)
 
 	BOOL ToggleState(BOOL* pMute) {
 		auto mute = *pMute;

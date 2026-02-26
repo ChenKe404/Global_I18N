@@ -14,7 +14,6 @@ int g_width = 800;
 int g_height = 600;
 ck::zipo g_zip;
 ck::zipo g_zip_loc;
-CFontDrawer g_font_dwr;
 ck::Text g_text;
 bool g_english = true;
 HINSTANCE g_hInstance;

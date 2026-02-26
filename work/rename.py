@@ -20,5 +20,8 @@ for entry in os.listdir(sys.argv[1]):
     if len(result) != 1:
         continue
     id = result[0]
-    os.rename(dir+"/"+entry, dir+"/"+id+ext)
+    try:
+        os.rename(dir+"/"+entry, dir+"/"+id+ext)
+    except FileExistsError:
+        os.remove(dir+"/"+entry)
     num += 1

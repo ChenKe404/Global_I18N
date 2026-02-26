@@ -1,0 +1,1484 @@
+<!--
+type: 0->标签 1->文本
+align: (垂直居中)0->靠左 1->居中 2->靠右 (垂直不居中) 3->靠左 4->居中 5->靠右
+&n 换行  动作文本开头标记"!"防止被强制双层文本靠左
+文本类型只能靠左对齐
+-->
+<Medium>
+	<!--菜单-->
+ 	<Text type="0" align="1" value="LOADPROFILE" size="2">载入档案</Text>
+	<Text type="0" align="1" value="CREATENEWPROFILE" size="2">创建新档案</Text>
+	<Text type="0" align="1" value="EXITTOWINDOWS" size="2">退出到系统</Text>
+	<Text type="0" align="1" value="YES" size="2">是</Text>
+	<Text type="0" align="1" value="NO" size="2">否</Text>
+	<Text type="0" align="1" value="ON" size="2">开</Text>
+	<Text type="0" align="1" value="OFF" size="2">关</Text>
+	<Text type="0" align="1" value="OK" size="2">确定</Text>
+	<Text type="0" align="1" value="ACCEPT" size="2">接受</Text>
+	<Text type="0" align="1" value="APPLY" size="2">应用</Text>
+	<Text type="0" align="1" value="CONTINUE" size="2">继续</Text>
+	<Text type="0" align="1" value="TRAINING" size="2">训练</Text>
+	<Text type="0" align="1" value="BASICTRAINING" size="2">基础训练</Text>
+	<Text type="0" align="1" value="ADVANCEDTRAINING" size="2">高级训练</Text>
+	<Text type="0" align="1" value="SINGLEPLAYER" size="2">单人任务</Text>
+	<Text type="0" align="1" value="NEWGAME" size="2">新游戏</Text>
+	<Text type="0" align="1" value="LOADGAME" size="2">载入游戏</Text>
+	<Text type="0" align="1" value="MULTIPLAYER" size="2">多人合作</Text>
+	<Text type="0" align="1" value="EDITPROFILE" size="2">编辑档案</Text>
+	<Text type="0" align="1" value="KEYASSIGNMENT" size="2">键位设置</Text>
+	<Text type="0" align="1" value="MOVEMENT" size="2">移动</Text>
+	<Text type="0" align="1" value="COMBAT" size="2">战斗</Text>
+	<Text type="0" align="1" value="INVENTORY" size="2">物品</Text>
+	<Text type="0" align="1" value="SQUAD" size="2">小队</Text>
+	<Text type="0" align="1" value="RESTOREDEFAULTS" size="2">重置为默认</Text>
+	<Text type="0" align="1" value="CLEARALL" size="2">全部清除</Text>
+	<Text type="0" align="1" value="MOUSEOPTIONS" size="2">鼠标选项</Text>
+	<Text type="0" align="1" value="HORIZONTALSENSITIVITY" size="2">水平灵敏度</Text>
+	<Text type="0" align="1" value="VERTICALSENSITIVITY" size="2">垂直灵敏度</Text>
+	<Text type="0" align="1" value="INVERTAXIS" size="2">垂直反转</Text>
+	<Text type="0" align="1" value="ACCELERATION" size="2">加速度</Text>
+	
+
+	<Text type="0" align="1" value="RENAMEPROFILE" size="2">重命名档案</Text>
+	<Text type="0" align="1" value="OPTIONS" size="2">选项</Text>
+	<Text type="0" align="1" value="GAMMACORRECTION" size="2">游戏亮度</Text>
+	<Text type="0" align="1" value="VIDEO" size="2">显示</Text>
+	<Text type="0" align="1" value="RESOLUTION" size="2">分辨率</Text>
+	<Text type="0" align="1" value="COLORDEPTH" size="2">颜色深度</Text>
+	<Text type="0" align="1" value="HIGHCOLOR_" size="1">高彩色_</Text>
+	<Text type="0" align="1" value="TRUECOLOR_" size="1">真彩色_</Text>
+	<Text type="0" align="1" value="SETTODEFAULTS" size="2">设为默认</Text>
+	<Text type="0" align="1" value="SCANHARDWARE" size="2">硬件扫描</Text>
+	<Text type="0" align="1" value="ADVANCEDSETTINGS" size="2">高级设置</Text>
+	<Text type="0" align="1" value="AUDIO" size="2">声音</Text>
+	<Text type="0" align="1" value="MUSICVOLUME" size="2">音乐音量</Text>
+	<Text type="0" align="1" value="FXVOLUME" size="2">音效音量</Text>
+	<Text type="0" align="1" value="VOICECHATVOLUME" size="2">语音聊天音量</Text>
+	<Text type="0" align="1" value="VOICECHATVOLUME" size="2">语音聊天音量</Text>
+	<Text type="0" align="1" value="HEADSETINPUT" size="2">输入硬件</Text>
+	<Text type="0" align="1" value="HEADSETOUTPUT" size="2">输出硬件</Text>
+	<Text type="0" align="1" value="EAX" size="2">环境音效扩展</Text>
+	<Text type="0" align="1" value="GAMESPYIDLOGIN" size="2">登录GAMESPY</Text>
+	<Text type="0" align="0" value="INITIALIZINGNETWORKCONNECTION" size="2">初始化网络连接</Text>
+	<Text type="0" align="1" value="LAN" size="2">局域网</Text>
+	<Text type="0" align="1" value="SEARCHFORMATCH" size="2">搜索房间</Text>
+	<Text type="0" align="0" value="SEARCHING" size="2">正在搜索</Text>
+	<Text type="0" align="0" value="SEARCHING." size="2">正在搜索.</Text>
+	<Text type="0" align="0" value="SEARCHING.." size="2">正在搜索..</Text>
+	<Text type="0" align="0" value="SEARCHING..." size="2">正在搜索...</Text>
+	<Text type="0" align="1" value="CREATEMATCH" size="2">创建房间</Text>
+	<Text type="0" align="1" value="QUITTOLOBBY" size="2">退出到大厅</Text>
+	<Text type="0" align="1" value="INTERNET" size="2">互联网</Text>
+	<Text type="0" align="1" value="SELECTACCOUNT" size="2">选择账户</Text>
+	<Text type="0" align="1" value="Noaccountsfound." size="2">未找到账户</Text>
+	<Text type="0" align="1" value="CREATEACCOUNT" size="2">创建账户</Text>
+	<Text type="0" align="1" value="USEEXISTINGACCOUNT" size="2">使用已存在的账户</Text>
+	<Text type="0" align="1" value="SAVEPROFILE" size="2">保存档案</Text>
+	<Text type="0" align="1" value="Welldone.YouhavecompletedConflict:GlobalStorm.Youmustsaveyourprofiletounlock'Extreme'mode." size="2">干得好!你已经通关了&lt;冲突:全球风暴&gt;.\n你需要保存档案才能开启"终极"难度.</Text>
+	
+	<Text type="0" align="1" value="RESUMEMISSION" size="2">返回任务</Text>
+	<Text type="0" align="1" value="SAVEGAME" size="2">保存进度</Text>
+	<Text type="0" align="1" value="1SaveRemainingForThisMission" size="2">当前任务还有 1 次保存机会</Text>
+	<Text type="0" align="1" value="2SaveRemainingForThisMission" size="2">当前任务还有 2 次保存机会</Text>
+	<Text type="0" align="1" value="3SaveRemainingForThisMission" size="2">当前任务还有 3 次保存机会</Text>
+	<Text type="0" align="1" value="4SaveRemainingForThisMission" size="2">当前任务还有 4 次保存机会</Text>
+	<Text type="0" align="1" value="5SaveRemainingForThisMission" size="2">当前任务还有 5 次保存机会</Text>
+	<Text type="0" align="1" value="RESTARTMISSION" size="2">重新开始任务</Text>
+	<Text type="0" align="1" value="QUIT" size="2">退出</Text>
+	
+	<Text type="0" align="1" value="SESSIONNAME" size="2">会话名称</Text>
+	<Text type="0" align="1" value="MISSION" size="2">任务</Text>
+	<Text type="0" align="1" value="CHARACTERSTATS" size="2">角色统计</Text>
+	<Text type="0" align="1" value="ROLE" size="2">角色</Text>
+	<Text type="0" align="1" value="GAMESESSIONSETTINGS" size="2">游戏会话设置</Text>
+	<Text type="0" align="0" value="SHUTTINGDOWNGAMESESSION" size="2">正在关闭游戏会话</Text>
+	<Text type="0" align="1" value="CHAT" size="2">聊天</Text>
+	<Text type="0" align="1" value="READY" size="2">准备</Text>
+	<Text type="0" align="1" value="START" size="2">开始</Text>
+	<Text type="0" align="1" value="PLAYERS" size="2">玩家</Text>
+	<Text type="0" align="1" value="CREATE" size="2">创建</Text>
+	
+	<Text type="0" align="3" value="EXITTOWINDOWS?" size="1">退出到系统吗?</Text>
+	<Text type="1" align="3" value="AreyousureyouwishtoquittotheMainMenu?" size="1">你确定要退出到主菜单吗?</Text>
+	<Text type="1" align="3" value="DoyouwanttoloadthisSaveGame?" size="1">你是想要载入这个存档吗?</Text>
+	<Text type="1" align="3" value="Areyousureyouwishtooverwritethissavedgame?Allprogresswillbelost." size="1">你确定要覆盖这个存档吗?此存档的所有进度将会丢失.</Text>
+	<Text type="0" align="2" value="GameSaved" size="1">进度已保存</Text>
+	<Text type="1" align="3" value="Clearallassignments?" size="1">要清除全部设定值?</Text>
+	<Text type="0" align="3" value="Restoretodefaults?" size="1">要重置为默认设定?</Text>
+	<Text type="1" align="3" value="_isalreadyassignedto_Doyouwanttoremap_?" size="1">_已绑定脚本_,确定要将此脚本按键设为_吗?</Text>
+	<Text type="1" align="3" value="Areyousureyouwishtodeletethissavedgame?Allprogresswillbelost." size="1">你确定要删除这个存档吗?这个存档的所有进度将会丢失.</Text>
+	<Text type="1" align="3" value="Warning!Youareabouttosendthisinformationoverthenetwork.Areyousure?" size="1">这将会将这些信息发送到网络,你确定继续吗?</Text>
+	<Text type="1" align="3" value="Areyousureyouwishtorestartthemission?Allprogressand/oroptionssinceyourlastsavepointwillbelost." size="1">你确定要退出到主菜单?当前所有未保存的进度或设置将会丢失.</Text>
+	<Text type="1" align="3" value="AreyousureyouwishtoquittotheMainMenu?Allprogressand/oroptionssinceyourlastsavepointwillbelost." size="1">你确定要退出到主菜单?当前所有未保存的进度或设置将会丢失.</Text>
+	<Text type="1" align="3" value="Areyousureyouwishtoreturntothegamesessionlobby?" size="1">你确定要退出到游戏会话大厅吗?</Text>
+	<Text type="1" align="3" value="Leavingthegamesessionlobbynowwillendthisgamesessionforallplayers.Areyousureyouwanttoleave?" size="1">离开此会话将结束所有玩家的当前游戏,你确定要离开?</Text>
+	<Text type="1" align="3" value="ProfileSaved" size="1">档案已保存</Text>
+	<!--任务名称-->
+	<Text type="0" align="1" value="DIFFICULTY" size="2">难度</Text>
+	<Text type="0" align="1" value="EASY" size="2">容易</Text>
+	<Text type="0" align="1" value="NORMAL" size="2">一般</Text>
+	<Text type="0" align="1" value="HARD" size="2">困难</Text>
+	<Text type="0" align="1" value="EXTREME" size="2">终极</Text>
+	<Text type="0" align="1" value="BETRAYAL" size="2">暴露</Text>
+	<Text type="0" align="1" value="BETRAYAL_" size="2">暴露_</Text>
+	<Text type="0" align="1" value="BETRAYAL_1" size="2">暴露_ 1</Text>
+	<Text type="0" align="1" value="BETRAYAL_2" size="2">暴露_ 2</Text>
+	<Text type="0" align="1" value="BETRAYAL_3" size="2">暴露_ 3</Text>
+	<Text type="0" align="1" value="BETRAYAL_4" size="2">暴露_ 4</Text>
+	<Text type="0" align="1" value="BETRAYAL_5" size="2">暴露_ 5</Text>
+	<Text type="0" align="1" value="BREAKOUT" size="2">突围</Text>
+	<Text type="0" align="1" value="BREAKOUT_" size="2">突围_</Text>
+	<Text type="0" align="1" value="BREAKOUT_1" size="2">突围_ 1</Text>
+	<Text type="0" align="1" value="BREAKOUT_2" size="2">突围_ 2</Text>
+	<Text type="0" align="1" value="BREAKOUT_3" size="2">突围_ 3</Text>
+	<Text type="0" align="1" value="BREAKOUT_4" size="2">突围_ 4</Text>
+	<Text type="0" align="1" value="BREAKOUT_5" size="2">突围_ 5</Text>
+	<Text type="0" align="1" value="PAYBACK" size="2">反击</Text>
+	<Text type="0" align="1" value="PAYBACK_" size="2">反击_</Text>
+	<Text type="0" align="1" value="PAYBACK_1" size="2">反击_ 1</Text>
+	<Text type="0" align="1" value="PAYBACK_2" size="2">反击_ 2</Text>
+	<Text type="0" align="1" value="PAYBACK_3" size="2">反击_ 3</Text>
+	<Text type="0" align="1" value="PAYBACK_4" size="2">反击_ 4</Text>
+	<Text type="0" align="1" value="PAYBACK_5" size="2">反击_ 5</Text>
+	<Text type="0" align="1" value="ESCORTDUTY" size="2">保驾护航</Text>
+	<Text type="0" align="1" value="ESCORTDUTY_" size="2">保驾护航_</Text>
+	<Text type="0" align="1" value="ESCORTDUTY_1" size="2">保驾护航_ 1</Text>
+	<Text type="0" align="1" value="ESCORTDUTY_2" size="2">保驾护航_ 2</Text>
+	<Text type="0" align="1" value="ESCORTDUTY_3" size="2">保驾护航_ 3</Text>
+	<Text type="0" align="1" value="ESCORTDUTY_4" size="2">保驾护航_ 4</Text>
+	<Text type="0" align="1" value="ESCORTDUTY_5" size="2">保驾护航_ 5</Text>
+	<Text type="0" align="1" value="STRIKESUPPORT" size="2">突击支援</Text>
+	<Text type="0" align="1" value="STRIKESUPPORT_" size="2">突击支援_</Text>
+	<Text type="0" align="1" value="STRIKESUPPORT_1" size="2">突击支援_ 1</Text>
+	<Text type="0" align="1" value="STRIKESUPPORT_2" size="2">突击支援_ 2</Text>
+	<Text type="0" align="1" value="STRIKESUPPORT_3" size="2">突击支援_ 3</Text>
+	<Text type="0" align="1" value="STRIKESUPPORT_4" size="2">突击支援_ 4</Text>
+	<Text type="0" align="1" value="STRIKESUPPORT_5" size="2">突击支援_ 5</Text>
+	<Text type="0" align="1" value="CHOKEHOLD" size="2">锁喉行动</Text>
+	<Text type="0" align="1" value="CHOKEHOLD_" size="2">锁喉行动_</Text>
+	<Text type="0" align="1" value="CHOKEHOLD_1" size="2">锁喉行动_ 1</Text>
+	<Text type="0" align="1" value="CHOKEHOLD_2" size="2">锁喉行动_ 2</Text>
+	<Text type="0" align="1" value="CHOKEHOLD_3" size="2">锁喉行动_ 3</Text>
+	<Text type="0" align="1" value="CHOKEHOLD_4" size="2">锁喉行动_ 4</Text>
+	<Text type="0" align="1" value="CHOKEHOLD_5" size="2">锁喉行动_ 5</Text>
+	<Text type="0" align="1" value="INSURRECTION" size="2">叛乱</Text>
+	<Text type="0" align="1" value="INSURRECTION_" size="2">叛乱_</Text>
+	<Text type="0" align="1" value="INSURRECTION_1" size="2">叛乱_ 1</Text>
+	<Text type="0" align="1" value="INSURRECTION_2" size="2">叛乱_ 2</Text>
+	<Text type="0" align="1" value="INSURRECTION_3" size="2">叛乱_ 3</Text>
+	<Text type="0" align="1" value="INSURRECTION_4" size="2">叛乱_ 4</Text>
+	<Text type="0" align="1" value="INSURRECTION_5" size="2">叛乱_ 5</Text>
+	<Text type="0" align="1" value="MELTDOWN" size="2">原子崩坏</Text>
+	<Text type="0" align="1" value="MELTDOWN_" size="2">原子崩坏_</Text>
+	<Text type="0" align="1" value="MELTDOWN_1" size="2">原子崩坏_ 1</Text>
+	<Text type="0" align="1" value="MELTDOWN_2" size="2">原子崩坏_ 2</Text>
+	<Text type="0" align="1" value="MELTDOWN_3" size="2">原子崩坏_ 3</Text>
+	<Text type="0" align="1" value="MELTDOWN_4" size="2">原子崩坏_ 4</Text>
+	<Text type="0" align="1" value="MELTDOWN_5" size="2">原子崩坏_ 5</Text>
+	<Text type="0" align="1" value="DESERTFIRE" size="2">沙漠之火</Text>
+	<Text type="0" align="1" value="DESERTFIRE_" size="2">沙漠之火_</Text>
+	<Text type="0" align="1" value="DESERTFIRE_1" size="2">沙漠之火_ 1</Text>
+	<Text type="0" align="1" value="DESERTFIRE_2" size="2">沙漠之火_ 2</Text>
+	<Text type="0" align="1" value="DESERTFIRE_3" size="2">沙漠之火_ 3</Text>
+	<Text type="0" align="1" value="DESERTFIRE_4" size="2">沙漠之火_ 4</Text>
+	<Text type="0" align="1" value="DESERTFIRE_5" size="2">沙漠之火_ 5</Text>
+	<Text type="0" align="1" value="REUNION" size="2">故人重聚</Text>
+	<Text type="0" align="1" value="REUNION_" size="2">故人重聚_</Text>
+	<Text type="0" align="1" value="REUNION_1" size="2">故人重聚_ 1</Text>
+	<Text type="0" align="1" value="REUNION_2" size="2">故人重聚_ 2</Text>
+	<Text type="0" align="1" value="REUNION_3" size="2">故人重聚_ 3</Text>
+	<Text type="0" align="1" value="REUNION_4" size="2">故人重聚_ 4</Text>
+	<Text type="0" align="1" value="REUNION_5" size="2">故人重聚_ 5</Text>
+	<Text type="0" align="1" value="ESCAPEANDEVADE" size="2">逃避与躲藏</Text>
+	<Text type="0" align="1" value="ESCAPEANDEVADE_" size="2">逃避与躲藏_</Text>
+	<Text type="0" align="1" value="ESCAPEANDEVADE_1" size="2">逃避与躲藏_ 1</Text>
+	<Text type="0" align="1" value="ESCAPEANDEVADE_2" size="2">逃避与躲藏_ 2</Text>
+	<Text type="0" align="1" value="ESCAPEANDEVADE_3" size="2">逃避与躲藏_ 3</Text>
+	<Text type="0" align="1" value="ESCAPEANDEVADE_4" size="2">逃避与躲藏_ 4</Text>
+	<Text type="0" align="1" value="ESCAPEANDEVADE_5" size="2">逃避与躲藏_ 5</Text>
+	<Text type="0" align="1" value="SHOWDOWN" size="2">紧要关头</Text>
+	<Text type="0" align="1" value="SHOWDOWN_" size="2">紧要关头_</Text>
+	<Text type="0" align="1" value="SHOWDOWN_1" size="2">紧要关头_ 1</Text>
+	<Text type="0" align="1" value="SHOWDOWN_2" size="2">紧要关头_ 2</Text>
+	<Text type="0" align="1" value="SHOWDOWN_3" size="2">紧要关头_ 3</Text>
+	<Text type="0" align="1" value="SHOWDOWN_4" size="2">紧要关头_ 4</Text>
+	<Text type="0" align="1" value="SHOWDOWN_5" size="2">紧要关头_ 5</Text>
+	<Text type="0" align="1" value="PRESSUREDROP" size="2">气压骤降</Text>
+	<Text type="0" align="1" value="PRESSUREDROP_" size="2">气压骤降_</Text>
+	<Text type="0" align="1" value="PRESSUREDROP_1" size="2">气压骤降_ 1</Text>
+	<Text type="0" align="1" value="PRESSUREDROP_2" size="2">气压骤降_ 2</Text>
+	<Text type="0" align="1" value="PRESSUREDROP_3" size="2">气压骤降_ 3</Text>
+	<Text type="0" align="1" value="PRESSUREDROP_4" size="2">气压骤降_ 4</Text>
+	<Text type="0" align="1" value="PRESSUREDROP_5" size="2">气压骤降_ 5</Text>
+	<Text type="0" align="1" value="PLAYINGFORKEEPS" size="2">保持警惕</Text>
+	<Text type="0" align="1" value="PLAYINGFORKEEPS_" size="2">保持警惕_</Text>
+	<Text type="0" align="1" value="PLAYINGFORKEEPS_1" size="2">保持警惕_ 1</Text>
+	<Text type="0" align="1" value="PLAYINGFORKEEPS_2" size="2">保持警惕_ 2</Text>
+	<Text type="0" align="1" value="PLAYINGFORKEEPS_3" size="2">保持警惕_ 3</Text>
+	<Text type="0" align="1" value="PLAYINGFORKEEPS_4" size="2">保持警惕_ 4</Text>
+	<Text type="0" align="1" value="PLAYINGFORKEEPS_5" size="2">保持警惕_ 5</Text>
+	<Text type="0" align="1" value="MULTIPLAYERMODE" size="2">多人模式</Text>
+	<Text type="0" align="1" value="MIA" size="2">倒地</Text>
+	<Text type="0" align="1" value="SURVIVAL" size="2">生存</Text>
+	<Text type="0" align="1" value="FRIENDLYFIRE" size="2">队友伤害</Text>
+	<!--地图任务-->
+	<Text type="0" align="0" value="PRIMARYOBJECTIVES" size="2">主要任务目标</Text>
+	<Text type="0" align="0" value="SECONDARYOBJECTIVES" size="2">次要任务目标</Text>
+	<Text type="0" align="0" value="Legend" size="2">标识</Text>
+	<Text type="0" align="0" value="Objective" size="2">目标</Text>
+	<Text type="0" align="0" value="PlayerandDirection" size="2">玩家和方向</Text>
+	<Text type="0" align="0" value="Allied" size="2">友军</Text>
+	
+	<Text type="0" align="0" value="Armory" size="1">武装</Text>
+	<Text type="0" align="0" value="FindYourTeam" size="1">找到你的小队</Text>
+	<Text type="0" align="0" value="ArmYourTeam" size="1">集合你的小队</Text>
+	<Text type="0" align="0" value="Intelligence" size="1">搜集情报</Text>
+	<Text type="0" align="0" value="SecuretheCompound" size="1">清理化工厂</Text>
+	<Text type="0" align="0" value="TheCheckpoint" size="1">检查站</Text>
+	<Text type="0" align="0" value="Communications" size="1">通信设备</Text>
+	<Text type="0" align="0" value="Tunnel" size="1">通道</Text>
+	
+	<Text type="0" align="0" value="Infiltrate" size="1">渗透</Text>
+	<Text type="0" align="0" value="ShutDown" size="1">关闭</Text>
+	<Text type="0" align="0" value="LaserDesignator" size="1">激光定位器</Text>
+	<Text type="0" align="0" value="CaptureMandel" size="1">抓捕曼德尔</Text>
+	<Text type="0" align="0" value="TargetTanks" size="1">乙醇储藏罐</Text>
+	<Text type="0" align="0" value="SecureHelipad" size="1">使停机坪安全</Text>
+	<Text type="0" align="0" value="Extraction" size="1">撤离</Text>
+	
+	<Text type="0" align="0" value="RescuetheSenator" size="1">营救参议员</Text>
+	<Text type="0" align="0" value="SecuretheArea" size="1">清理此区域</Text>
+	<Text type="0" align="0" value="MetroStation" size="1">地铁站</Text>
+	<Text type="0" align="0" value="HelpthePolice" size="1">帮助警察</Text>
+	<Text type="0" align="0" value="DirtyBomb" size="1">脏弹</Text>
+	<Text type="0" align="0" value="BombDisposalExpert" size="1">拆弹专家</Text>
+	
+	<Text type="0" align="0" value="DestroytheFuelDump" size="1">摧毁燃料存放点</Text>
+	<Text type="0" align="0" value="TargetCommsAntenna" size="1">定位通讯天线</Text>
+	<Text type="0" align="0" value="Counter-Attack" size="1">反击</Text>
+	<Text type="0" align="0" value="TagSarinShipment" size="1">标记沙林毒气瓶</Text>
+	<Text type="0" align="0" value="RelieveBlueTeam" size="1">支援蓝队</Text>
+	<Text type="0" align="0" value="RescueAlicia" size="1">营救艾丽莎</Text>
+	
+	<Text type="0" align="0" value="SecuretheCourtyard" size="1">清理庭院</Text>
+	<Text type="0" align="0" value="ControlConsoles" size="1">控制台</Text>
+	<Text type="0" align="0" value="PumpValves" size="1">阀门</Text>
+	<Text type="0" align="0" value="RecoverIntelligence" size="1">恢复数据</Text>
+	<Text type="0" align="0" value="Generator" size="1">发电机</Text>
+	<Text type="0" align="0" value="SarinShipments" size="1">沙林毒气瓶</Text>
+	
+	<Text type="0" align="0" value="SecuretheTruck" size="1">夺取卡车</Text>
+	<Text type="0" align="0" value="EscorttheTruck" size="1">护送卡车</Text>
+	
+	<Text type="0" align="0" value="SecuretheLZ" size="1">清理着陆点</Text>
+	<Text type="0" align="0" value="EscortDrFranklin" size="1">护送富兰克林</Text>
+	<Text type="0" align="0" value="ProtectDrFranklin" size="1">保护富兰克林</Text>
+	<Text type="0" align="0" value="GatherIntel" size="1">收集情报</Text>
+	<Text type="0" align="0" value="AirStrike" size="1">空袭</Text>
+	<Text type="0" align="0" value="FuelDumps" size="1">燃料存放点</Text>
+	<Text type="0" align="0" value="AirDefenses" size="1">防空平台</Text>
+	
+	<Text type="0" align="0" value="ContactAlanConnors" size="1">联系艾伦·康纳斯</Text>
+	<Text type="0" align="0" value="CommsTower" size="1">信号塔</Text>
+	<Text type="0" align="0" value="TaketheDatabase" size="1">获取数据库</Text>
+	<Text type="0" align="0" value="Computer" size="1">计算机</Text>
+	<Text type="0" align="0" value="Beachhead" size="1">滩头</Text>
+	<Text type="0" align="0" value="CaptureStrachen" size="1">抓捕斯特拉肯</Text>
+	<Text type="0" align="0" value="Escape" size="1">逃避</Text>
+	<Text type="0" align="0" value="NeutralizeKlerber" size="1">制服克鲁伯</Text>
+	<Text type="0" align="0" value="RescuetheHostages" size="1">营救人质</Text>
+	
+	<Text type="0" align="0" value="RegrouptheTeam" size="1">重组小队</Text>
+	<Text type="0" align="0" value="DestroytheAAPositions" size="1">摧毁防空阵地</Text>
+	<Text type="0" align="0" value="EntertheBase" size="1">进入基地</Text>
+	<Text type="0" align="0" value="LowerLevelAccess" size="1">通往下一层</Text>
+	<Text type="0" align="0" value="NeutralizeMandel" size="1">消灭曼德尔</Text>
+	<Text type="0" align="0" value="UploadControlCodes" size="1">上传控制代码</Text>
+	<Text type="0" align="0" value="Warheads" size="1">弹头</Text>
+	<!--动作-->
+	<Text type="0" align="2" value="LOCKED" size="1">!已上锁</Text>
+	<Text type="0" align="2" value="_OPEN" size="1">!_打开</Text>
+	<Text type="0" align="2" value="_CLIMB" size="1">!_攀爬</Text>
+	<Text type="0" align="2" value="_SLIDE" size="1">!_滑下</Text>
+	<Text type="0" align="2" value="_VAULT" size="1">!_翻越</Text>
+	<Text type="0" align="2" value="_ZIPLINE" size="1">!_飞索</Text>
+	<Text type="0" align="2" value="_PICKUP" size="1">!_捡起</Text>
+	<Text type="0" align="2" value="_KICK" size="1">!_踹开</Text>
+	<Text type="0" align="2" value="_PLANTC4" size="1">!_安放C4</Text>
+	<Text type="0" align="2" value="_PICKUP" size="1">!_捡起</Text>
+	<Text type="0" align="2" value="_PICKUPAMMO" size="1">!_捡起弹药</Text>
+	<Text type="0" align="2" value="_HALT" size="1">!_停下</Text>
+	<Text type="0" align="2" value="_FOLLOW" size="1">!_跟随</Text>
+	<Text type="0" align="2" value="_SWAPRIFLE" size="1">!_交换步枪</Text>
+	<Text type="0" align="2" value="_SWAPSMG" size="1">!_交换冲锋枪</Text>
+	<Text type="0" align="2" value="_SWAPSHOTGUN" size="1">!_交换霰弹枪</Text>
+	<Text type="0" align="2" value="_SWAPPISTOL" size="1">!_交换手枪</Text>
+	<Text type="0" align="2" value="_SWAPANTI-TANK" size="1">!_交换反坦克武器</Text>
+	<Text type="0" align="2" value="_SWAPLMG" size="1">!_交换轻机枪</Text>
+	<Text type="0" align="2" value="_MOUNT" size="1">!_操作</Text>
+	<Text type="0" align="2" value="_DISMOUNT" size="1">!_离开</Text>
+	<Text type="0" align="2" value="_CANCEL" size="1">!_取消</Text>
+	<Text type="0" align="2" value="_EMBARK" size="1">!_上车</Text>
+	<Text type="0" align="2" value="_DISEMBARK" size="1">!_下车</Text>
+	<Text type="0" align="2" value="_PRESS" size="1">!_按下</Text>
+	<Text type="0" align="2" value="_TALK" size="1">!_交谈</Text>
+	<Text type="0" align="2" value="_DESIGNATE" size="1">!_指定目标</Text>
+	<Text type="0" align="2" value="_PLANTTRACER" size="1">!_安装定位器</Text>
+	<Text type="0" align="2" value="_FREE" size="1">!_松绑</Text>
+	<Text type="0" align="2" value="_UPLOAD" size="1">!_上传</Text>
+	<Text type="0" align="2" value="_USE" size="1">!_使用</Text>
+	<Text type="0" align="2" value="_REPAIR" size="1">!_维修</Text>
+	<Text type="0" align="2" value="_DISARM" size="1">!_解除</Text>
+	
+	<Text type="0" align="2" value="_HEAL" size="1">!_治疗</Text>
+	<Text type="0" align="2" value="_HEALBRADLEY" size="1">!_治疗布拉德利</Text>
+	<Text type="0" align="2" value="_HEALJONES" size="1">!_治疗琼斯</Text>
+	<Text type="0" align="2" value="_HEALCONNORS" size="1">!_治疗康纳斯</Text>
+	<Text type="0" align="2" value="_HEALFOLEY" size="1">!_治疗弗利</Text>
+	<Text type="0" align="2" value="_HEALSHERMAN" size="1">!_治疗希尔曼</Text>
+	<Text type="0" align="2" value="_HEALSENATOR" size="1">!_治疗参议员</Text>
+	<Text type="0" align="2" value="_HEALMANDEL" size="1">!_治疗曼德尔</Text>
+	<Text type="0" align="2" value="_HEALCHOI" size="1">!_治疗崔</Text>
+	<Text type="0" align="2" value="_HEALALICIA" size="1">!_治疗艾丽莎</Text>
+	<Text type="0" align="2" value="_HEALORLOV" size="1">!_治疗奥尔夫</Text>
+	<Text type="0" align="2" value="_HEALFRANKLIN" size="1">!_治疗富兰克林</Text>
+	<Text type="0" align="2" value="_GIVETOBRADLEY" size="1">!_交给布拉德利</Text>
+	<Text type="0" align="2" value="_GIVETOJONES" size="1">!_交给琼斯</Text>
+	<Text type="0" align="2" value="_GIVETOCONNORS" size="1">!_交给康纳斯</Text>
+	<Text type="0" align="2" value="_GIVETOFOLEY" size="1">!_交给弗利</Text>
+	<Text type="0" align="2" value="_GIVETOSHERMAN" size="1">!_交给希尔曼</Text>
+	<Text type="0" align="2" value="_TAKEFROMBRADLEY" size="1">!_从布拉德利拿取</Text>
+	<Text type="0" align="2" value="_TAKEFROMJONES" size="1">!_从琼斯拿取</Text>
+	<Text type="0" align="2" value="_TAKEFROMCONNORS" size="1">!_从康纳斯拿取</Text>
+	<Text type="0" align="2" value="_TAKEFROMFOLEY" size="1">!_从弗利拿取</Text>
+	<Text type="0" align="2" value="_TAKEFROMSHERMAN" size="1">!_从希尔曼拿取</Text>
+	<Text type="0" align="2" value="OPEN" size="1">!打开</Text>
+	<Text type="0" align="2" value="STEALTHTO" size="1">!潜行到</Text>
+	<Text type="0" align="2" value="PLANTC4" size="1">!安放C4</Text>
+	<Text type="0" align="2" value="DETONATEC4" size="1">!引爆C4</Text>
+	
+	<Text type="0" align="2" value="PLANTCLAYMORE" size="1">!安放阔刀地雷</Text>
+	<Text type="0" align="2" value="PICKUP" size="1">!捡起</Text>
+	<Text type="0" align="2" value="MOUNT" size="1">!操作</Text>
+	<Text type="0" align="2" value="KILL" size="1">!干掉他</Text>
+	<Text type="0" align="2" value="RUNTO" size="1">!移动到</Text>
+	<Text type="0" align="2" value="PRESS" size="1">!按下</Text>
+	<Text type="0" align="2" value="REPAIR" size="1">!维修</Text>
+	<Text type="0" align="2" value="EMBARK" size="1">!上车</Text>
+	<Text type="0" align="2" value="DISEMBARK" size="1">!下车</Text>
+	<Text type="0" align="2" value="HEAL" size="1">!治疗</Text>
+	<Text type="0" align="2" value="HEALBRADLEY" size="1">!治疗布拉德利</Text>
+	<Text type="0" align="2" value="HEALJONES" size="1">!治疗琼斯</Text>
+	<Text type="0" align="2" value="HEALCONNORS" size="1">!治疗康纳斯</Text>
+	<Text type="0" align="2" value="HEALFOLEY" size="1">!治疗弗利</Text>
+	<Text type="0" align="2" value="HEALSHERMAN" size="1">!治疗希尔曼</Text>
+	<Text type="0" align="2" value="HEALSENATOR" size="1">!治疗参议员</Text>
+	<Text type="0" align="2" value="HEALMANDEL" size="1">!治疗曼德尔</Text>
+	<Text type="0" align="2" value="HEALCHOI" size="1">!治疗崔</Text>
+	<Text type="0" align="2" value="HEALALICIA" size="1">!治疗艾丽莎</Text>
+	<Text type="0" align="2" value="HEALORLOV" size="1">!治疗奥尔夫</Text>
+	<Text type="0" align="2" value="HEALFRANKLIN" size="1">!治疗富兰克林</Text>
+	<Text type="0" align="2" value="SHIELD" size="1">!掩护</Text>
+	<Text type="0" align="2" value="SHIELDBRADLEY" size="1">!掩护布拉德利</Text>
+	<Text type="0" align="2" value="SHIELDJONES" size="1">!掩护琼斯</Text>
+	<Text type="0" align="2" value="SHIELDCONNORS" size="1">!掩护康纳斯</Text>
+	<Text type="0" align="2" value="SHIELDFOLEY" size="1">!掩护弗利</Text>
+	<Text type="0" align="2" value="SHIELDSHERMAN" size="1">!掩护希尔曼</Text>
+	<Text type="0" align="2" value="SHIELDSENATOR" size="1">!掩护参议员</Text>
+	<Text type="0" align="2" value="SHIELDMANDEL" size="1">!掩护曼德尔</Text>
+	<Text type="0" align="2" value="SHIELDCHOI" size="1">!掩护崔</Text>
+	<Text type="0" align="2" value="SHIELDALICIA" size="1">!掩护艾丽莎</Text>
+	<Text type="0" align="2" value="SHIELDORLOV" size="1">!掩护奥尔夫</Text>
+	<Text type="0" align="2" value="SHIELDFRANKLIN" size="1">!掩护富兰克林</Text>
+	<!--角色名字-->
+	<Text type="0" align="0" value="Bradley" size="1">布拉德利</Text>
+	<Text type="0" align="0" value="Jones" size="1">琼斯</Text>
+	<Text type="0" align="0" value="Connors" size="1">康纳斯</Text>
+	<Text type="0" align="0" value="Foley" size="1">弗利</Text>
+	<Text type="0" align="0" value="Sherman" size="1">希尔曼</Text>
+	<Text type="0" align="0" value="AlanConnors" size="1">艾伦·康纳斯</Text>
+	<Text type="0" align="0" value="Senator" size="1">参议员</Text>
+	<Text type="0" align="0" value="Mandel" size="1">曼德尔</Text>
+	<Text type="0" align="0" value="Choi" size="1">崔</Text>
+	<Text type="0" align="0" value="Alicia" size="1">艾丽莎</Text>
+	<Text type="0" align="0" value="Orlov" size="1">奥尔夫</Text>
+	<Text type="0" align="0" value="Franklin" size="1">富兰克林</Text>
+	<Text type="0" align="0" value="Dr.Franklin" size="1">富兰克林博士</Text>
+	<!--任务提示-->
+	<Text type="1" align="0" value="Crawlunderthebarbedwire" size="1">匍匐前进穿过铁丝网</Text>
+	<Text type="1" align="0" value="Tocrouch,press_" size="1">按_蹲下</Text>
+	<Text type="1" align="0" value="Togoprone,press_" size="1">按_趴下</Text>
+	<Text type="1" align="0" value="Tocrawlforwards,press_" size="1">按_匍匐前进</Text>
+	<Text type="1" align="0" value="Tostandup,press_" size="1">按_起立</Text>
+	<Text type="1" align="0" value="Climbtheladder" size="1">爬上梯子</Text>
+	<Text type="0" align="0" value="[urnLaserO]" size="1">激光瞄准器-开</Text>
+	<Text type="0" align="0" value="[urnLaserOf]" size="1">激光瞄准器-关</Text>
+	
+	<Text type="1" align="0" value="Tomountavehicle,pressthe_button." size="1">按_操作车辆</Text>
+	<Text type="1" align="0" value="Tochangeposition,pressandhold_andthenpress_or_" size="1">按住_再按下_或_切换位置</Text>
+	<Text type="1" align="0" value="Toconfirmyourchoice,release_" size="1">松开_以确认选择</Text>
+	<Text type="1" align="0" value="Toacceleratepress_.Tobrakeorreversepress_.Tosteerthevehiclemove_" size="1">按_离开车辆,按&lt;W&gt;加速,按&lt;S&gt;刹车和减速</Text>
+	
+	<Text type="1" align="0" value="Tousetheladder,press_whentheCLIMBactionappears" size="1">当出现"攀爬"动时,按_使用梯子</Text>
+	<Text type="1" align="0" value="Moveforwardstoclimbtheladder" size="1">按前进键爬上梯子</Text>
+	<Text type="1" align="0" value="Toclimborvaultoveranobstacle,pushagainstitandpress_" size="1">要攀爬或翻越障碍,在向前推障碍的同时按下_</Text>
+	<Text type="1" align="0" value="Usethezipline" size="1">使用滑索</Text>
+	<Text type="1" align="0" value="Tousethezipline,standunderitandpress_whentheZIPLINEactionappears" size="1">当站在滑索下并出现"飞索"动作时按下_使用滑索</Text>
+	<Text type="1" align="0" value="Continuethroughtheindicateddoor" size="1">继续通过所指示的门</Text>
+	<Text type="1" align="0" value="Toopenadoor,press_" size="1">按_开门</Text>
+	<Text type="0" align="0" value="SectionCompleted" size="1">当前部分完成</Text>
+	<Text type="1" align="0" value="Proceedtothenextsection" size="1">前进到下一个区域</Text>
+	<Text type="1" align="0" value="Pickuptheitemsonthecounterbypressing_" size="1">按_拿起柜台上的装备</Text>
+	<Text type="1" align="0" value="GotoBooth2" size="1">去2号位</Text>
+	<Text type="1" align="0" value="OpentheInventorybypressingandholding_" size="1">按住_打开物品栏</Text>
+	<Text type="1" align="0" value="ToselectthePistol,press_tohighlightit" size="1">按_选择到手枪</Text>
+	<Text type="1" align="0" value="Toconfirmyourchoice,releas_" size="1">松开_以确认选择</Text>
+	<Text type="1" align="0" value="Astarnexttoaweaponoritemindicatesthatasoldierishighlyskilledwithit" size="1">武器图标下的星星表示当前角色对此武器的熟练度</Text>
+	<Text type="1" align="0" value="Press_toenterAimMode" size="1">按_进入瞄准模式</Text>
+	<Text type="1" align="0" value="Press_toexitAimMode" size="1">按_退出瞄准模式</Text>
+	<Text type="1" align="0" value="Zoomtheviewbypressin_" size="1">按_缩放瞄准视角</Text>
+	<Text type="1" align="0" value="ZoomviewworksforallweaponsinAimMode" size="1">所有武器均可使用缩放瞄准模式</Text>
+	<Text type="1" align="0" value="Zoomtheviewoutbypressing_again" size="1">再按一次_缩小视角</Text>
+	<Text type="1" align="0" value="Shootallthetargets" size="1">射击这些靶子</Text>
+	<Text type="1" align="0" value="Tofire,pres_" size="1">按_或_开火</Text>
+	<Text type="1" align="0" value="Press_toreload" size="1">按_换弹</Text>
+	<Text type="1" align="0" value="GetReady!" size="1">准备!</Text>
+	<Text type="0" align="0" value="Scor_" size="1">_中</Text>
+	<Text type="1" align="0" value="SelecttheAssaultRifle" size="1">拿出突击步枪</Text>
+	<Text type="1" align="0" value="ToselecttheAssaultRifle,press_tohighlightit" size="1">按_选择突击步枪</Text>
+	<Text type="1" align="0" value="ChangetoBurstFireModebypressingandholding_thenpressing_" size="1">按住_再按下_切换射击模式为点射</Text>
+	<Text type="1" align="0" value="Manyweaponsareequippedwithlasersights" size="1">许多武器都装备有激光瞄准器</Text>
+	<Text type="1" align="0" value="Turnonthelaserbypressingandholding_thenpressing_" size="1">按住_再按下_打开激光瞄准器</Text>
+	<Text type="1" align="0" value="Turnoffthelaserbypressingandholding_thenpressing_" size="1">按住_再按下_关闭激光瞄准器</Text>
+	<Text type="1" align="0" value="SelecttheGrenadeLauncher" size="1">选择榴弹发射器</Text>
+	<Text type="1" align="0" value="ChangetoRifleGrenadebypressingandholding_thenpressing_" size="1">按住_再按下_切换到枪榴弹模式</Text>
+	<Text type="1" align="0" value="SelecttheSniperRifle" size="1">拿出狙击步枪</Text>
+	<Text type="1" align="0" value="ToselecttheSniperRifle,press_tohighlightit" size="1">按_选择狙击步枪</Text>
+	<Text type="1" align="0" value="Themoretheredlinessettletowardsthecenter,themoreaccurateyourshot" size="1">红线越靠近中心点你的精准度就越高</Text>
+	<Text type="1" align="0" value="Handinyourweaponsatthecounter" size="1">将手中的装备放回柜台</Text>
+	<Text type="1" align="0" value="PickuptheSmokeGrenades" size="1">拿起烟雾弹</Text>
+	<Text type="1" align="0" value="Movetotheothersideoftheroomwithoutgettinghit.Ifyoufail,youmusttryagain" size="1">在不被击中的情况下到达对面房间,否则请再试一次</Text>
+	<Text type="1" align="0" value="Tothrowthegrenade,press_" size="1">按_投掷手雷</Text>
+	<Text type="1" align="0" value="ReturntotheRedZone" size="1">请回到红色标记位置</Text>
+	<Text type="1" align="0" value="Nowtryagain" size="1">再试一次</Text>
+	<Text type="1" align="0" value="FlashbangTraining" size="1">练习闪光弹</Text>
+	<Text type="1" align="0" value="PickuptheFlashbangs" size="1">拿起闪光弹</Text>
+	<Text type="1" align="0" value="FragGrenadeTraining" size="1">练习破片手雷</Text>
+	<Text type="1" align="0" value="GodowntheladderintotheblastpitandpickuptheFragGrenades" size="1">爬下梯子并拿起破片手雷</Text>
+	<Text type="1" align="0" value="ThrowaFragGrenadeintoeachofthethreetargets" size="1">向三个目标各扔一个破片手雷</Text>
+	<Text type="1" align="0" value="ThrowaFragGrenadeintoeachoftheothertwotargets" size="1">向剩余两个目标各扔一个破片手雷</Text>
+	<Text type="1" align="0" value="ThrowaFragGrenadeintotheremainingtarget" size="1">向最后一个目标扔一个破片手雷</Text>
+	<Text type="1" align="0" value="Pickupmoregrenadesfromthebox" size="1">从箱子上拿取更多手雷</Text>
+	<Text type="1" align="0" value="Allthetargetshavebeensuccessfullyhit" size="1">所有目标均被命中</Text>
+	<Text type="1" align="0" value="Grenadescanbeselectedandusedlikeanyotherweapon" size="1">手雷可像其他武器一样从物品栏选择</Text>
+	<Text type="1" align="0" value="Grenadesmayalsobeusedbypressing_" size="1">也可以通过按_投掷手雷</Text>
+	<Text type="1" align="0" value="PickuptheFragandFlashbanggrenadesfromthebox" size="1">从箱子上拿取破片手雷和闪光弹</Text>
+	<Text type="1" align="0" value="SelecttheFlashbanggrenadesbyholding_andpressing_o_" size="1">按住_再按下_或_选择闪光弹</Text>
+	<Text type="1" align="0" value="NowthrowaFlashbangintoeachofthethreetargetsbypressin_" size="1">现在按_向三个目标各扔一个闪光弹</Text>
+	<Text type="1" align="0" value="ThrowaFlashbangintoeachoftheothertwotargets" size="1">向剩余两个目标各扔一个闪光弹</Text>
+	<Text type="1" align="0" value="ThrowaFlashbangintotheremainingtarget" size="1">向最后一个目标扔一个闪光弹</Text>
+	<Text type="1" align="0" value="ClaymoreTraining" size="1">练习阔刀地雷</Text>
+	<Text type="1" align="0" value="PickupaClaymorebypressin_" size="1">按_拿起阔刀地雷</Text>
+	<Text type="1" align="0" value="SelectaClaymore" size="1">拿出一个地雷</Text>
+	<Text type="1" align="0" value="Pressandhold_toopentheInventory,press_tohighlighttheClaymore,thenreleas_" size="1">按住_打开物品栏,再按下_选择阔刀地雷,然后松开_</Text>
+	<Text type="1" align="0" value="Standontheplacementmarker,facingthetargets" size="1">站在标记的位置并面对靶子</Text>
+	<Text type="1" align="0" value="TochangetheClaymore'smodetoremotedetonation,pressandhold_press_thenreleas_" size="1">按住_再按下_切换阔刀地雷模式为"遥控",然后松开_</Text>
+	<Text type="1" align="0" value="PlantaClaymoreontheplacementmarkerbypressing_Youmustfacethecentertarget" size="1">在此位置面对靶子按_安放阔刀地雷</Text>
+	<Text type="1" align="0" value="Takecoverbycrouchingbehindthesandbagwall" size="1">蹲在沙袋后面作掩护</Text>
+	<Text type="1" align="0" value="TodetonatetheClaymore,pres_" size="1">按_引爆阔刀地雷</Text>
+	<Text type="1" align="0" value="SelecttheremainingClaymore" size="1">拿出最后一个阔刀地雷</Text>
+	<Text type="1" align="0" value="TochangetheClaymore'smodetoproximitydetonation,pressandhold_press_thenreleas_" size="1">按住_再按下_切换阔刀地雷模式为"触发",然后松开_</Text>
+	<Text type="1" align="0" value="TheClaymoreistriggeredbyanymovementinitsforwardarc" size="1">阔刀地雷会被在它前面移动的物体所触发</Text>
+	
+	<Text type="1" align="0" value="GivetheSniperRifletoFoley" size="1">把狙击步枪交给弗利</Text>
+	<Text type="1" align="0" value="Togiveanitemtoanothersoldier,movenexttohimandpressandhold_Selecttheitemtobehandedoverandpres_" size="1">站在另一个角色旁边按住_并选择目标物品按下_即可把物品交给对方</Text>
+	<Text type="1" align="0" value="TomoveFoleyintoposition,press_placetheOrdercursoronthemarkerandthenpres_" size="1">按住_并将光标指向标志再按下_即可命令弗利移动到目标位置</Text>
+	<Text type="0" align="0" value="TakecontrolofFoley" size="1">切换到弗利</Text>
+	<Text type="1" align="0" value="Toswitchcontrolbetweencharacters,pres_-_" size="1">按_-_可切换角色</Text>
+	<Text type="1" align="0" value="FireatWillordersyoursoldierstofireatanyenemytheysee" size="1">"随意开火"命令时角色会对他看到的所有敌人开火</Text>
+	<Text type="1" align="0" value="ToissueaFireAtWillorder,pressandhold_thenpres_" size="1">按住_再按下_发出"随意开火"命令</Text>
+	<Text type="1" align="0" value="ToorderBradleyintocover,pressandhold_thenplacetheOrdercursoronthemarkerandpres_" size="1">按住_并将光标指向标志再按下_即可命令布拉德利移动到目标位置</Text>
+	<Text type="1" align="0" value="TakecontrolofBradley" size="1">切换到布拉德利</Text>
+	<Text type="1" align="0" value="ToLeanpress_o_" size="1">按_或_倾斜</Text>
+	<Text type="1" align="0" value="Makeyourwaytotheendofthestreet.Eliminateallhostiles" size="1">到达街道尽头,消灭所有"悍匪"</Text>
+	<Text type="1" align="0" value="Youhavebeenshottoomanytimes.Tryagain" size="1">你门被击中太多次,再来一次</Text>
+	<Text type="1" align="0" value="OrderFoleytofollowyou" size="1">命令弗利跟随你</Text>
+	<Text type="1" align="0" value="OrderFoleytofollowyoubypressingandholding_thenpressin_" size="1">按住_再按下_命令弗利跟随你</Text>
+	
+	<Text type="1" align="0" value="Proceedtotheendofthestreet" size="1">前进到街道尽头</Text>
+	<Text type="0" align="0" value="MedicalTraining" size="1">医疗练习</Text>
+	<Text type="0" align="0" value="PickuptheMedicalKits" size="1">拿起医疗包</Text>
+	<Text type="1" align="0" value="TouseaMedicalKit,firstopentheinventorybypressingandholdin_" size="1">要使用医疗包,首先按住_打开物品栏</Text>
+	<Text type="1" align="0" value="ToselecttheMedicalKit,pres_" size="1">按_选择医疗包</Text>
+	<Text type="1" align="0" value="Press_tousetheMedicalKit" size="1">按_使用医疗包</Text>
+	<Text type="1" align="0" value="Tohealanothersoldier,movenexttohimandpres_" size="1">移动到另一个角色旁按_进行治疗</Text>
+	<Text type="1" align="0" value="UsetheOrderscursortomakeJoneshealFoley" size="1">使用命令让琼斯治疗弗利</Text>
+	<Text type="1" align="0" value="Tobegintheorder,pressandhol_" size="1">按住_启用命令</Text>
+	<Text type="0" align="0" value="ToselectJones,pres_" size="1">按_选择琼斯</Text>
+	<Text type="1" align="0" value="AimthecursoratFoleyuntilthesymbolchangestoamedicalcross" size="1">将命令光标指向弗利直到变成治疗符号</Text>
+	<Text type="1" align="0" value="Toissuetheorder,pres_" size="1">按_发出命令</Text>
+	<Text type="1" align="0" value="Toorderyourteamtofollowyou,pressandhold_thenpres_" size="1">按住_再按下_命令小队跟随你</Text>
+	<Text type="0" align="0" value="Proceedthroughthedoor" size="1">通过下一扇门</Text>
+	<Text type="0" align="0" value="NightVisionTraining" size="1">练习夜视</Text>
+	<Text type="1" align="0" value="ToselecttheNightVisionGoggles,pres_" size="1">按_开启夜视仪</Text>
+	<Text type="1" align="0" value="Makeyourwaytothenextdoor" size="1">跟着这条路到下一扇门</Text>
+	<Text type="1" align="0" value="ToswitchtoThermalVision,press_again" size="1">再次按下_开启热成像仪</Text>
+	<Text type="1" align="0" value="Toreachthenextsection,followthehotceilingpipe" size="1">沿着通道里的热管子到下一个区域</Text>
+	<Text type="1" align="0" value="WaitforFoleyandJonestocatchupwithyou" size="1">等等弗利和琼斯</Text>
+	<Text type="1" align="0" value="ToreturntoNormalVision,press_again" size="1">再次按下_关闭热成像仪</Text>
+	<Text type="1" align="0" value="AmbushTraining" size="1">练习伏击</Text>
+	<Text type="1" align="0" value="TakecontrolofConnors" size="1">切换到康纳斯</Text>
+	<Text type="1" align="0" value="SelecttheLAW" size="1">拿出LAW</Text>
+	<Text type="1" align="0" value="ToselecttheLAW,press_tohighlightit,thenreleas_" size="1">按_选择LAW,然后松开_</Text>
+	<Text type="1" align="0" value="FireontheDroneTank'sfrontarmor" size="1">向坦克的前部装甲开火</Text>
+	<Text type="1" align="0" value="FireontheDroneTank'sreararmor" size="1">向坦克的尾部装甲开火</Text>
+	<Text type="0" align="0" value="SelecttheLMG" size="1">拿出轻机枪</Text>
+	<Text type="1" align="0" value="ToselecttheLMG,press_tohighlightit,thenreleas_" size="1">按_选择XM8轻机枪,然后松开_</Text>
+	<Text type="0" align="0" value="DelayedOrders" size="1">部署命令</Text>
+	<Text type="1" align="0" value="Pressandhold_thenpress_toissueadelayedorder" size="1">按住_再按下_部署命令</Text>
+	<Text type="1" align="0" value="Press_toselectBradley" size="1">按_选择布拉德利</Text>
+	<Text type="1" align="0" value="MovetheOrdercursortothemarkerandpres_" size="1">移动光标指向标志并按_</Text>
+	<Text type="1" align="0" value="ThepulsingiconinthecharacterdisplayindicatesthatBradleyhasbeengivenadelayedorder" size="1">现在布拉德利的状态图标表示他已经被部署了一个延期执行的命令</Text>
+	<Text type="1" align="0" value="Pressandhold_thenpress_toissueadelayedordertoJones" size="1">按住_再按下_给琼斯部署命令</Text>
+	<Text type="1" align="0" value="Press_toselectJones" size="1">按_选择琼斯</Text>
+	<Text type="1" align="0" value="Jones'siconnowalsopulsestoshowthedelayedorder" size="1">琼斯的状态图标现在也表示被部署了一个命令</Text>
+	<Text type="1" align="0" value="ToorderRedTeamtogoprone,press_thenpres_" size="1">按住_再按下_命令红队全体卧倒</Text>
+	<Text type="1" align="0" value="ToorderRedTeamtoHoldFire,pressandhold_thenpres_" size="1">按住_再按下_命令红队全体停止开火</Text>
+	<Text type="1" align="0" value="OrderyoursoldierstoFireAtWill" size="1">命令你的小队随意开火</Text>
+	<Text type="1" align="0" value="Orderyoursoldierstostandup" size="1">命令你的小队起立</Text>
+	<Text type="1" align="0" value="Pressandhold_thenpres_" size="1">按住_再按下_</Text>
+	<Text type="1" align="0" value="Press_toactivatethedelayedordersissuedtoBradleyandJones" size="1">按下_执行给布拉德利和琼斯部署的命令</Text>
+	<Text type="1" align="0" value="Press_formoreinformation" size="1">按下_获得更多信息</Text>
+	<Text type="1" align="0" value="Press_toaccessthesavemenu" size="1">按下_访问储存选单</Text>
+	<Text type="1" align="0" value="Pressandhold_toswapweapons" size="1">按住_交换武器</Text>
+	
+	<Text type="1" align="0" value="AssembleYourTeamHere" size="1">在此集结你的小队</Text>
+	<Text type="1" align="0" value="AssembleYourTeamHereWithMandel" size="1">带着曼德尔在此处集结</Text>
+	<Text type="1" align="0" value="ShoottheBarricade" size="1">射击障碍物</Text>
+	<Text type="0" align="0" value="TalktoBlueTeam" size="1">与蓝队交谈</Text>
+	<Text type="1" align="0" value="AssembleYourTeamHereWithAlicia" size="1">带着艾丽莎在此处集结</Text>
+	<Text type="1" align="0" value="1of2AAPositionsDestroyed" size="1">1 / 2防空阵地已摧毁</Text>
+	<Text type="1" align="0" value="1of2DoorMechanismsDestroyed" size="1">1 / 2大门机组已摧毁</Text>
+	<Text type="1" align="0" value="2of2DoorMechanismsDestroyed" size="1">2 / 2大门机组已摧毁</Text>
+	<!--顶部-->
+	<Text type="0" align="2" value="ObjectiveCompleted" size="1">目标完成</Text>
+	<Text type="0" align="2" value="MISSIONFAILED" size="1">任务失败</Text>
+	<Text type="0" align="2" value="SecondaryObjectiveFailed" size="1">次要目标失败</Text>
+	<Text type="0" align="2" value="BradleyKilled!MissionFailed." size="1">布拉德利阵亡!任务失败!</Text>
+	<Text type="0" align="2" value="Bradley:FriendlyKilled!" size="1">布拉德利杀死了友军!</Text>
+	<Text type="0" align="2" value="Bradley:CivilianKilled!" size="1">布拉德利杀死了平民!</Text>
+	<Text type="0" align="2" value="JonesKilled!MissionFailed." size="1">琼斯阵亡!任务失败!</Text>
+	<Text type="0" align="2" value="Jones:FriendlyKilled!" size="1">琼斯杀死了友军!</Text>
+	<Text type="0" align="2" value="Jones:CivilianKilled!" size="1">琼斯杀死了平民!</Text>
+	<Text type="0" align="2" value="ConnorsKilled!MissionFailed." size="1">康纳斯阵亡!任务失败!</Text>
+	<Text type="0" align="2" value="Connors:FriendlyKilled!" size="1">康纳斯杀死了友军!</Text>
+	<Text type="0" align="2" value="Connors:CivilianKilled!" size="1">康纳斯杀死了平民!</Text>
+	<Text type="0" align="2" value="FoleyKilled!MissionFailed." size="1">弗利阵亡!任务失败!</Text>
+	<Text type="0" align="2" value="ShermanKilled!MissionFailed." size="1">希尔曼阵亡!任务失败!</Text>
+	<Text type="0" align="2" value="Sherman:FriendlyKilled!" size="1">希尔曼杀死了友军!</Text>
+	<Text type="0" align="2" value="Sherman:CivilianKilled!" size="1">希尔曼杀死了平民!</Text>
+	<Text type="0" align="2" value="ColonelOrlovHasBeenKilled" size="1">奥尔夫上校阵亡!</Text>
+	<Text type="0" align="2" value="AlanConnorsHasBeenKilled" size="1">艾伦·康纳斯阵亡!</Text>
+	<Text type="0" align="2" value="SenatorMcGuireHasBeenKilled" size="1">参议员麦圭尔被杀!</Text>
+	<Text type="0" align="2" value="MandelHasBeenKilled.MissionFailed" size="1">曼德尔被杀任务失败</Text>
+	<Text type="0" align="2" value="ChoiHasBeenKilled" size="1">崔博士被杀!</Text>
+	<Text type="0" align="2" value="AliciaHasBeenKilled" size="1">艾丽莎被杀!</Text>
+	<Text type="0" align="2" value="Dr.FranklinHasBeenKilled" size="1">富兰克林博士被杀!</Text>
+	<Text type="0" align="2" value="StrachenHasBeenKilled" size="1">斯特拉肯被杀!</Text>
+	
+	<Text type="0" align="2" value="BASICTRAININGCOMPLETED" size="1">基础训练已完成</Text>
+	<Text type="0" align="2" value="Bradley:StealthKillBonus" size="1">布拉德利:暗杀奖励</Text>
+	<Text type="0" align="2" value="Jones:StealthKillBonus" size="1">琼斯:暗杀奖励</Text>
+	<Text type="0" align="2" value="Connors:StealthKillBonus" size="1">康纳斯:暗杀奖励</Text>
+	<Text type="0" align="2" value="Foley:StealthKillBonus" size="1">弗利:暗杀奖励</Text>
+	<Text type="0" align="2" value="Sherman:StealthKillBonus" size="1">希尔曼:暗杀奖励</Text>
+	<Text type="0" align="2" value="ADVANCEDTRAININGCOMPLETED" size="1">高级训练已完成</Text>
+	<Text type="0" align="2" value="AllIntelligenceRecovered" size="1">全部情报已取得</Text>
+	<Text type="0" align="2" value="1of4IntelligenceItemsRetrieved" size="1">1 / 4情报已取得</Text>
+	<Text type="0" align="2" value="2of4IntelligenceItemsRetrieved" size="1">2 / 4情报已取得</Text>
+	<Text type="0" align="2" value="3of4IntelligenceItemsRetrieved" size="1">3 / 4情报已取得</Text>
+	<Text type="0" align="2" value="4of4IntelligenceItemsRetrieved" size="1">4 / 4情报已取得</Text>
+	
+	<Text type="0" align="2" value="1of4MixingItemsDestroyed" size="1">1 / 4混合设备已破坏</Text>
+	<Text type="0" align="2" value="2of4MixingItemsDestroyed" size="1">2 / 4混合设备已破坏</Text>
+	<Text type="0" align="2" value="3of4MixingItemsDestroyed" size="1">3 / 4混合设备已破坏</Text>
+	
+	<Text type="0" align="2" value="1of2RadiosDestroyed" size="1">1 / 2无线电已破坏</Text>
+	<Text type="0" align="2" value="2of2RadiosDestroyed" size="1">2 / 2无线电已破坏</Text>
+	<Text type="0" align="2" value="CommunicationsDestroyed" size="1">通讯设备全部已破坏</Text>
+	<Text type="0" align="2" value="FuelDumpDestroyed" size="1">燃料存放点已摧毁</Text>
+	<Text type="0" align="2" value="1of2ArmsDumpsDestroyed" size="1">1 / 2武器存放点已摧毁</Text>
+	<Text type="0" align="2" value="2of2ArmsDumpsDestroyed" size="1">2 / 2武器存放点已摧毁</Text>
+	<Text type="0" align="2" value="1of3SAMSitesDestroyed" size="1">1 / 3萨姆导弹已摧毁</Text>
+	<Text type="0" align="2" value="2of3SAMSitesDestroyed" size="1">2 / 3萨姆导弹已摧毁</Text>
+	<Text type="0" align="2" value="AirDefensesDestroyed" size="1">全部萨姆导弹已摧毁</Text>
+	<Text type="0" align="2" value="1of2FuelDumpsDestroyed" size="1">1 / 2燃料存放点已摧毁</Text>
+	<Text type="0" align="2" value="2of2FuelDumpsDestroyed" size="1">2 / 2燃料存放点已摧毁</Text>
+	<Text type="0" align="2" value="FuelDumpsDestroyed" size="1">全部燃料存放点已摧毁</Text>
+	<Text type="0" align="2" value="1of4WarheadsDisabled" size="1">1 /4弹头已解除</Text>
+	<Text type="0" align="2" value="2of4WarheadsDisabled" size="1">2 /4弹头已解除</Text>
+	<Text type="0" align="2" value="3of4WarheadsDisabled" size="1">3 /4弹头已解除</Text>
+	<Text type="0" align="2" value="AllWarheadsDisabled" size="1">全部弹头已解除</Text>
+	<Text type="0" align="2" value="1of3ConsolesDestroyed" size="1">1 / 3控制台已破坏</Text>
+	<Text type="0" align="2" value="2of3ConsolesDestroyed" size="1">2 / 3控制台已破坏</Text>
+	<Text type="0" align="2" value="3of3ConsolesDestroyed" size="1">3 / 3控制台已破坏</Text>
+	<Text type="0" align="2" value="ControlConsolesDestroyed" size="1">控制台已破坏</Text>
+	<Text type="0" align="2" value="AllConsolesDestroyed" size="1">全部控制台已破坏</Text>
+	
+	<Text type="0" align="2" value="DataBlock1of2Uploaded" size="1">1 / 2数据块已解除</Text>
+	<Text type="0" align="2" value="DataBlock2of2Uploaded" size="1">2 / 2数据块已解除</Text>
+	
+	<Text type="0" align="2" value="1of2ValvesDestroyed" size="1">1 / 2阀门已摧毁</Text>
+	<Text type="0" align="2" value="PumpValvesDestroyed" size="1">全部阀门已摧毁</Text>
+	
+	<Text type="0" align="2" value="1of2TracersPlanted" size="1">1 / 2定位器已安装</Text>
+	<Text type="0" align="2" value="2of2TracersPlanted" size="1">2 / 2定位器已安装</Text>
+	
+	<Text type="0" align="2" value="FuelTankDestroyed" size="1">燃料罐已摧毁</Text>
+	<Text type="0" align="2" value="PlantC4" size="1">安放C4</Text>
+	<Text type="0" align="2" value="SingleShotSelected" size="1">单发模式</Text>
+	<Text type="0" align="2" value="BurstFireSelected" size="1">点射模式</Text>
+	<Text type="0" align="2" value="FullAutoSelected" size="1">全自动模式</Text>
+	<Text type="0" align="2" value="RifleGrenadeSelected" size="1">枪榴弹模式</Text>
+	<Text type="0" align="2" value="LaserOn" size="1">激光瞄准器-打开</Text>
+	<Text type="0" align="2" value="LaserOff" size="1">激光瞄准器-关闭</Text>
+	<Text type="0" align="2" value="QuickThrow:Flashbang_" size="1">快速投掷:闪光弹_</Text>
+	<Text type="0" align="2" value="QuickThrow:SmokeGrenade_" size="1">快速投掷:烟雾弹_</Text>
+	<Text type="0" align="2" value="QuickThrow:FragGrenade_" size="1">快速投掷:破片手雷_</Text>
+	<Text type="0" align="2" value="QuickThrow:WPGrenade_" size="1">快速投掷:白磷手雷_</Text>
+	<Text type="0" align="2" value="QuickFire:RifleGrenade_" size="1">快速发射:枪榴弹_</Text>
+	<Text type="0" align="2" value="RemoteSelected" size="1">遥控模式</Text>
+	<Text type="0" align="2" value="ProximitySelected" size="1">触发模式</Text>
+	<Text type="0" align="2" value="TeamArmed" size="1">小队已武装</Text>
+	<Text type="0" align="2" value="TeamAssembled" size="1">小队集结完毕</Text>
+	<Text type="0" align="2" value="NewPrimaryObjective" size="1">新主要目标</Text>
+	<Text type="0" align="2" value="NewSecondaryObjective" size="1">新次要目标</Text>
+	<Text type="0" align="2" value="ArmoryFound" size="1">装备已找到</Text>
+	<Text type="0" align="2" value="MotorPoolFound" size="1">停车场已找到</Text>
+	<Text type="0" align="2" value="CompoundSecured" size="1">化工厂已安全</Text>
+	<Text type="0" align="2" value="FactoryInfiltrated" size="1">工厂已进入</Text>
+	<Text type="0" align="2" value="DrugMixersDestroyed" size="1">混合设备已摧毁</Text>
+	<Text type="0" align="2" value="MandelCaptured" size="1">已抓获曼德尔</Text>
+	<Text type="0" align="2" value="LaserDesignatorSecured" size="1">激光定位器已取回</Text>
+	<Text type="0" align="2" value="HelipadSecured" size="1">停机坪已安全</Text>
+	<Text type="0" align="2" value="TanksDesignatedforAirStrike" size="1">已为空袭定位储藏罐</Text>
+	<Text type="0" align="2" value="SenatorRescued" size="1">参议员已获救</Text>
+	<Text type="0" align="2" value="AreaSecured" size="1">区域已安全</Text>
+	<Text type="0" align="2" value="ExtractionPointSecured" size="1">撤离点已安全</Text>
+	<Text type="0" align="2" value="PoliceAssisted" size="1">已援助警察</Text>
+	<Text type="0" align="2" value="MetroStationSecured" size="1">地铁站已安全</Text>
+	<Text type="0" align="2" value="DirtyBombSecured" size="1">脏弹已安全</Text>
+	<Text type="0" align="2" value="DirtyBombDefused" size="1">脏弹已拆除</Text>
+	<Text type="0" align="2" value="BombDetonated" size="1">脏弹被引爆了</Text>
+	<Text type="0" align="2" value="CommsAntennaDesignated" size="1">通讯天线已定位</Text>
+	<Text type="0" align="2" value="Counter-AttackRepulsed" size="1">已击退敌人反击</Text>
+	<Text type="0" align="2" value="SarinShipmentTagged" size="1">已标记沙林毒气瓶</Text>
+	<Text type="0" align="2" value="BlueTeamRelieved" size="1">蓝队已安全</Text>
+	<Text type="0" align="2" value="AMemberofBlueTeamHasBeenKilled" size="1">一名蓝队成员阵亡!</Text>
+	<Text type="0" align="2" value="AliciaRescued" size="1">艾丽莎已获救</Text>
+	<Text type="0" align="2" value="CourtyardSecured" size="1">庭院已安全</Text>
+	<Text type="0" align="2" value="CommandBunkerDesignated" size="1">指挥掩体已被标记</Text>
+	<Text type="0" align="2" value="IntelligenceRecovered" size="1">情报已取得</Text>
+	<Text type="0" align="2" value="SarinShipmentsTagged" size="1">已标记沙林毒气瓶</Text>
+	<Text type="0" align="2" value="GeneratorDestroyed" size="1">发电机已摧毁</Text>
+	<Text type="0" align="2" value="TruckSecured" size="1">卡车已安全</Text>
+	<Text type="0" align="2" value="TruckEscorted" size="1">卡车护送完成</Text>
+	<Text type="0" align="2" value="TheSarinTruckHasBeenDestroyed" size="1">沙林卡车被摧毁!</Text>
+	<Text type="0" align="2" value="MonitoringStationSecured" size="1">控制台已安全</Text>
+	<Text type="0" align="2" value="LZSecured" size="1">着陆点已安全</Text>
+	<Text type="0" align="2" value="ReactorControlRoomSecured" size="1">反应堆控制室已安全</Text>
+	<Text type="0" align="2" value="MeltdownPrevented" size="1">已阻止熔毁</Text>
+	<Text type="0" align="2" value="AlanConnorsFound" size="1">已找到艾伦·康纳斯</Text>
+	<Text type="0" align="2" value="CommsTowerDesignated" size="1">信号塔已被标记</Text>
+	<Text type="0" align="2" value="DatabaseRecovered" size="1">数据库已获取</Text>
+	<Text type="0" align="2" value="ComputerDestroyed" size="1">计算机已摧毁</Text>
+	<Text type="0" align="2" value="KlerberNeutralized" size="1">克鲁伯已被消灭</Text>
+	<Text type="0" align="2" value="StrachenCaptured" size="1">已抓获斯特拉肯</Text>
+	<Text type="0" align="2" value="TeamRegrouped" size="1">已重组小队</Text>
+	<Text type="0" align="2" value="AAPositionsDestroyed" size="1">全部防空阵地已摧毁</Text>
+	<Text type="0" align="2" value="BaseEntranceSecured" size="1">基地入口已安全</Text>
+	<Text type="0" align="2" value="AccessPointSecured" size="1">底层入口已安全</Text>
+	<Text type="0" align="2" value="MandelNeutralized" size="1">曼德尔已被消灭</Text>
+	<!--命令选单-->
+	<Text type="0" align="0" value="1HoldPosition" size="1">1 保持位置</Text>
+	<Text type="0" align="0" value="1FollowMe" size="1">1 跟我来</Text>
+	<Text type="0" align="0" value="1HealMe" size="1">1 治疗我</Text>
+	<Text type="0" align="0" value="2FireAtWill" size="1">2 自由开火</Text>
+	<Text type="0" align="0" value="2HoldFire" size="1">2 停止射击</Text>
+	<Text type="0" align="0" value="3NoContext" size="1">3 无命令</Text>
+	<Text type="0" align="0" value="3RunTo" size="1">3 移动到</Text>
+	<Text type="0" align="0" value="3StealthTo" size="1">3 潜行到</Text>
+	<Text type="0" align="0" value="3PlantC4" size="1">3 安放C4</Text>
+	<Text type="0" align="0" value="3DetonateC4" size="1">3 引爆C4</Text>
+	
+	<Text type="0" align="0" value="3PickUp" size="1">3 捡起</Text>
+	<Text type="0" align="0" value="3Mount" size="1">3 操作</Text>
+	<Text type="0" align="0" value="3Kill" size="1">3 干掉他</Text>
+	<Text type="0" align="0" value="3Press" size="1">3 按下</Text>
+	<Text type="0" align="0" value="3Open" size="1">3 打开</Text>
+	<Text type="0" align="0" value="3REPAIR" size="1">3 维修</Text>
+	<Text type="0" align="0" value="3Embark" size="1">3 上车</Text>
+	<Text type="0" align="0" value="3Disembark" size="1">3 下车</Text>
+	<Text type="0" align="0" value="3PlantClaymore" size="1">3 安放阔刀地雷</Text>
+	<Text type="0" align="0" value="3Heal" size="1">3 治疗</Text>
+	<Text type="0" align="0" value="3HealBradley" size="1">3 治疗布拉德利</Text>
+	<Text type="0" align="0" value="3HealJones" size="1">3 治疗琼斯</Text>
+	<Text type="0" align="0" value="3HealConnors" size="1">3 治疗康纳斯</Text>
+	<Text type="0" align="0" value="3HealFoley" size="1">3 治疗弗利</Text>
+	<Text type="0" align="0" value="3HealSherman" size="1">3 治疗希尔曼</Text>
+	<Text type="0" align="0" value="3HealSenator" size="1">3 治疗参议员</Text>
+	<Text type="0" align="0" value="3HealMandel" size="1">3 治疗曼德尔</Text>
+	<Text type="0" align="0" value="3HealChoi" size="1">3 治疗崔</Text>
+	<Text type="0" align="0" value="3HealAlicia" size="1">3 治疗艾丽莎</Text>
+	<Text type="0" align="0" value="3HealOrlov" size="1">3 治疗奥尔夫</Text>
+	<Text type="0" align="0" value="3HealFranklin" size="1">3 治疗富兰克林</Text>
+	
+	<Text type="0" align="0" value="3Shield" size="1">3 掩护</Text>
+	<Text type="0" align="0" value="3ShieldBradley" size="1">3 掩护布拉德利</Text>
+	<Text type="0" align="0" value="3ShieldJones" size="1">3 掩护琼斯</Text>
+	<Text type="0" align="0" value="3ShieldConnors" size="1">3 掩护康纳斯</Text>
+	<Text type="0" align="0" value="3ShieldFoley" size="1">3 掩护弗利</Text>
+	<Text type="0" align="0" value="3ShieldSherman" size="1">3 掩护希尔曼</Text>
+	<Text type="0" align="0" value="3ShieldSenator" size="1">3 掩护参议员</Text>
+	<Text type="0" align="0" value="3ShieldChoi" size="1">3 掩护崔</Text>
+	<Text type="0" align="0" value="3ShieldMandel" size="1">3 掩护曼德尔</Text>
+	<Text type="0" align="0" value="3ShieldAlicia" size="1">3 掩护艾丽莎</Text>
+	<Text type="0" align="0" value="3ShieldOrlov" size="1">3 掩护奥尔夫</Text>
+	<Text type="0" align="0" value="3ShieldFranklin" size="1">3 掩护富兰克林</Text>
+	<Text type="0" align="0" value="4DelayOrder" size="1">4 布署命令</Text>
+	<Text type="0" align="0" value="4DelayOff" size="1">4 取消布署</Text>
+	<Text type="0" align="0" value="5HitTheDirt" size="1">5 卧倒</Text>
+	<Text type="0" align="0" value="5OnYourFeet" size="1">5 起立</Text>
+	<!--特殊物品-->
+	<Text type="0" align="2" value="Bradley'sBackpack" size="1">布拉德利的背包</Text>
+	<Text type="0" align="2" value="Jones'sBackpack" size="1">琼斯的背包</Text>
+	<Text type="0" align="2" value="Connors'sBackpack" size="1">康纳斯的背包</Text>
+	<Text type="0" align="2" value="Foley'sBackpack" size="1">弗利的背包</Text>
+	<Text type="0" align="2" value="TerroristDataCD" size="1">恐怖份子数据光盘</Text>
+	<Text type="0" align="2" value="TerroristDocuments" size="1">恐怖份子文件</Text>
+	<Text type="0" align="2" value="VideoTape" size="1">视频卷带</Text>
+	<Text type="0" align="2" value="TerroristMap" size="1">恐怖份子的地图</Text>
+	<Text type="0" align="0" value="ExtractionPoint" size="1">撤离点</Text>
+	<Text type="0" align="0" value="DrugMixers" size="1">毒品混合设备</Text>
+	<Text type="0" align="0" value="ArmsDump" size="1">武器存放点</Text>
+	<Text type="0" align="0" value="FuelDump" size="1">燃料存放点</Text>
+	<Text type="0" align="0" value="SAMSite" size="1">萨姆火箭发射台</Text>
+	<Text type="0" align="0" value="MotorPool" size="1">停车场</Text>
+	<Text type="0" align="0" value="DoorRelease" size="1">门的开关</Text>
+	<Text type="0" align="0" value="CellDoorRelease" size="1">门的开关</Text>
+	<Text type="0" align="0" value="GateRelease" size="1">大门开关</Text>
+	<Text type="0" align="0" value="Alarm" size="1">警报</Text>
+	<Text type="0" align="0" value="Radio" size="1">无线电</Text>
+	<Text type="0" align="0" value="FuelTank" size="1">燃料罐</Text>
+	<Text type="0" align="0" value="EthanolTanks" size="1">乙醇储藏罐</Text>
+	<Text type="0" align="0" value="CommsAntenna" size="1">通讯天线</Text>
+	<Text type="0" align="0" value="SarinShipment" size="1">沙林毒气瓶</Text>
+	<Text type="0" align="0" value="ControlConsole" size="1">控制台</Text>
+	<Text type="0" align="0" value="Laptop" size="1">笔记本电脑</Text>
+	<Text type="0" align="0" value="PumpValve" size="1">泵的阀门</Text>
+	<Text type="0" align="0" value="PowerGenerator" size="1">发电机</Text>
+	<Text type="0" align="0" value="Truck" size="1">卡车</Text>
+	<Text type="0" align="0" value="KeyCard" size="1">钥匙卡</Text>
+	<Text type="0" align="0" value="Barricade" size="1">路障</Text>
+	<Text type="0" align="0" value="MonitoringStation" size="1">监测台</Text>
+	<Text type="0" align="0" value="LZ" size="1">着陆点</Text>
+	<Text type="0" align="0" value="ReactorControlConsole" size="1">反应堆控制台</Text>
+	<Text type="0" align="0" value="LowerLevelAccessCode" size="1">底层通行代码</Text>
+	<Text type="0" align="0" value="SwipeCardLock" size="1">磁卡门锁</Text>
+	<Text type="0" align="0" value="Database" size="1">数据库</Text>
+	<Text type="0" align="0" value="MainComputer" size="1">主计算机</Text>
+	<Text type="0" align="0" value="Pick-UpPoint" size="1">运输点</Text>
+	<Text type="0" align="0" value="AAPosition" size="1">防空机枪组</Text>
+	<Text type="0" align="0" value="DoorMechanism" size="1">大门机组</Text>
+	<Text type="0" align="0" value="MainDoorLock" size="1">主门锁</Text>
+	<Text type="0" align="0" value="MainDoorRelease" size="1">主门开关</Text>
+	<Text type="0" align="0" value="Warhead" size="1">弹头</Text>
+	<Text type="0" align="0" value="SecondConsole" size="1">第二控制台</Text>
+	<!--装备-->
+	<Text type="0" align="2" value="LaserDesignator" size="1">激光定位器</Text>
+	<Text type="0" align="2" value="ClaymoreDetonator" size="1">阔刀地雷遥控器</Text>
+	<Text type="0" align="2" value="RemoteDetonator" size="1">遥控器</Text>
+	<Text type="0" align="2" value="Claymore" size="1">阔刀反步兵地雷</Text>
+	<Text type="0" align="2" value="Claymore_" size="1">阔刀反步兵地雷_</Text>
+	<Text type="0" align="2" value="ATMine" size="1">反坦克地雷</Text>
+	<!--手枪-->
+	<Text type="0" align="2" value="GSh18Pistol" size="1">Gsh18手枪</Text>
+	<Text type="0" align="2" value="GSh18Pistol_" size="1">Gsh18手枪_</Text>
+	<Text type="0" align="2" value="GSh18Ammo" size="1">Gsh18弹药</Text>
+	<Text type="0" align="2" value="GSh18Ammo_" size="1">Gsh18弹药_</Text>
+	<Text type="0" align="2" value="FN57Pistol" size="1">FN57手枪</Text>
+	<Text type="0" align="2" value="FN57Pistol_" size="1">FN57手枪_</Text>
+	<Text type="0" align="2" value="FN57Ammo" size="1">FN57弹药</Text>
+	<Text type="0" align="2" value="FN57Ammo_" size="1">FN57弹药_</Text>
+	<Text type="0" align="2" value="MakarovPistol" size="1">马卡洛夫手枪</Text>
+	<Text type="0" align="2" value="MakarovPistol_" size="1">马卡洛夫手枪_</Text>
+	<Text type="0" align="2" value="DesertEagle" size="1">沙漠之鹰</Text>
+	<Text type="0" align="2" value="DesertEagle_" size="1">沙漠之鹰_</Text>
+	<Text type="0" align="2" value="Mk23Pistol" size="1">Mk23手枪</Text>
+	<Text type="0" align="2" value="Mk23SilencedPistol" size="1">Mk23消音手枪</Text>
+	<Text type="0" align="2" value="Mk23PistolTrainingAmmo" size="1">Mk23手枪训练弹</Text>
+	<Text type="0" align="2" value="BerettaPistolSilenced" size="1">贝雷塔消音手枪</Text>
+	<!--冲锋枪-->
+	<Text type="0" align="2" value="Uzi9mmSMG" size="1">Uzi冲锋枪</Text>
+	<Text type="0" align="2" value="Uzi9mmSMG_" size="1">Uzi冲锋枪_</Text>
+	<Text type="0" align="2" value="Uzi9mmAmmo_" size="1">Uzi弹药_</Text>
+	<Text type="0" align="2" value="Uzi9mmAmmo" size="1">Uzi弹药</Text>
+	<Text type="0" align="2" value="MP5SD3SilencedSMG" size="1">MP5 SD3消音冲锋枪</Text>
+	<Text type="0" align="2" value="MP5SD3Ammo" size="1">MP5 SD3弹药</Text>
+	<Text type="0" align="2" value="MP5SD3Ammo_" size="1">MP5 SD3弹药_</Text>
+	<Text type="0" align="2" value="UMPSilencedSMG" size="1">UMP消音冲锋枪</Text>
+	<Text type="0" align="2" value="UMPSMG" size="1">UMP冲锋枪</Text>
+	<Text type="0" align="2" value="UMPSMG_" size="1">UMP冲锋枪_</Text>
+	<Text type="0" align="2" value="UMPAmmo" size="1">UMP弹药</Text>
+	<Text type="0" align="2" value="UMPAmmo_" size="1">UMP弹药_</Text>
+	<Text type="0" align="2" value="MAC10SilencedSMG" size="1">Mac10消音冲锋枪</Text>
+	<Text type="0" align="2" value="MAC10Ammo" size="1">Mac10弹药</Text>
+	<Text type="0" align="2" value="MAC10Ammo_" size="1">Mac10弹药_</Text>
+	<Text type="0" align="2" value="P90SMG" size="1">P90冲锋枪</Text>
+	<Text type="0" align="2" value="M8SilencedSMG" size="1">M8消音冲锋枪</Text>
+	<!--突击步枪-->	
+	<Text type="0" align="2" value="M4A1AssaultRifle" size="1">M4A1突击步枪</Text>
+	<Text type="0" align="2" value="M4A1Ammo" size="1">M4A1弹药</Text>
+	<Text type="0" align="2" value="M4A1Ammo_" size="1">M4A1弹药</Text>
+	<Text type="0" align="2" value="40mmRifleGrenades" size="1">40mm枪榴弹</Text>
+	<Text type="0" align="2" value="QBZ97AssaultRifle" size="1">QBZ97突击步枪</Text>
+	<Text type="0" align="2" value="QBZ97AssaultRifle_" size="1">QBZ97突击步枪_</Text>
+	<Text type="0" align="2" value="QBZ97Ammo" size="1">QBZ97弹药</Text>
+	<Text type="0" align="2" value="QBZ97Ammo_" size="1">QBZ97弹药_</Text>
+	<Text type="0" align="2" value="AK-47AssaultRifle" size="1">AK-47突击步枪</Text>
+	<Text type="0" align="2" value="AK-47AssaultRifle_" size="1">AK-47突击步枪_</Text>
+	<Text type="0" align="2" value="AK-47Ammo" size="1">AK-47弹药</Text>
+	<Text type="0" align="2" value="AK-47Ammo_" size="1">AK-47弹药_</Text>
+	<Text type="0" align="2" value="K1AssaultRifle" size="1">K1突击步枪</Text>
+	<Text type="0" align="2" value="K1Ammo" size="1">K1弹药</Text>
+	<Text type="0" align="2" value="K1Ammo_" size="1">K1弹药_</Text>
+	<Text type="0" align="2" value="G36KAssaultRifle" size="1">G36K突击步枪</Text>
+	<Text type="0" align="2" value="G36KAssaultRifle_" size="1">G36K突击步枪_</Text>
+	<Text type="0" align="2" value="G36KAmmo" size="1">G36K弹药</Text>
+	<Text type="0" align="2" value="G36KAmmo_" size="1">G36K弹药_</Text>
+	<Text type="0" align="2" value="XM8AssaultRifle" size="1">XM8突击步枪</Text>
+	<Text type="0" align="2" value="XM8RifleTrainingAmmo" size="1">XM8突击步枪训练弹</Text>
+	<Text type="0" align="2" value="FNF2000AssaultRifle" size="1">FN F2000突击步枪</Text>
+	<Text type="0" align="2" value="M8AssaultRifle" size="1">M8突击步枪</Text>
+	<!--狙击步枪-->
+	<Text type="0" align="2" value="DragunovSniperRifle" size="1">SVD狙击步枪</Text>
+	<Text type="0" align="2" value="DragunovSniperRifle_" size="1">SVD狙击步枪_</Text>
+	<Text type="0" align="2" value="DragunovAmmo" size="1">SVD弹药</Text>
+	<Text type="0" align="2" value="DragunovAmmo_" size="1">SVD弹药_</Text>
+	<Text type="0" align="2" value="VSSSilencedSniperRifle" size="1">VSS消音狙击步枪</Text>
+	<Text type="0" align="2" value="VSSSilencedSniperRifle_" size="1">VSS消音狙击步枪_</Text>
+	<Text type="0" align="2" value="VSSSniperRifleAmmo" size="1">VSS弹药</Text>
+	<Text type="0" align="2" value="VSSSniperRifleAmmo_" size="1">VSS弹药_</Text>
+	<Text type="0" align="2" value="XM8SniperRifle" size="1">XM8射手步枪</Text>
+	<Text type="0" align="2" value="XM8SniperTrainingAmmo" size="1">XM8射手步枪训练弹</Text>
+	<Text type="0" align="2" value="DSR-1SniperRifle" size="1">DSR-1狙击步枪</Text>
+	<Text type="0" align="2" value="DSR-1Ammo" size="1">DSR-1弹药</Text>
+	<Text type="0" align="2" value="DSR-1Ammo_" size="1">DSR-1弹药_</Text>
+	<Text type="0" align="2" value="WA2000SniperRifle" size="1">WA2000狙击步枪</Text>
+	<Text type="0" align="2" value="M8SniperRifle" size="1">M8狙击步枪</Text>
+	<Text type="0" align="2" value="BarrettM99SniperRifle" size="1">巴雷特M99狙击步枪</Text>
+	<!--机枪-->
+	<Text type="0" align="2" value="AK/PKMLMG" size="1">AK/PKM轻机枪</Text>
+	<Text type="0" align="2" value="AK/PKMLMG_" size="1">AK/PKM轻机枪_</Text>
+	<Text type="0" align="2" value="AK/PKMLMGAmmo" size="1">AK/PKM弹药</Text>
+	<Text type="0" align="2" value="AK/PKMLMGAmmo_" size="1">AK/PKM弹药_</Text>
+	<Text type="0" align="2" value="M60E3LMG" size="1">M60E3轻机枪</Text>
+	<Text type="0" align="2" value="M60E3LMGAmmo" size="1">M60E3弹药</Text>
+	<Text type="0" align="2" value="M60E3LMGAmmo_" size="1">M60E3弹药_</Text>
+	<Text type="0" align="2" value="VektorLMG" size="1">维克托SS-77轻机枪</Text>
+	<Text type="0" align="2" value="VektorLMG_" size="1">维克托SS-77轻机枪_</Text>
+	<Text type="0" align="2" value="VektorLMGAmmo" size="1">SS-77弹药</Text>
+	<Text type="0" align="2" value="VektorLMGAmmo_" size="1">SS-77弹药_</Text>
+	<Text type="0" align="2" value="M249SAWLMG" size="1">M249班用轻机枪</Text>
+	<Text type="0" align="2" value="XM8SquadLMG" size="1">XM8班用轻机枪</Text>
+	<Text type="0" align="2" value="FNMAGLMG" size="1">FN MAG轻机枪</Text>
+	<Text type="0" align="2" value="M8SquadLMG" size="1">M8班用轻机枪</Text>
+	<!--霰弹枪-->
+	<Text type="0" align="2" value="M870CSShotgun" size="1">M870CS霰弹枪</Text>
+	<Text type="0" align="2" value="M870CSShotgun_" size="1">M870CS霰弹枪_</Text>
+	<Text type="0" align="2" value="ShotgunAmmo" size="1">M870CS弹药</Text>
+	<Text type="0" align="2" value="ShotgunAmmo_" size="1">M870CS弹药_</Text>
+	<Text type="0" align="2" value="StrikerShotgun" size="1">突袭者霰弹枪</Text>
+	<Text type="0" align="2" value="StrikerAmmo" size="1">突袭者弹药</Text>
+	<Text type="0" align="2" value="StrikerAmmo_" size="1">突袭者弹药_</Text>
+	<Text type="0" align="2" value="JackhammerShotgun" size="1">气锤霰弹枪</Text>
+	<Text type="0" align="2" value="JackhammerAmmo" size="1">气锤弹药</Text>
+	<Text type="0" align="2" value="JackhammerAmmo_" size="1">气锤弹药_</Text>
+	<!--反坦克武器-->
+	<Text type="0" align="2" value="RPG7" size="1">RPG-7反坦克火箭</Text>
+	<Text type="0" align="2" value="RPG7_" size="1">RPG-7反坦克火箭_</Text>
+	<Text type="0" align="2" value="RPG-18" size="1">RPG-18反坦克火箭</Text>
+	<Text type="0" align="2" value="RPG-18_" size="1">RPG-18反坦克火箭_</Text>
+	<Text type="0" align="2" value="LAW66" size="1">LAW 66反坦克武器</Text>
+	<Text type="0" align="2" value="MBTLAW" size="1">MBT反坦克武器</Text>
+	<!--爆炸物-->
+	<Text type="0" align="2" value="SmokeGrenade" size="1">烟雾弹</Text>
+	<Text type="0" align="2" value="SmokeGrenade_" size="1">烟雾弹_</Text>
+	<Text type="0" align="2" value="FragGrenade" size="1">破片手雷</Text>
+	<Text type="0" align="2" value="FragGrenade_" size="1">破片手雷_</Text>
+	<Text type="0" align="2" value="FlashbangGrenade" size="1">闪光弹</Text>
+	<Text type="0" align="2" value="FlashbangGrenade_" size="1">闪光弹_</Text>
+	<Text type="0" align="2" value="WPGrenade" size="1">白磷手雷</Text>
+	<Text type="0" align="2" value="WPGrenade_" size="1">白磷手雷_</Text>
+	<Text type="0" align="2" value="C4Detonator" size="1">C4遥控器</Text>
+	<Text type="0" align="2" value="C4Charge" size="1">C4炸药</Text>
+	<Text type="0" align="2" value="C4Charge_" size="1">C4炸药_</Text>
+	<Text type="0" align="2" value="MedicalKit_" size="1">医疗包_</Text>
+	<Text type="0" align="2" value="MedicalKit" size="1">医疗包</Text>
+	<!--带括号标记的文本-->
+	<Text type="0" align="2" value="[LOADING.]" size="1">载入中...</Text>
+	<Text type="1" align="3" value="[neelingandlyingproneimprovesyouraccuracyandrecoil.Italsomakesyouasmallertarget]" size="1">蹲下和趴下可以提高你的准确性并减少武器的后坐力,同时也让你成为一个更小的目标.</Text>
+	<Text type="1" align="3" value="[ovingandfiringdecreasesyouraccuracy.Heavyweaponsandsniperriflesarehighlyinaccuratewhenfiredonthemove]" size="1">移动射击会降低你的准确性,重型武器和狙击步枪在移动中射击将更加不准确.</Text>
+	<Text type="1" align="3" value="[seAimModetoimproveyouraccuracy]" size="1">使用瞄准模式来提高你的准确性.</Text>
+	<Text type="1" align="3" value="[anyweaponshavedifferentfiringmodes.Formaximumcombateffectivenesslearneachweapon'sstrengthsandweaknesses]" size="1">大部分武器都有不同的射击模式,了解每种武器的优劣势可以获得最大的战斗效果,</Text>
+	
+	<Text type="1" align="3" value="[oundedsoldierscancallforfirstaidusingtheOrders]" size="1">受伤的队员可以使用命令呼叫救援</Text>
+	<Text type="1" align="3" value="[seteamworktodefeattheenemy.Setupcrossfiresandbepreparedtogivecoveringfiretoanothersoldier]" size="1">团队合作才能打败敌人.设置交叉火力,并时刻准备给另一个队员提供火力掩护</Text>
+	<Text type="1" align="3" value="[heOrdercursorisausefulwaytomoveyoursquadintopositionquickly]" size="1">使用命令光标可以让你的小队迅速进入指定位置</Text>
+	<Text type="1" align="3" value="[sethemedicalkittohealMIAsoldiers]" size="1">使用医疗包治疗倒地的队员</Text>
+	<Text type="1" align="3" value="[edalsareawardedforscoringahighnumberofkills]" size="1">勋章是高击杀分数的象征</Text>
+	<Text type="1" align="3" value="[laymoresareusefultoprotectyourrear.BychangingtheirsettingsintheInventory,youcanusethemasproximityminesorremotelydetonatethemusingtheClaymoreDetonator]" size="1">阔刀地雷可有效的保护你的后方.通过改变它们模式,你可以使用它们作为近距离触发地雷或远程引爆的遥控炸弹</Text>
+	<Text type="1" align="3" value="[nti-tankweaponsareneededtodestroyenemyarmor.Usetheseweaponswisely]" size="1">反坦克武器需要用来摧毁敌人的装甲单位,请明智地使用这些武器</Text>
+	<Text type="1" align="3" value="[mokegrenadescancreatecoverforanadvancingsquad,buttheyalsoattractenemyfire.Smokegrenadesareespeciallyeffectiveagainsttanks]" size="1">烟雾弹可以为前进的小队提供掩护,但也会吸引敌人的火力,不过烟雾弹对坦克特别有效.</Text>
+	<Text type="1" align="3" value="[rawlthroughminefieldstoavoiddetonatingthemines]" size="1">爬过雷区以避免引爆地雷.</Text>
+	<Text type="1" align="3" value="[nopenwindowoffersaquickrouteintoaroomallowingyoursoldierstovaultinratherthanusingthedoor]" size="1">一扇打开的窗户提供了一个快速进入房间的路径,可以让你的小队翻进去,而不使用门.</Text>
+	<Text type="1" align="3" value="[ttackingmainbattletanksheadonissuicide.Alwaystrytooutflankarmoredvehiclesandhittheirweakerreararmor]" size="1">正面攻击坦克通常不可取.试着攻击防御较弱的侧面装甲和后装甲.</Text>
+	<Text type="1" align="3" value="[nti-tankminesareusefulforambushingenemyarmor,butrememberthattheminearmsitselfafteracoupleofsecondsandwillexplodeifanythinggetsneartoit]" size="1">反坦克地雷用来伏击敌人的载具很有用,但是地雷会在安放几秒钟后被激活,此时如果有东西靠近它它就会爆炸.</Text>
+	<Text type="1" align="3" value="[fyouneedtotakeoutanenemysentryquietly,usesilencedweaponsorthecombatknife]" size="1">如果你需要安静地干掉一个哨兵,请使用消音武器或战斗匕首.</Text>
+	<Text type="1" align="3" value="[fyoufindyourselfrunninglowonammo,trysearchingcapturedenemypositionsforweaponsandammo]" size="1">如果你发现自己的弹药不足,尝试搜索敌人阵地的武器和弹药.</Text>
+	<Text type="1" align="3" value="[eepyoursoldiersalive.Ifasoldierdies,youwillfailthemission]" size="1">让你的队员活着,如果任何一个队员阵亡,你的任务就会失败.</Text>
+	<Text type="1" align="3" value="[eaningaroundcoverpresentsasmallertargettotheenemy.Youcanfireweapons,throwgrenadesandissueorderswhileleaning]" size="1">倾斜掩护只向敌人暴露一个较小的目标.你可以一边掩护一边向敌人射击,投掷手雷或发布指令.</Text>
+	<Text type="1" align="3" value="[ositionyourteamtogivemaximumcoveringfire.Thiscouldmeanthedifferencebetweensuccessandfailure]" size="1">确定小队的位置并时刻注意提供火力掩护,这可能关系着成功与失败.</Text>
+	<Text type="1" align="3" value="[seFlashbanggrenadestostuntheenemy.Flashbangsareespeciallyusefulwhenrescuinghostages]" size="1">使用闪光弹让敌人暂时失明.闪光弹在解救人质时特别有用.</Text>
+	<Text type="1" align="3" value="[sesmokegrenadestoblocktheenemy'slineofsight.Crawlthroughthesmoketoavoidbeinghitbyenemiesfiringwildlyintoit]" size="1">使用烟雾弹挡住敌人的视线.爬过烟雾,以避免被疯狂射击的敌人击中.</Text>
+	<Text type="1" align="3" value="[ehiclescanbeusedtomoveyourteamaroundquicklyandareusuallyequippedwithpowerfulweapons.ByusingtheOrdersyoucancommandteammemberstomountavehicle]" size="1">车辆可以用来快速移动你的小队,通常装备有强大的武器.您可以命令小队成员进入车辆.</Text>
+	<Text type="1" align="3" value="[ehiclescanbeusedtomoveyourteamaroundquicklyandareusuallyequippedwithpowerfulweapons.ByusingtheOrdersyoucancommandteammemberstomountavehicle]" size="1">车辆可以用来快速移动你的小队,通常装备有强大的武器.您可以命令小队成员进入车辆.</Text>
+	<Text type="1" align="3" value="[oucan'cook'agrenadebyholdingthefirebutton.Releasethefirebuttontothrowthecookedgrenade]" size="1">你可以通过按住射击键来"前摇"手榴弹.松开射击按钮即可投掷摇好的手雷.</Text>
+	<Text type="1" align="3" value="[elayedordersareausefulwaytosetupyoursquadbeforeassaultingenemypositions]" size="1">使用部署命令延迟发布命令,以在合适的时机突袭敌人.</Text>
+	<Text type="1" align="3" value="[henusingautomaticweapons,fireinshort,controlledburststoreducerecoilandincreaseyouraccuracy]" size="1">当使用自动武器时,间隔开火并控制点射火力以增加射击精度.</Text>
+
+	<Text type="1" align="3" value="[rofessionalsplayfair.Respectotherplayersatalltimes]" size="1">任何时候都要尊重其他玩家.</Text>
+	<Text type="1" align="3" value="[heckyourindividualstatstolearnhowtogainmedals]" size="1">查看你的个人数据来了解如何获得更多奖励.</Text>
+	<Text type="1" align="3" value="[layingthegamein'SurvivalMode'guaranteesahighscorebonus]" size="1">在"生存模式"下可以保证获得更高的分数奖励.</Text>
+	<Text type="1" align="3" value="[imetakentocompletethemissionisfactoredintoyourfinalscore.Keepyourobjectivesinmindatalltimes,operateasateam,andavoiddelays]" size="1">你完成任务所花费的时间会被计算到你的最终分数中.时刻牢记你的目标,坚持团队合作,避免无谓的拖延.</Text>
+	<Text type="1" align="3" value="[verybodyhastostartsomewhere.Treatnewplayerswithdignityandyou'llearntheirrespect]" size="1">每个人的起点都不一样.尊重新玩家,你也会得到他们的尊重.</Text>
+	<Text type="1" align="3" value="[layingthemissiononahigherdifficultysettingincreasesyourscorebonus]" size="1">在更高的难度下完成任务会的到更多的分数奖励.</Text>
+	<Text type="1" align="3" value="[layingwith'FriendlyFire'switchedonwillmakeyouvulnerabletoyourteammembers'attacks,butcouldearnyouabigscorebonus]" size="1">开启"友军伤害"会让你受到友军的攻击,但同时也会让你获得更多的分数奖励.</Text>
+	<Text type="1" align="3" value="[hecktheonlinescoreboardstoseehowyourankagainsttheworld]" size="1">查看在线记分板,看看你在世界上排名第几.</Text>
+	
+	<Text type="0" align="3" value="[5:14July15,200]" size="1">2006年7月15日5时14分</Text>
+	<Text type="0" align="3" value="[6:32July15,200]" size="1">2006年7月15日6时32分</Text>
+	<Text type="0" align="3" value="[7:05July15,200]" size="1">2006年7月15日7时05分</Text>
+	<Text type="0" align="3" value="[1:43November9,200]" size="1">2006年11月9日21时43分</Text>
+	<Text type="0" align="3" value="[7:56November10,200]" size="1">2006年11月10日7时56分</Text>
+	<Text type="0" align="3" value="[7:32November12,200]" size="1">2006年11月12日7时32分</Text>
+	<Text type="0" align="3" value="[7:08November13,200]" size="1">2006年11月13日17时08分</Text>
+	<Text type="0" align="3" value="[1:24November17,200]" size="1">2006年11月17日1时24分</Text>
+	<Text type="0" align="3" value="[6:02November28,200]" size="1">2006年11月28日6时02分</Text>
+	<Text type="0" align="3" value="[2:00December15,200]" size="1">2006年12月15日22时00分</Text>
+	<Text type="0" align="3" value="[0:06December16,200]" size="1">2006年12月16日20时06分</Text>
+	<Text type="0" align="3" value="[7:10December17,200]" size="1">2006年12月17日17时10分</Text>
+	<Text type="0" align="3" value="[9:31December22,200]" size="1">2006年12月22日9时31分</Text>
+	<Text type="0" align="3" value="[0:48December22,200]" size="1">2006年12月22日10时48分</Text>
+	
+	<Text type="1" align="3" value="[ntelligence-reports-the-presence-of-a-cocaine-manufacturing-factory-hidden-deep-in-the-Colombian-jungle.-You'll-make-a-High-Altitude-Low-Opening-'HALO'-insertion-at-night,-infiltrate-the-factory]" size="0">根据情报显示,哥伦比亚丛林深处有一座可卡因制造厂,你们要在晚上空降潜入工厂,并在所有毒品制造设备,储存罐和通讯设备上安装C4炸药,然后前往撤离点乘直升机离开.\n工厂由当地的一个贩毒恐怖组织看守.我们有理由相信卡尔·曼德尔就在工厂里,曼德尔被怀疑与多个国际恐怖组织有联系.据可靠消息表明,他还利用贩毒所得资助恐怖分子,抓住曼德尔并把他带到撤离点.\n这就是我们原本的计划,但它并没有朝那个方向发展.你们被抓,被折磨.你们必须逃离俘获你的人,找回你们的装备,然后完成最初的任务.</Text>
+	<Text type="1" align="3" value="[tleastoneenemyhelicoptergunshipisinyourvicinity.Satellitereconnaissancealsoindicatesthepresenceofenemymilitiaadvancingalongtheroadtoyourposition.Itisvitalthatyoumovequicklytoavoidcapture]" size="0">你们已经靠近院子的大门了,出了大门你们必须沿着大路往北前往工厂.\n这个区域至少有一架敌人的武装直升机在附近巡逻,而且卫星还发现一路上有不少敌人把守着各个路口,迅速行动以避免被捕是至关重要的.</Text>
+	<Text type="1" align="3" value="[ouhavereachedyourmissiontarget.CocainefromthismanufacturingfacilityissoldonthestreetsofNewYork,LosAngeles,Miami,LondonandParis.Itisbelievedthatthemone]" size="0">你们已经到达了目标地点.从这里生产的可卡因会在纽约,洛杉矶,迈阿密,伦敦和巴黎的大街上出售.\n据信,从这些毒品中获得的资金大部分被用于资助在菲律宾,韩国和车臣等地活动的恐怖组织,所以这个工厂必须被关闭.\n情报显示卡尔·曼德尔也在工厂里,他是民兵组织和各种国际恐怖组织的中间人.曼德尔必须被抓回接受审问.</Text>
+	<Text type="1" align="3" value="[inceFoley'sdisappearanceinColombiafourmonthsago,CarrieShermanhasbeenassignedasRedTeam'ssniper.Shermanhasreceivednumerouscitationsandhasworkedasasniperinstructorforcounter-terroristteams]" size="0">自从四个月前弗利在哥伦比亚失踪后,凯莉·希尔曼就被指派为红队的狙击手.希尔曼曾多次被引荐,并曾担任反恐小组的狙击训练教官.\n你们被派去保护参议员杰克·麦圭尔赴韩国执行外交任务.据情报表明,当参议员到达首尔时,可能会有人企图暗杀他.这次发生的袭击证实这一点,现在你们必须去营救参议员.</Text>
+	<Text type="1" align="3" value="[outhKoreanterroristshavekidnappedtheSenator'sdaughter,Alicia.ShewascapturedatthesametimetheattemptwasmadeontheSenator.SatellitereconnaissancehastrackedtheterroriststoanoldbunkercomplexdatingfromtheKoreanWar]" size="0">韩国恐怖分子绑架了参议员的女儿艾丽莎,她在恐怖分子企图杀害参议员的时候被绑架.\n蓝队将前往营救艾丽莎·麦奎尔并将她安全送到撤离点,你们要通过摧毁恐怖分子的燃料存放点和通讯天线来转移恐怖分子的注意力,同时也要留意更多的脏弹或其他恐怖主义武器.</Text>
+	<Text type="1" align="3" value="[rFranklinhastracedthesaringascylinderscapturedinSouthKoreatoaformerSovietpesticideplantintheUkraine.Yourteammustsecuretheplantanddisableallsarinmanufacturingequipment]" size="0">富兰克林博士通过在韩国缴获的沙林毒气瓶追踪到一座位于乌克兰的前苏联化工厂.\n你们必须清理工厂,并摧毁所有沙林毒气制造设备.尽可能多地上传你们发现的数据,我们需要有关恐怖分子及其组织的情报.\n追踪从这个地方运出的沙林毒气,以防止恐怖分子进行进一步的沙林袭击,这一点至关重要.由于此次任务紧迫,你们将在白天被投送到目标点,预计恐怖分子会进行激烈的抵抗.</Text>
+	<Text type="1" align="3" value="[hechenRebelshavesaringascylindersfromtheUkrainianchemicalplantonatruckheadingfortheRussianborder.ThetruckmustbecapturedanddeliveredsafelytotheRussians]" size="0">车臣叛军将乌克兰化工厂生产的沙林毒气瓶装在开往俄罗斯边境的卡车上.\n卡车必须被截获并安全交付给俄国军方.\n俄国军方已获悉你们的行动,正在接应点等着你们.彼得·奥尔夫上校将陪同你们执行此次任务.</Text>
+	<Text type="1" align="3" value="[hisnuclearplantisthesourceoftheradioactiveisotopesrecoveredinSouthKorea.ItlooksliketheChechenshavebeenstealingplutoniumfromhereandsellingittootherterroristgroups]" size="0">这座核电站是韩国发现的脏弹的原料来源.看起来是车臣人从这里窃取钚,然后卖给了其他恐怖组织.\n你的任务是保护核电站的安全,并阻止任何钚的转移.\n进入监测站,以确定核反应堆的状态.富兰克林博士会乘坐直升机巡查核电站,必要时将提供技术支持.</Text>
+	<Text type="1" align="3" value="[nderinterrogationoneoftheprisonerscapturedatthenuclearplantrevealedthelocationofaterrorcampsituatedintheNorthAfricandesert.Thiscamphasnowbeenidentifiedbysatellitereconnaissance]" size="0">在审讯中,一名在核电站被捕的囚犯透露了位于北非沙漠的恐怖分子营地的位置.这个营地现在已经被卫星发现.\n你们需要对营地进行突击,并收集其他情报资料.摧毁营地的防空系统,以允许对指挥所碉堡进行空袭.</Text>
+	<Text type="1" align="3" value="[trachen-has-surfaced-in-the-Philippines.-He-must-be-captured-and-interrogated-to-determine-who-he-is-working-for.-Sergeant-Alan-Connors-is-operating-as-a-mercenary-instructor-at-the-Golden-Dawn-terrorist-camp]" size="0">斯特拉肯的消息在菲律宾浮出水面.他必须被逮捕并接受审问,以确定他为谁工作.\n艾伦·康纳斯中士是卧底在"金色黎明"恐怖分子营地的一名雇佣兵指导员,他是你们这次任务的联系人.\n艾伦·康纳斯会为你们提供关于斯特拉肯所在位置的信息,他对我们十分重要,请确保他的身份不被暴露.\n菲律宾政府已经批准了这次行动并要求你们摧毁恐怖分子的通讯塔.</Text>
+	<Text type="1" align="3" value="[nformationgainedfromtheGoldenDawnterroristcampplacedStrachenattheHotelMantki.WhileobservingthehotelyouhavebeenattackedbyGoldenDawnterrorists.YoumustdealwithyourattackersandcaptureStrachen]" size="0">根据艾伦·康纳斯中士的情报显示斯特拉肯正躲在曼茨基酒店里.\n在观察酒店的时候你们被恐怖分子盯上了,现在他们发动了袭击.你们必须尽快反击并出发抓捕斯特拉肯.</Text>
+	<Text type="1" align="3" value="[trachenisholdinghostagesinanefforttogethimandhismensafepassagefromthePhilippines.Theyhavealreadyshotonehostageandarethreateningtoshootmoreiftheirdemandsarenotmet]" size="0">斯特拉肯挟持人质是为了让他和他的手下安全离开菲律宾.\n他们已经杀害了一名人质,并威胁说如果他们的要求得不到满足,他们将杀掉更多人质.\n菲律宾当局正在与斯特拉肯谈判,试图控制局势.他们授权你们去终极这起事件,你们必须迅速行动以防止更多的人质被杀.\n斯特拉肯的手下由汉斯·克鲁伯指挥.克鲁伯必须被消灭,但斯特拉肯必须被活捉,他是我们找到曼德尔所在的唯一线索.</Text>
+	<Text type="1" align="3" value="[hedatacollectedduringyourmissionshasbeenanalyzedandcross-checkedwithourfiles.WecannowstatewithcertaintythatMandelandStrachenaremembersoftheextremeright-wingterroristorganizationknownasMarch33]" size="0">你们在任务期间收集的情报已经过严密分析和层层筛查核对.我们现在可以肯定地说,曼德尔和斯特拉肯都是一个被称为"3月33"的极端右翼恐怖组织的成员.\n"3月33"组织的起源可以追溯到ODESSA(前党卫军成员组织)地下组织,该组织的曾在二战后帮助德国纳粹的高层官员偷渡到南美洲以逃脱正义的制裁.\n恐怖组织:3月33(三月三十三)\n目标:先在政治上然后在地理上建立一个极右翼的世界秩序.\n主要活动:恐怖行动,敲诈勒索,恐吓,绑架,暗杀,种族清洗,政治腐败,经济操纵等.\n资金来源:在整个欧洲,北美和南美等地贩卖高纯度可卡因,海洛因,冰毒和大麻以及从其他组织收取的训练报酬和补给交易所得.\n已知活动中心:美国,南非,阿根廷,哥伦比亚,智利,秘鲁,巴西,俄罗斯,乌克兰,阿塞拜疆,格鲁吉亚,土耳其,巴基斯坦,阿富汗.\n成员人数:估计约有1万至1万2千名主要成员以及与之相关的恐怖组织.\n核心成员:尚不确定.\n宗教目标:无,但积极资助和训练原教旨主义穆斯林和基督教恐怖组织.在南斯拉夫解体期间,3月33组织在巴尔干地区积极地煽动种族和宗教动乱.\n已知联系:在南美,乌克兰,东欧和巴基斯坦积极支持恐怖组织和行刑队.与中东和非洲的恐怖主义训练团体保持密切联系,特别招收南非白人至上主义者进入组织.\n业务活动:很难识别,因为几乎没有业务与他们直接相关.他们被认为在世界市场上广泛进行毒品和武器交易,并拥有自己的商船和空军舰队.\n武装部队:在每块被占领区域上都有大量部队把守.\n曼德尔打算引发印度和巴基斯坦之间的核战争,这可能会引起全世界的动荡,这是极其危险的,你们必须消灭曼德尔并阻止任何导弹被发射.</Text>
+	<Text type="1" align="3" value="[andelhasretreatedtothelowerlevelofthemissilebase.FromtherehecanlaunchthenuclearmissilesagainstPakistan.GainentrancetothelowerlevelanddealwithMandel]" size="0">曼德尔已经逃到到导弹基地的最底层,在那里他可以向巴基斯坦发射核导弹.你们必须阻止曼德尔!</Text>
+	
+	<Text type="0" align="0" value="WAITINGFOROTHERPLAYERS..." size="1">等待其他玩家...</Text>
+</Medium>
+<Small>
+	<Text type="0" align="2" value="[NGAM]" size="0">游戏中</Text>
+	<Text type="0" align="1" value="BRADLEY" size="0">布拉德利</Text>
+	<Text type="0" align="1" value="JONES" size="0">琼斯</Text>
+	<Text type="0" align="1" value="CONNORS" size="0">康纳斯</Text>
+	<Text type="0" align="1" value="FOLEY" size="0">弗利</Text>
+	<Text type="0" align="1" value="SHERMAN" size="0">希尔曼</Text>
+	<Text type="0" align="1" value="RIFLEMAN" size="0">突击手</Text>
+	<Text type="0" align="1" value="DEMOLITIONS" size="0">战斗工程师</Text>
+	<Text type="0" align="1" value="HEAVYWEAPONS" size="0">重武器手</Text>
+	<Text type="0" align="1" value="SNIPER" size="0">狙击手</Text>
+	<Text type="0" align="1" value="SELECTAROLE" size="0">选择一个角色</Text>
+	
+	<Text type="0" align="5" value="CombatKnife" size="0">战斗匕首</Text>
+	<Text type="0" align="5" value="Binoculars" size="0">望远镜</Text>
+	<Text type="0" align="5" value="Spanner" size="0">维修扳手</Text>
+	<Text type="0" align="5" value="12.7mmcalHMG" size="0">12.7mm口径\n重机枪</Text>
+	<Text type="0" align="5" value=".50calHMG" size="0">.50口径重机枪</Text>
+	<Text type="0" align="5" value="Mk19GrenadeLauncher" size="0">Mk19\n榴弹发射器</Text>
+	<Text type="0" align="5" value="73mmRocketGun" size="0">73mm主炮</Text>
+	<Text type="0" align="5" value="ZSU-232AAGun" size="0">ZSU-232\n防空机炮</Text>
+	
+	<Text type="0" align="5" value="KeyCard" size="0">钥匙卡</Text>
+	<Text type="0" align="5" value="LaserDesignator" size="0">激光定位器</Text>
+	<Text type="0" align="5" value="ClaymoreDetonator" size="0">阔刀地雷遥控器</Text>
+	<Text type="0" align="5" value="RemoteDetonator" size="0">遥控器</Text>
+	<Text type="0" align="5" value="Claymore" size="0">阔刀反步兵地雷</Text>
+	<Text type="0" align="5" value="ATMine" size="0">反坦克地雷</Text>
+	<!--手枪-->
+	<Text type="0" align="5" value="GSh18Pistol" size="0">Gsh18手枪</Text>
+	<Text type="0" align="5" value="GSh18Ammo" size="0">Gsh18弹药</Text>
+	<Text type="0" align="5" value="FN57Pistol" size="0">FN57手枪</Text>
+	<Text type="0" align="5" value="FN57Ammo" size="0">FN57弹药</Text>
+	<Text type="0" align="5" value="FN57Ammo_" size="0">FN57弹药_</Text>
+	<Text type="0" align="5" value="MakarovPistol" size="0">马卡洛夫手枪</Text>
+	<Text type="0" align="5" value="DesertEagle" size="0">沙漠之鹰</Text>
+	<Text type="0" align="5" value="Mk23Pistol" size="0">Mk23手枪</Text>
+	<Text type="0" align="5" value="Mk23SilencedPistol" size="0">Mk23消音手枪</Text>
+	<Text type="0" align="5" value="Mk23PistolTrainingAmmo" size="0">Mk23手枪训练弹</Text>
+	<Text type="0" align="5" value="BerettaPistolSilenced" size="0">贝雷塔消音手枪</Text>
+	<!--冲锋枪-->
+	<Text type="0" align="5" value="Uzi9mmSMG" size="0">Uzi冲锋枪</Text>
+	<Text type="0" align="5" value="Uzi9mmAmmo" size="0">Uzi弹药</Text>
+	<Text type="0" align="5" value="MP5SD3SilencedSMG" size="0">MP5 SD3\n消音冲锋枪</Text>
+	<Text type="0" align="5" value="MP5SD3Ammo" size="0">MP5 SD3弹药</Text>
+	<Text type="0" align="5" value="UMPSilencedSMG" size="0">UMP消音冲锋枪</Text>
+	<Text type="0" align="5" value="UMPSMG" size="0">UMP冲锋枪</Text>
+	<Text type="0" align="5" value="UMPAmmo" size="0">UMP弹药</Text>
+	<Text type="0" align="5" value="MAC10SilencedSMG" size="0">Mac10\n消音冲锋枪</Text>
+	<Text type="0" align="5" value="MAC10Ammo" size="0">Mac10弹药</Text>
+	<Text type="0" align="5" value="P90SMG" size="0">P90冲锋枪</Text>
+	<Text type="0" align="5" value="M8SilencedSMG" size="0">M8消音冲锋枪</Text>
+	<!--突击步枪-->	
+	<Text type="0" align="5" value="M4A1AssaultRifle" size="0">M4A1突击步枪</Text>
+	<Text type="0" align="5" value="M4A1Ammo" size="0">M4A1弹药</Text>
+	<Text type="0" align="5" value="40mmRifleGrenades" size="0">40mm枪榴弹</Text>
+	<Text type="0" align="5" value="QBZ97AssaultRifle" size="0">QBZ97突击步枪</Text>
+	<Text type="0" align="5" value="QBZ97Ammo" size="0">QBZ97弹药</Text>
+	<Text type="0" align="5" value="AK-47AssaultRifle" size="0">AK-47突击步枪</Text>
+	<Text type="0" align="5" value="AK-47Ammo" size="0">AK-47弹药</Text>
+	<Text type="0" align="5" value="K1AssaultRifle" size="0">K1突击步枪</Text>
+	<Text type="0" align="5" value="K1Ammo" size="0">K1弹药</Text>
+	<Text type="0" align="5" value="G36KAssaultRifle" size="0">G36K突击步枪</Text>
+	<Text type="0" align="5" value="G36KAmmo" size="0">G36K弹药</Text>
+	<Text type="0" align="5" value="XM8AssaultRifle" size="0">XM8突击步枪</Text>
+	<Text type="0" align="5" value="XM8RifleTrainingAmmo" size="0">XM8突击步枪\n训练弹</Text>
+	<Text type="0" align="5" value="FNF2000AssaultRifle" size="0">FN F2000\n突击步枪</Text>
+	<Text type="0" align="5" value="M8AssaultRifle" size="0">M8突击步枪</Text>
+	<!--狙击步枪-->
+	<Text type="0" align="5" value="DragunovSniperRifle" size="0">SVD狙击步枪</Text>
+	<Text type="0" align="5" value="DragunovAmmo" size="0">SVD弹药</Text>
+	<Text type="0" align="5" value="VSSSilencedSniperRifle" size="0">VSS\n消音狙击步枪</Text>
+	<Text type="0" align="5" value="VSSSniperRifleAmmo" size="0">VSS弹药</Text>
+	<Text type="0" align="5" value="XM8SniperRifle" size="0">XM8射手步枪</Text>
+	<Text type="0" align="5" value="XM8SniperTrainingAmmo" size="0">XM8射手步枪\n训练弹</Text>
+	<Text type="0" align="5" value="DSR-1SniperRifle" size="0">DSR-1\n狙击步枪</Text>
+	<Text type="0" align="5" value="DSR-1Ammo" size="0">DSR-1弹药</Text>
+	<Text type="0" align="5" value="WA2000SniperRifle" size="0">WA2000\n狙击步枪</Text>
+	<Text type="0" align="5" value="M8SniperRifle" size="0">M8狙击步枪</Text>
+	<Text type="0" align="5" value="BarrettM99SniperRifle" size="0">巴雷特M99\n狙击步枪</Text>
+	<!--机枪-->
+	<Text type="0" align="5" value="AK/PKMLMG" size="0">AK/PKM轻机枪</Text>
+	<Text type="0" align="5" value="AK/PKMLMGAmmo" size="0">AK/PKM弹药</Text>
+	<Text type="0" align="5" value="M60E3LMG" size="0">M60E3轻机枪</Text>
+	<Text type="0" align="5" value="M60E3LMGAmmo" size="0">M60E3弹药</Text>
+	<Text type="0" align="5" value="VektorLMG" size="0">维克托SS-77\n轻机枪</Text>
+	<Text type="0" align="5" value="VektorLMGAmmo" size="0">SS-77弹药</Text>
+	<Text type="0" align="5" value="M249SAWLMG" size="0">M249班用轻机枪</Text>
+	<Text type="0" align="5" value="XM8SquadLMG" size="0">XM8班用轻机枪</Text>
+	<Text type="0" align="5" value="FNMAGLMG" size="0">FN MAG轻机枪</Text>
+	<Text type="0" align="5" value="M8SquadLMG" size="0">M8班用轻机枪</Text>
+	<!--霰弹枪-->
+	<Text type="0" align="5" value="M870CSShotgun" size="0">M870CS\n霰弹枪</Text>
+	<Text type="0" align="5" value="ShotgunAmmo" size="0">M870CS弹药</Text>
+	<Text type="0" align="5" value="StrikerShotgun" size="0">突袭者霰弹枪</Text>
+	<Text type="0" align="5" value="StrikerAmmo" size="0">突袭者弹药</Text>
+	<Text type="0" align="5" value="JackhammerShotgun" size="0">气锤霰弹枪</Text>
+	<Text type="0" align="5" value="JackhammerAmmo" size="0">气锤弹药</Text>
+	<!--反坦克武器-->
+	<Text type="0" align="5" value="RPG7" size="0">RPG-7\n反坦克火箭</Text>
+	<Text type="0" align="5" value="RPG-18" size="0">RPG-18\n反坦克火箭</Text>
+	<Text type="0" align="5" value="LAW66" size="0">LAW 66\n反坦克武器</Text>
+	<Text type="0" align="5" value="MBTLAW" size="0">MBT\n反坦克武器</Text>
+	<Text type="0" align="5" value="SmokeGrenade" size="0">烟雾弹</Text>
+	<Text type="0" align="5" value="FragGrenade" size="0">破片手雷</Text>
+	<Text type="0" align="5" value="FlashbangGrenade" size="0">闪光弹</Text>
+	<Text type="0" align="5" value="WPGrenade" size="0">白磷手雷</Text>
+	<Text type="0" align="5" value="C4Detonator" size="0">C4遥控器</Text>
+	<Text type="0" align="5" value="C4Charge" size="0">C4炸药</Text>
+	<Text type="0" align="5" value="MedicalKit" size="0">医疗包</Text>
+	
+	<Text type="0" align="0" value="MISSION-BETRAYAL" size="0">任务 - 暴露</Text>
+	<Text type="0" align="0" value="MISSION-BREAKOUT" size="0">任务 - 突围</Text>
+	<Text type="0" align="0" value="MISSION-PAYBACK" size="0">任务 - 反击</Text>
+	<Text type="0" align="0" value="MISSION-ESCORTDUTY" size="0">任务 - 保驾护航</Text>
+	<Text type="0" align="0" value="MISSION-STRIKESUPPORT" size="0">任务 - 突击支援</Text>
+	<Text type="0" align="0" value="MISSION-CHOKEHOLD" size="0">任务 - 锁喉行动</Text>
+	<Text type="0" align="0" value="MISSION-INSURRECTION" size="0">任务 - 叛乱</Text>
+	<Text type="0" align="0" value="MISSION-MELTDOWN" size="0">任务 - 原子崩坏</Text>
+	<Text type="0" align="0" value="MISSION-DESERTFIRE" size="0">任务 - 沙漠之火</Text>
+	<Text type="0" align="0" value="MISSION-REUNION" size="0">任务 - 故人重聚</Text>
+	<Text type="0" align="0" value="MISSION-ESCAPEANDEVADE" size="0">任务 - 逃避与躲藏</Text>
+	<Text type="0" align="0" value="MISSION-SHOWDOWN" size="0">任务 - 紧要关头</Text>
+	<Text type="0" align="0" value="MISSION-PRESSUREDROP" size="0">任务 - 气压骤降</Text>
+	<Text type="0" align="0" value="MISSION-PLAYINGFORKEEPS" size="0">任务 - 保持警惕</Text>
+	<Text type="0" align="0" value="DIFFICULTY-EASY" size="0">难度 - 容易</Text>
+	<Text type="0" align="0" value="DIFFICULTY-NORMAL" size="0">难度 - 一般</Text>
+	<Text type="0" align="0" value="DIFFICULTY-HARD" size="0">难度 - 困难</Text>
+	<Text type="0" align="0" value="DIFFICULTY-EXTREME" size="0">难度 - 终极</Text>
+	<Text type="0" align="0" value="MODE-MIA" size="0">模式 - 倒地</Text>
+	<Text type="0" align="0" value="MODE-SURVIVAL" size="0">模式 - 生存</Text>
+	<Text type="0" align="0" value="FRIENDLYFIRE-ON" size="0">队友伤害 - 开</Text>
+	<Text type="0" align="0" value="FRIENDLYFIRE-OFF" size="0">队友伤害 - 关</Text>
+	
+	<Text type="0" align="0" value="ESC/MOUSE2:BACK" size="1">ESC/鼠标右键:后退</Text>
+	<Text type="0" align="0" value="ESC:QUITLOBBY" size="1">ESC:退出大厅</Text>
+	<Text type="0" align="0" value="ESC:CANCEL" size="1">ESC:取消</Text>
+	<Text type="0" align="0" value="F1:TEAMSTATS" size="1">F1:小队统计</Text>
+	<Text type="0" align="0" value="F1:SOLDIERSTATS" size="1">F1:队员统计</Text>
+	<Text type="0" align="0" value="F1:MEDALS" size="1">F1:勋章</Text>
+	<Text type="0" align="0" value="F2DELETE" size="1">F2:删除</Text>
+	<Text type="0" align="0" value="F2:LEGEND" size="1">F2:标识</Text>
+	<Text type="0" align="0" value="F2:OBJECTIVES" size="1">F2:目标</Text>
+	<Text type="0" align="0" value="UP/DOWN:SCROLL" size="1">上/下:滚动简报</Text>
+	<Text type="0" align="2" value="ENTER:SELECT" size="1">回车:选择</Text>
+	<Text type="0" align="2" value="ENTER:CONTINUE" size="1">回车:继续</Text>
+	<Text type="0" align="2" value="ENTER:CONTINUE" size="1">回车:继续</Text>
+	<Text type="0" align="2" value="ENTER/MOUSE1:ACCEPT" size="1">回车/鼠标左键:接受</Text>
+	<Text type="0" align="2" value="LEFT/RIGHT:SELECT" size="1">左/右:选择</Text>
+	
+	<Text type="0" align="0" value="FUNCTION" size="1">脚本</Text>
+	<Text type="0" align="0" value="KEYBOARD" size="1">键盘</Text>
+	<Text type="0" align="0" value="MOUSE" size="1">鼠标</Text>
+	<Text type="0" align="3" value="MOVEFORWARD" size="0">前进</Text>
+	<Text type="0" align="3" value="MOVEBACKWARD" size="0">后退</Text>
+	<Text type="0" align="3" value="ROTATELEFT" size="0">左转</Text>
+	<Text type="0" align="3" value="ROTATERIGHT" size="0">右转</Text>
+	<Text type="0" align="3" value="STRAFELEFT" size="0">左移动</Text>
+	<Text type="0" align="3" value="STRAFERIGHT" size="0">右移动</Text>
+	<Text type="0" align="3" value="LEANLEFT" size="0">左倾斜</Text>
+	<Text type="0" align="3" value="LEANRIGHT" size="0">右倾斜</Text>
+	<Text type="0" align="3" value="WALK" size="0">静走</Text>
+	<Text type="0" align="3" value="STAND/KNEEL/PRONE" size="0">站立/蹲下/趴下</Text>
+	<Text type="0" align="3" value="TOGGLESTAND/PRONE" size="0">切换 站立/趴下</Text>
+	<Text type="0" align="3" value="CROUCHTOGGLE" size="0">切换 蹲下</Text>
+	<Text type="0" align="3" value="FIREWEAPON" size="0">武器开火</Text>
+	<Text type="0" align="3" value="ACTION" size="0">动作</Text>
+	<Text type="0" align="3" value="RELOADWEAPON" size="0">重新装填武器</Text>
+	<Text type="0" align="3" value="ZOOMTOGGLE" size="0">切换 瞄准</Text>
+	<Text type="0" align="3" value="AIMMODETOGGLE" size="0">切换 缩放</Text>
+	<Text type="0" align="3" value="VISIONMODE" size="0">视觉模式</Text>
+	<Text type="0" align="3" value="SELECTKNIFE" size="0">选择匕首</Text>
+	<Text type="0" align="3" value="SELECTPISTOL" size="0">选择手枪</Text>
+	<Text type="0" align="3" value="SELECTPRIMARYWEAPON" size="0">选择主要武器</Text>
+	<Text type="0" align="3" value="SELECTSECONDARYWEAPON" size="0">选择次要武器</Text>
+	<Text type="0" align="3" value="SELECTFRAGGRENADE" size="0">选择破片手雷</Text>
+	<Text type="0" align="3" value="SELECTSMOKEGRENADE" size="0">选择烟雾弹</Text>
+	<Text type="0" align="3" value="SELECTWPGRENADE" size="0">选择白磷手雷</Text>
+	<Text type="0" align="3" value="SELECTFLASHBANG" size="0">选择闪光弹</Text>
+	<Text type="0" align="3" value="SELECTMEDICALKIT" size="0">选择医疗包</Text>
+	<Text type="0" align="3" value="SWITCHWEAPONMODE" size="0">切换武器模式</Text>
+	<Text type="0" align="3" value="LASERTOGGLE" size="0">切换激光瞄准器</Text>
+	<Text type="0" align="3" value="THROWGRENADE" size="0">投掷手雷</Text>
+	<Text type="0" align="3" value="OPENINVENTORY" size="0">打开物品栏</Text>
+	<Text type="0" align="3" value="USEINVENTORYITEM" size="0">使用物品</Text>
+	<Text type="0" align="3" value="NEXTINVENTORYITEM" size="0">下一个物品</Text>
+	<Text type="0" align="3" value="PREVIOUSINVENTORYITEM" size="0">上一个物品</Text>
+	<Text type="0" align="3" value="GIVE/TAKE" size="0">给予/拿取</Text>
+	<Text type="0" align="3" value="TRANSFERAMMO" size="0">转移弹药</Text>
+	<Text type="0" align="3" value="PREVIOUSQUICKTHROWGRENADE" size="0">上一个快速投掷手雷</Text>
+	<Text type="0" align="3" value="NEXTQUICKTHROWGRENADE" size="0">下一个快速投掷手雷</Text>
+	<Text type="0" align="3" value="OBJECTIVES" size="0">查看目标</Text>
+	<Text type="0" align="3" value="SELECTBRADLEY" size="0">选择布拉德利</Text>
+	<Text type="0" align="3" value="SELECTJONES" size="0">选择琼斯</Text>
+	<Text type="0" align="3" value="SELECTCONNORS" size="0">选择康纳斯</Text>
+	<Text type="0" align="3" value="SELECTFOLEY/SHERMAN" size="0">选择弗利/希尔曼</Text>
+	<Text type="0" align="3" value="SELECTPREVIOUSSOLDIER" size="0">选择上一个队员</Text>
+	<Text type="0" align="3" value="SELECTNEXTSOLDIER" size="0">选择下一个队员</Text>
+	<Text type="0" align="3" value="BRADLEYFOLLOW/HALT" size="0">布拉德利 跟随/停止</Text>
+	<Text type="0" align="3" value="JONESFOLLOW/HALT" size="0">琼斯 跟随/停止</Text>
+	<Text type="0" align="3" value="CONNORSFOLLOW/HALT" size="0">康纳斯 跟随/停止</Text>
+	<Text type="0" align="3" value="FOLEY/SHERMANFOLLOW/HALT" size="0">弗利/希尔曼 跟随/停止</Text>
+	<Text type="0" align="3" value="GROUPFOLLOW/HALT" size="0">小队 跟随/停止</Text>
+	<Text type="0" align="3" value="GROUPFIREATWILL/STANDDOWN" size="0">小队 随意开火/停火</Text>
+	<Text type="0" align="3" value="DELAYORDER" size="0">部署命令</Text>
+	<Text type="0" align="3" value="GROUPHITTHEDIRT/STANDUP" size="0">小队 卧倒/起立</Text>
+	<Text type="0" align="3" value="GOORDER" size="0">执行命令</Text>
+	<Text type="0" align="3" value="ORDERMENU" size="0">命令</Text>
+	<Text type="0" align="3" value="ADVANCE" size="0">拓展命令</Text>
+	<Text type="0" align="3" value="NEXTACTION" size="0">下一个动作</Text>
+	<Text type="0" align="3" value="PREVIOUSACTION" size="0">上一个动作</Text>
+	<Text type="0" align="3" value="SENDMULTIPLAYERMESSAGE" size="0">发送多人消息</Text>
+	<Text type="0" align="3" value="VOICE" size="0">语音</Text>
+	
+	<Text type="0" align="0" value="RESULTS_" size="1">结果_</Text>
+	<Text type="0" align="3" value="GAMEEXPERIENCEMAYCHANGEDURINGONLINEPLAY" size="1">与朋友一起玩,游戏体验可是完全不一样的喔.</Text>
+	<Text type="1" align="3" value="YOUCANMANAGEYOURGAMESPYACCOUNTATWWW.GAMESPYID.COM" size="1">你可以在WWW.GAMESPYID.COM管理你的账号</Text>
+	<Text type="0" align="3" value="Changethegamesessionname." size="0">更改游戏会话名称</Text>
+	<Text type="1" align="3" value="InanefforttostemtheillegaldrugshipmentsfromColombiatotheUS,yourteamwassenttodestroyadrugfactoryintheColombianhighlands.UnfortunatelysomeonehasleakedyourLZtotheenemyandyouhavebeencapturedandtortured." size="0">为了阻断哥伦比亚到美国的毒品运输,你的小队被派去摧毁哥伦比亚高地上的一家毒品工厂.不幸的是,有人把你们的着陆点位置泄露给了敌人.你们被抓了起来并受到折磨,你们必须逃离俘获你们的人,找回你的装备,然后完成你们的任务.</Text>
+	<Text type="1" align="3" value="Youarenearthemaingateofthecompound;youmustbreakout.Thedrugfactoryliesnorthalongtheroad.Itisvitalthatyoumovequicklytoavoidcapture." size="0">你们已经靠近院子的大门了,你们必须逃出这里.毒品工厂位于马路的北面.迅速行动以避免被捕获是至关重要的.</Text>
+	<Text type="1" align="3" value="Youhavereachedyourmissiontarget.Infiltratethefactoryanddestroythedrugmixersinside.Thisoperationmustbecloseddown.IntelligenceindicatesthatKarlMandelispresentatthefacility.Mandelmustbecapturedandreturnedforinterrogation." size="0">你们已经到达了目标地点.潜入工厂,摧毁里面的毒品混合器并彻底关闭这里.据情报显示卡尔·曼德尔就在工厂附近,你们必须抓住曼德尔并把他带回接受审问.</Text>
+	<Text type="1" align="3" value="YouhavebeenassignedtoprotectSenatorJackMcGuireduringhisdiplomaticmissiontoSouthKorea.Anattackhasnowtakenplace.YoumustrescuetheSenatorandgethimtosafety." size="0">你们被派去保护参议员杰克·麦圭尔参加韩国的外交任务.现在发生了一场袭击,你们必须救出参议员并把他送到安全的地方.</Text>
+	<Text type="1" align="3" value="SouthKoreanterroristshavekidnappedtheSenator'sdaughter,Alicia.BlueTeamwillrescueAliciawhileyoumustcreateadiversionbydestroyingtheterrorists'fueldumpandcommunicationantenna." size="0">一伙恐怖分子绑架了参议员的女儿艾丽莎.蓝队将前往营救艾丽莎,你们需要在后方转移恐怖分子的注意力,以为蓝队的救援减轻负担.摧毁恐怖分子的燃料存放点和通信天线.</Text>
+	<Text type="1" align="3" value="IntelligencehastracedthesaringascylinderscapturedinSouthKoreatoaformerSovietpesticideplantintheUkraine.Yourteammustsecuretheplantanddisableallsarinmanufacturingequipment." size="0">情报部门根据在韩国找到的沙林毒气瓶,追踪到了乌克兰的一家前苏联化工厂.你们必须把工厂清理干净,并关闭所有的沙林毒气制造设备.</Text>
+	<Text type="1" align="3" value="ChechenRebelshavesaringascylindersfromtheUkrainianchemicalplantonatruckheadingfortheRussianborder.ThetruckmustbecapturedanddeliveredsafelytotheRussians." size="0">车臣叛军用卡车从乌克兰的化工厂运送了一批沙林毒气,卡车必须被缴获并安全地交给俄国军方.</Text>
+	<Text type="1" align="3" value="ChechenRebelshavebeenstealingplutoniumfromanuclearplantandsellingittoterroristgroups.Youmustsecuretheplantandpreventtheremovalofanymoreplutonium." size="0">车臣叛军从一家核工厂偷取核原料-钚,然后倒卖给恐怖组织.你们必须确保工厂的安全,并防止钚从那里转移出去.</Text>
+	<Text type="1" align="3" value="AterrorcamphasbeenlocatedintheNorthAfricandesert.Yourteamistoinfiltratethecampandrecoverintelligencematerial.Disablethecamp'sairdefensestoallowanairstrikeonthecommandbunker." size="0">在北非的沙漠中有一个恐怖分子营地,你的小队要突击这个营地并取回情报资料.摧毁所有的防空系统,以发动空袭摧毁敌人的指挥所碉堡.</Text>
+	<Text type="1" align="3" value="AlanConnorsisyourcontactforthismission.HeisoperatingundercoverasamercenaryinstructorataGoldenDawnterroristcamp.HewillprovideyouwithinformationregardingStrachen'slocation." size="0">艾伦·康纳斯是你们这次任务的联系人.他在我方掩护下在恐怖组织"金色黎明"的营地做卧底,他会告诉你们斯特拉肯的确切位置.</Text>
+	<Text type="1" align="3" value="StrachenisattheHotelMantki.Whileobservingthehotel,youhavebeenattackedbyGoldenDawnterrorists.YoumustdealwiththeattackandcaptureStrachen.Onceyouhavehim,takehimtotheextractionpoint." size="0">斯特拉肯躲在曼茨基酒店.在观察酒店的时候,你们被"金色黎明"恐怖分子袭击了.你们必须反击并抓住斯特拉肯,抓到他后把他带到撤离点.</Text>
+	<Text type="1" align="3" value="Strachenandhismenhavetakenhostagesinanefforttogainsafepassageout.Theauthoritieshaveauthorizedyoutobringanendtothesituation.Strachen'slieutenant,Klerber,mustbeeliminated.Strachenmustbetakenalive." size="0">斯特拉肯和他的手下劫持了人质,并试图获得安全通行许可,当局已授权你们去终结这种局面.斯特拉肯的副官克鲁伯必须被除掉,而斯特拉肯则必须被活捉.</Text>
+	<Text type="1" align="3" value="WecannowstatewithcertaintythatMandelandStrachenbelongtotheterroristorganizationMarch33.March33havetakencontrolofanIndianmissilesiteandwilluseittoprovokeawarbetweenIndiaandPakistan." size="0">我们现在可以确定曼德尔和斯特拉肯都是3月33恐怖组织的成员.3月33组织控制了印度的一枚核导弹,并试图利用它挑起印度和巴基斯坦之间的战争.</Text>
+	<Text type="1" align="3" value="MandelhasretreatedtothelowerlevelofthemissilebasefromwherehecanlaunchthenuclearmissilesagainstPakistan.Youmustpreventthemissilesfromlaunching." size="0">曼德尔已经逃到到导弹基地的最底层,在那里他可以向巴基斯坦发射核导弹.你们必须阻止导弹发射.</Text>
+	
+	<Text type="0" align="3" value="Easy.Theenemyaren'tmuchofathreat." size="0">容易-敌人的威胁不大.</Text>
+	<Text type="0" align="3" value="Normal.Theenemyareveteranterrorists." size="0">一般-敌人是经验丰富的恐怖分子.</Text>
+	<Text type="0" align="3" value="Hard.You'dbetterbegood-theenemyareeliteterrorists." size="0">困难-敌人是恐怖分子的精英,你最好拿出状态.</Text>
+	<Text type="0" align="3" value="Extreme.Goodluck-you'llneedit." size="0">终极-送你一句:"祝你好运".</Text>
+	
+	<Text type="1" align="3" value="Lastmanstanding.InMIAMatchMode,whenyourcharacterisreducedtoMIAstatus,anothercharactercanhealyouusingamedicalkit.Ifyourcharacterdies,thentheothercharacterscancarryontocompletethemission." size="0">最后一个站着的人.在"倒地"游戏模式中,当你的角色被敌人击倒在地的时候,另一个角色可以使用医疗包治疗你.如果你的角色死了,其他角色仍然可以继续完成任务.</Text>
+	<Text type="1" align="3" value="Nomercy,nosecondchances.InSurvivalMatchMode,whenyourcharacterisreducedtoMIAstatusyou'reoutofthegame.Medicalpackswillonlyworkwhilethereisstillyellowonthehealthbar.Onceyou'redown,you'reout." size="0">没有仁慈也没有第二次机会.在生存游戏模式中,医疗包只有在角色还能行动时才有效.一旦你被敌人击倒了,那你就再也起不来了.</Text>
+	
+	<Text type="0" align="3" value="Yourteammatestakedamagefromfriendlyfire." size="0">你会受到来自友军攻击所造成的伤害.</Text>
+	<Text type="0" align="3" value="Yourteammatesdonottakedamagefromfriendlyfire." size="0">不用怕被自己人伤到.</Text>
+	<Text type="0" align="3" value="CreateaLANgame." size="0">创建一个局域网游戏.</Text>
+	<Text type="0" align="3" value="APPLYCHANGES" size="0">应用更改</Text>
+	
+	<Text type="0" align="2" value="COUNT" size="1">数量</Text>
+	<Text type="0" align="2" value="SCORE" size="1">分数</Text>
+	<Text type="0" align="0" value="InfantryKilled" size="0">步兵击杀</Text>
+	<Text type="0" align="0" value="VehiclesDestroyed" size="0">载具摧毁</Text>
+	<Text type="0" align="0" value="Accuracy" size="0">精确度</Text>
+	<Text type="0" align="0" value="HeadHits" size="0">猎头</Text>
+	<Text type="0" align="0" value="StealthKills" size="0">暗杀</Text>
+	<Text type="0" align="0" value="FriendlyFire" size="0">队友伤害</Text>
+	<Text type="0" align="0" value="TimesMIA" size="0">倒地</Text>
+	<Text type="0" align="0" value="HealingReceived" size="0">受治疗</Text>
+	<Text type="0" align="0" value="BonusObjectives" size="0">奖励目标</Text>
+	<Text type="0" align="0" value="MissionTime" size="0">任务用时</Text>
+	<Text type="0" align="0" value="Difficulty" size="0">难度</Text>
+	<Text type="0" align="0" value="Easy" size="0">简单</Text>
+	<Text type="0" align="0" value="Normal" size="0">一般</Text>
+	<Text type="0" align="0" value="Hard" size="0">困难</Text>
+	<Text type="0" align="0" value="Extreme" size="0">终极</Text>
+	<Text type="0" align="0" value="MissionScore" size="0">任务分数</Text>
+	<Text type="0" align="0" value="Grade" size="0">成绩</Text>
+	
+	<Text type="1" align="3" value="MakesureeverymemberofRedTeamrecoverstheirequipmentfromthearmory." size="0">确保红队的每个队员都能从军械库中拿回自己的装备.</Text>
+	<Text type="1" align="3" value="Theinterrogatorhasgonetogethisbag.It'sonlyamatterofminutesbeforehereturns.Escapefromthisroomandfindyourequipment." size="0">审问者去拿他的包了,转个弯只需要一两分钟.现在快离开这个房间去找你的装备.</Text>
+	<Text type="1" align="3" value="Bradley,JonesandFoleyareheldsomewhereinthiscompound.Rescuethem,thenequipthematthearmory." size="0">布拉德利,琼斯和弗利也被关在这个院子里,救出他们,然后拿走各自的装备.</Text>
+	<Text type="1" align="3" value="Anyinformationrecoveredcouldbeofvitalimportance.Retrieveanyintelligenceyoufind." size="0">任何能找到的信息都可能是至关重要的,拿走你找到任何情报.</Text>
+	<Text type="1" align="3" value="Locatethemotorpoolandassembleyourteamthere." size="0">找到停车场并在那里集合你的小队.</Text>
+	<Text type="1" align="3" value="Youmustsecurethecompoundbywhatevermeansarenecessary." size="0">你必须尽一切手段清理这个地方的敌人.</Text>
+	<Text type="1" align="3" value="Thischeckpointguardstheentrancetothedrugfactory.Itisheavilyguarded.Secureitbeforeyoumoveon." size="0">这个检查站是制毒厂的入口,这里戒备森严,只有清理掉这里的敌人才能继续前进.</Text>
+	<Text type="1" align="3" value="Destroyanyenemyradiosyoufindtodisruptenemycommunications." size="0">摧毁敌人所有你找到的无线电,以干扰敌人的通讯.</Text>
+	<Text type="1" align="3" value="Destroythecompound'sfueltanktodenyfueltotheenemy." size="0">摧毁基地的燃料罐,阻止敌人获得燃料.</Text>
+	<Text type="1" align="3" value="Assembleyourteaminthetunnel." size="0">在通道中集结你的小队.</Text>
+	<Text type="1" align="3" value="Thedrugfactoryisbuiltintothemountain.Theapproachesareheavilyguarded.Infiltratethedefensesandenterthebase." size="0">制毒厂建在山里,且这些通道戒备森严.你们需要通过防御工事并渗透进入基地.</Text>
+	<Text type="1" align="3" value="Destroyalldrugmixingequipmentpresentinthefactory.Thisplacemustbeshutdownpermanently." size="0">销毁制毒厂里的所有毒品混合设备,并将这个地方永远关闭.</Text>
+	<Text type="1" align="3" value="Bradley'slaserdesignatorwastakenfromhimwhenhewascaptured.Youmustrecoveritinordertocompleteyourmission." size="0">布拉德利被抓住时,他的激光定位器被敌人拿走了,你们要拿回它才能继续执行任务.</Text>
+	<Text type="1" align="3" value="KarlMandelissuspectedofusingtheproceedsfromthisoperationtofinanceinternationalterroristgroups.Hemustbecapturedaliveandreturnedforinterrogation." size="0">卡尔·曼德尔被怀疑利用此次行动的所得收益资助国际恐怖分子.必须活捉他,然后押回审问.</Text>
+	<Text type="1" align="3" value="Ethanolisusedtoextractrawcocainefromcocaleaves.AnF-15isen-routetodestroytheethanoltanks.Usethelaserdesignatortotargettheethanoltanksfortheairstrike." size="0">乙醇被用来从古柯叶中提取可卡因原料.一架F-15正在摧毁乙醇储藏罐的途中,使用激光定位器瞄准储藏罐来指示空袭.</Text>
+	<Text type="1" align="3" value="Securethehelipadareatopreventreinforcementsfromlanding." size="0">确保停机坪安全,防止敌人援军阻碍你们的行动.</Text>
+	<Text type="1" align="3" value="AssembleyourteamwithMandelinfrontofthenortherngate,thenproceedtotheextractionpointforpick-upbyBlackHawk." size="0">带着曼德尔在北门前集结,最后黑鹰会来接你们.</Text>
+	<Text type="1" align="3" value="FindSenatorMcGuireandprotecthimfromtheterrorists." size="0">找到麦圭尔参议员并保护他免受恐怖分子伤害.</Text>
+	<Text type="1" align="3" value="Securetheimmediateareabyeliminatingtheterrorists." size="0">消灭恐怖分子并确保附近地区安全.</Text>
+	<Text type="1" align="3" value="GettheSenatortotheextractionpointandensurethatheboardsthehelicopter." size="0">将参议员带到撤离点,并确保他登上直升机.</Text>
+	<Text type="1" align="3" value="Themetrostationisunderterroristattack.Securethestationandpreventtheterroristsfromescaping." size="0">地铁站遭到了恐怖分子的袭击,保护车站并消灭所有恐怖分子.</Text>
+	<Text type="1" align="3" value="Thelocalpoliceareguardingtherearentrancetothemetrostation.Lendanyassistanceyoucan." size="0">当地警察正把守着地铁站的后门,尽可能给他们提供帮助.</Text>
+	<Text type="1" align="3" value="Theterroristshaveplantedadirtybomb.Thisexplosivedevicecontainsradioactivematerialthat,ifdetonated,willirradiatethesurroundingarea.Preventtheterroristsfromactivatingthebomb.Abombdisposalexpertisonhiswaytohelpyou." size="0">恐怖分子在控制中心安放了一枚脏弹,如果被引爆,其放射性物质将污染周边地区.为防止此脏弹被引爆,一位拆弹专家正在赶来帮助你</Text>
+	<Text type="1" align="3" value="ProtectMajorChoi,thebombdisposalexpert,fromterroristattackwhilehedefusesthedirtybomb." size="0">在拆弹专家崔少校拆除炸弹的时候保护他免受恐怖分子袭击.</Text>
+	<Text type="1" align="3" value="Destroytheterrorists'fueltodistractthemfromBlueTeam'srescuemission." size="0">摧毁恐怖分子的燃料以分散他们在蓝队那边的注意力.</Text>
+	<Text type="1" align="3" value="Usethelaserdesignatortotargettheenemy'scommunicationantennaforApacheairstrike." size="0">使用激光定位器定位敌人的通讯天线来指示阿帕奇进行空袭.</Text>
+	
+	<Text type="1" align="3" value="EnemyforcesareexitingthebunkercomplexnearyourLZ.Interceptandneutralizethem,thenreinforceBlueTeam." size="0">敌人正在撤离着陆点附近的地堡,拦截他们并支援蓝队.</Text>
+	<Text type="1" align="3" value="Weneedtorecoverthesaringasjustdiscovered.Useelectronictagstomarkitforpick-upbyaHazMatteam." size="0">我们得回收刚刚发现的沙林毒气瓶.使用定位器标记沙林毒气,以交给危险品处理小组回收.</Text>
+	<Text type="1" align="3" value="TerroristforceshaveBlueTeampinneddownandsurrounded.RelieveBlueTeamandhelpthemtotheextractionhelicopter." size="0">恐怖分子将蓝队困住了.解救他们并且确保他们安全登上直升机.</Text>
+	<Text type="1" align="3" value="BlueTeam'srescuehasfailed.It'snowuptoyou.RescueAliciaMcGuireandescorthertotheextractionpoint." size="0">蓝队的营救任务失败了.现在交给你们处理,营救艾丽莎·麦圭尔并护送她到撤离点.</Text>
+	
+	<Text type="1" align="3" value="EradicateallenemiesfromthecourtyardandfoyertosecureyourLZ." size="0">消灭庭院和门厅里的所有的敌人,以确保着陆点的安全.</Text>
+	
+	<Text type="1" align="3" value="Thesevalvescontroltheflowofsarinaroundtheplant.Destroythemtoisolatethesaringasinthelargetanks." size="0">这些阀门控制着工厂里沙林的传输流动.摧毁它们,将沙林封闭在储存罐里.</Text>
+	<Text type="1" align="3" value="Youmuststopallsaringasmanufactureatthisplant.Useexplosivestodestroythecontrolconsoles." size="0">你们必须关停这个工厂的所有沙林毒气生产线.使用炸药摧毁控制台.</Text>
+	<Text type="1" align="3" value="Recoveranydatadiscovered.Thiswillprovidevaluableintelligenceontheterroristsandtheiroperation.Itisvitalthatwetraceanysarinshipmentsfromthisplant." size="0">恢复你们发现的任何数据.可能会有有关恐怖分子及其行动的宝贵情报,对追查从这个工厂运出的沙林毒气十分重要.</Text>
+	<Text type="1" align="3" value="Destroythemaingeneratortodisrupttheterrorists'defenses." size="0">摧毁主发电机,瓦解恐怖分子的防御.</Text>
+	<Text type="1" align="3" value="PlanttracersonanysarinshipmentsdiscoveredtoenablerecoverybyaHazMatteam." size="0">在发现的任何沙林毒气瓶上安装定位器,可以让危险品处理小组前去回收.</Text>
+	<Text type="1" align="3" value="Assembleyourteamattheextractionpointforpick-upbyBlackHawk." size="0">在撤离点集结你的小队,过后黑鹰会来接你们.</Text>
+	<Text type="1" align="3" value="Securethetruckcarryingthesaringas.ColonelOrlovwillthentakecontrolofthetruck." size="0">夺取载有沙林毒气瓶的卡车,奥尔夫上校会开走它.</Text>
+	<Text type="1" align="3" value="Protectthetruckfromattackandensurethatthesarindoesn'tfallintoChechenhands.HelpColonelOrlovgetthetrucksafelytotheRussianlines." size="0">保护卡车免受攻击,确保沙林毒气不会落入车臣人手里.帮助奥尔夫上校把卡车安全地运到俄军防线.</Text>
+	<Text type="1" align="3" value="Findandsecurethemonitoringstation." size="0">找到并操作监测台.</Text>
+	<Text type="1" align="3" value="DrFranklinisbeinginsertedbyhelicopternearthecoolingtower.SecuretheLZtoallowhishelicoptertoland." size="0">富兰克林博士正乘坐直升机前往着陆点.清理着陆点使得直升机能够安全降落.</Text>
+	<Text type="1" align="3" value="MeetDrFranklinandthensafelyescorthimtothereactorcontrolroom." size="0">与富兰克林博士会面,然后护送他到反应堆控制室.</Text>
+	<Text type="1" align="3" value="ProtectDrFranklinwhilehepreventsthereactorcorefrommeltingdown." size="0">保护富兰克林博士,防止反应堆堆芯熔毁.</Text>
+	<Text type="1" align="3" value="AssembleyourteamandDrFranklinattheextractionpointforpick-upbyBlackHawk." size="0">集合你的小队和富兰克林博士到撤离点,等待黑鹰到来.</Text>
+	<Text type="1" align="3" value="DisabletheairdefensesbydestroyingtheSAMsites.Anairstrikecannottakeplaceuntiltheskiesaresafe." size="0">通过摧毁萨姆导弹发射台来瘫痪敌人的防空系统.在天空安全之前,无法发动空袭.</Text>
+	<Text type="1" align="3" value="Secureanyavailableintelligence.Differentgroupsseemtousethiscamp.Itisvitalthatyougatheranyinformationpertainingtotheiractivities." size="0">收集任何可用的情报.似乎有不同的组织在使用这个营地.收集任何有关他们的活动信息是至关重要的.</Text>
+	<Text type="1" align="3" value="Usethelaserdesignatortotargettheenemycommandbunkerforanairstrike." size="0">使用激光定位器定位敌人的指挥掩体并呼叫空袭.</Text>
+	<Text type="1" align="3" value="Destroytheenemyfueldumpstohamstringtheirvehiclesandlogistics." size="0">摧毁敌人的燃料存放点,以阻碍他们车辆调度和后勤补给.</Text>
+	<Text type="1" align="3" value="Destroytheenemyarmsdump-youmustdenythemasmanyassetsasyoucan." size="0">摧毁敌人的武器存放点,以削弱后期敌人的火力.</Text>
+	
+	<Text type="1" align="3" value="Youneedtogetoffthebeachassoonaspossible.Openthemaingatetomoveon." size="0">你们必须尽快离开海滩.打开主大门继续前进.</Text>
+	<Text type="1" align="3" value="MakecontactwithAlanConnors.HewillprovideyouwithStrachen'swhereabouts.AlanConnorsisavitalasset;donotblowhiscover." size="0">联系艾伦·康纳斯,他会告诉你斯特拉肯的下落.艾伦·康纳斯是我们至关重要的卧底,不要暴露了他的身份.</Text>
+	<Text type="1" align="3" value="UsethelaserdesignatortotargettheCommsTowerforanApachestrikebeforegoingaftertheDatabase." size="0">在攻击数据库站点之前,使用激光定位器呼叫阿帕奇摧毁信号塔.</Text>
+	<Text type="1" align="3" value="Retrievealltheinformationfromtheterroristdatabaseforfutureanalysis.Itcouldproveinvaluable." size="0">从恐怖分子的数据库中检索所有信息,以便之后进行分析.它的价值可能是无法估量的.</Text>
+	<Text type="1" align="3" value="ThemaincomputerwillrecordthatAlanConnors'IDwasusedtoaccesstheterrorists'files.DestroythecomputertoremovealllinkstoAlanConnors." size="0">主计算机将记录艾伦·康纳斯访问恐怖分子数据的身份信息.摧毁计算机以清除所有与艾伦·康纳斯有关的信息.</Text>
+	<Text type="1" align="3" value="TheextractionpointmustbeclearedofhostilesbeforeyoucanbepickedupbyBlackHawk." size="0">在黑鹰来接你们之前,你们必须保证撤离点的安全.</Text>
+	<Text type="1" align="3" value="StrachenhasescapedandtheHotelMantkihasbecomeadeathtrap.Abortthemissionandheadfortheextractionpoint." size="0">斯特拉肯逃走了,曼茨基酒店成了一个死亡陷阱.取消任务,前往撤离点.</Text>
+	<Text type="1" align="3" value="Strachenisinthehotel'sExecutiveSuite.Capturehimandtakehimtotheextractionpoint." size="0">斯特拉肯住在曼茨基酒店的行政套房.抓住他并将他带到撤离点.</Text>
+	<Text type="1" align="3" value="FindandsecureStrachen.ItisvitalthatStrachenisreturnedforinterrogation.HeisouronlylinktoMandel." size="0">找到并保护斯特拉肯.最重要的是,斯特拉肯必须被送回受审.他是我们找到曼德尔的唯一线索.</Text>
+	<Text type="1" align="3" value="Klerbermustnotbeallowedtoescape.Hemustbeneutralized." size="0">绝对不能让克鲁伯逃走,他必须被制裁.</Text>
+	<Text type="1" align="3" value="Findthehostagesandgetthemonboardtherescuehelicopter." size="0">找到人质,让他们登上救援直升机.</Text>
+	
+	<Text type="1" align="3" value="ShermanandJones'helicopterhasbeenshotdownandenemiesareattackingtheirposition.Regrouptheteamassoonaspossible." size="0">希尔曼和琼斯的直升机被击落了,敌人正在攻击他们.尽快重组小队.</Text>
+	<Text type="1" align="3" value="DestroytheAApositionstoallowtheApachegunship,Viper-1,tosupportyourattack." size="0">摧毁防空阵地,让阿帕奇武装直升机"毒蛇-1"支援你们的进攻.</Text>
+	<Text type="1" align="3" value="Indianintelligenceinformsusthattheonlywayintothecomplexisviathemainentrance.Enterthebaseandgainaccesstothelowerlevel." size="0">印度情报部门告诉我们,进入这座建筑的唯一途径是通过正门.进入基地并到达底层.</Text>
+	<Text type="1" align="3" value="Theonlyremainingaccesstothelowerlevelisviaanelevatorusedtoshiftmachineryandheavymaterials.Securetheroomandfindthelowerlevelaccesscode." size="0">唯一能进入底层的是一部用来运送机器和货物的电梯.确保内部安全并找到通往底层的通行代码.</Text>
+	<Text type="1" align="3" value="Disarmthemissilewarheadstopreventalaunch." size="0">解除导弹弹头使其不能发射.</Text>
+	<Text type="1" align="3" value="Mandelistoodangeroustobeallowedtolive.Hemustbeeliminated." size="0">曼德尔太危险了,不能让他活着,他必须被消灭.</Text>
+	<Text type="1" align="3" value="MandelhaslaunchedanuclearmissileagainstIslamabad,thecapitalofPakistan.LocatethecontrolconsoleforthemissileanduploadthecodestoDrFranklin.Hurry,timeisfastrunningout." size="0">曼德尔向巴基斯坦首都伊斯兰堡发射了一枚核导弹.找到导弹的控制室,把导弹的控制代码上传到富兰克林博士那里.快点!时间不多了!</Text>
+</Small>
+<Large>
+	<Text type="0" align="1" value="MOUSEOPTIONS" size="3">鼠标选项</Text>
+	<Text type="0" align="1" value="SCANHARDWARE" size="3">硬件扫描</Text>
+	<Text type="0" align="1" value="ADVANCEDSETTINGS" size="3">高级设置</Text>
+	<Text type="0" align="1" value="PROFILE" size="3">档案</Text>
+	<Text type="0" align="1" value="CREATENEWPROFILE" size="3">创建新档案</Text>
+	<Text type="0" align="1" value="CHOOSEAPROFILE" size="3">选择档案</Text>
+	<Text type="0" align="1" value="MAINMENU" size="3">主选单</Text>
+	<Text type="0" align="1" value="TRAINING" size="3">训练</Text>
+	<Text type="0" align="1" value="SINGLEPLAYER" size="3">单人任务</Text>
+	<Text type="0" align="1" value="DIFFICULTY" size="3">难度</Text>
+	<Text type="0" align="2" value="BASICTRAINING" size="3">基础训练</Text>
+	<Text type="0" align="2" value="ADVANCEDTRAINING" size="3">高级训练</Text>
+	<Text type="0" align="1" value="TEAMSTATISTICS" size="3">小队统计</Text>
+	<Text type="0" align="1" value="OBJECTIVES" size="3">目标</Text>
+	<Text type="0" align="1" value="MAPLEGEND" size="3">地图标识</Text>
+	<Text type="0" align="1" value="CHAT" size="3">聊天</Text>
+	<Text type="0" align="1" value="SAVEGAME" size="3">保存进度</Text>
+	
+	<Text type="0" align="1" value="BETRAYAL" size="3">暴露</Text>
+	<Text type="0" align="1" value="BREAKOUT" size="3">突围</Text>
+	<Text type="0" align="1" value="PAYBACK" size="3">反击</Text>
+	<Text type="0" align="1" value="ESCORTDUTY" size="3">保驾护航</Text>
+	<Text type="0" align="1" value="STRIKESUPPORT" size="3">突击支援</Text>
+	<Text type="0" align="1" value="CHOKEHOLD" size="3">锁喉行动</Text>
+	<Text type="0" align="1" value="INSURRECTION" size="3">叛乱</Text>
+	<Text type="0" align="1" value="MELTDOWN" size="3">原子崩坏</Text>
+	<Text type="0" align="1" value="DESERTFIRE" size="3">沙漠之火</Text>
+	<Text type="0" align="1" value="REUNION" size="3">故人重聚</Text>
+	<Text type="0" align="1" value="ESCAPEANDEVADE" size="3">逃避与躲藏</Text>
+	<Text type="0" align="1" value="SHOWDOWN" size="3">紧要关头</Text>
+	<Text type="0" align="1" value="PRESSUREDROP" size="3">气压骤降</Text>
+	<Text type="0" align="1" value="PLAYINGFORKEEPS" size="3">保持警惕</Text>
+	<Text type="0" align="1" value="LOADGAME" size="3">载入游戏</Text>
+	<Text type="0" align="1" value="MULTIPLAYER" size="3">多人合作</Text>
+	<Text type="0" align="1" value="KEYASSIGNMENT" size="3">键位设置</Text>
+	<Text type="0" align="1" value="MOUSEOPTIONS" size="3">鼠标设置</Text>
+	<Text type="0" align="1" value="RENAMEPROFILE" size="3">重命名档案</Text>
+	<Text type="0" align="1" value="PROFILE_" size="3">档案:_</Text>
+	<Text type="0" align="1" value="OPTIONS" size="3">选项</Text>
+	<Text type="0" align="1" value="VIDEO" size="3">显示</Text>
+	<Text type="0" align="1" value="AUDIO" size="3">声音</Text>
+	<Text type="0" align="1" value="LAN" size="3">局域网</Text>
+	<Text type="0" align="1" value="AVAILABLEGAMESESSIONS" size="3">可加入的游戏会话</Text>
+	<Text type="0" align="1" value="GAMESESSIONSETTINGS" size="3">游戏会话设置</Text>
+	<Text type="0" align="1" value="GAMESESSIONLOBBY" size="3">游戏会话大厅</Text>
+	<Text type="0" align="1" value="INTERNAT" size="3">互联网</Text>
+	<Text type="0" align="1" value="ACCOUNTOPTIONS" size="3">账户选项</Text>
+	<Text type="0" align="1" value="CREATEACCOUNT" size="3">创建账户</Text>
+	<Text type="0" align="1" value="USEEXISTINGACCOUNT" size="3">使用已存在账户</Text>
+	<Text type="0" align="1" value="PLEASEWAIT" size="3">请稍候</Text>
+	<Text type="0" align="1" value="GAMEPAUSED" size="3">游戏暂停</Text>
+	<Text type="0" align="1" value="GAMEOPTIONS" size="3">游戏选项</Text>
+	<Text type="0" align="1" value="MISSIONSUCCESSFUL" size="3">任务完成</Text>
+	<Text type="0" align="1" value="MISSIONFAILED" size="3">任务失败</Text>
+	<Text type="0" align="1" value="MEDALS" size="3">勋章</Text>
+
+	<Text type="0" align="2" value="BRADLEY" size="3">约翰·布拉德利</Text>
+	<Text type="0" align="2" value="JONES" size="3">大卫·琼斯</Text>
+	<Text type="0" align="2" value="CONNORS" size="3">米克·康纳斯</Text>
+	<Text type="0" align="2" value="FOLEY" size="3">保罗·弗利</Text>
+	<Text type="0" align="2" value="SHERMAN" size="3">凯莉·希尔曼</Text>
+	
+	<Text type="0" align="0" value="[ORPORA]" size="3">下士</Text>
+	<Text type="0" align="0" value="[ERGEAN]" size="3">中士</Text>
+	<Text type="0" align="0" value="[TAFFSERGEAN]" size="3">上士</Text>
+	<Text type="0" align="0" value="[ERGEANTMAJO]" size="3">军士长</Text>
+	<Text type="0" align="0" value="[ECONDLIEUTENAN]" size="3">少尉</Text>
+	<Text type="0" align="0" value="[IRSTLIEUTENAN]" size="3">中尉</Text>
+	<Text type="0" align="0" value="[APTAI]" size="3">上尉</Text>
+	<Text type="0" align="0" value="[AJO]" size="3">少校</Text>
+	<Text type="0" align="0" value="[IEUTENANTCOLONE]" size="3">中校</Text>
+	<Text type="0" align="0" value="[OLONE]" size="3">上校</Text>
+	<Text type="0" align="0" value="[RIGADIERGENERA]" size="3">准将</Text>
+	<Text type="0" align="0" value="[AJORGENERA]" size="3">少将</Text>
+	<Text type="0" align="0" value="[IEUTENANTGENERA]" size="3">中将</Text>
+	<Text type="0" align="0" value="[ENERA]" size="3">上将</Text>
+	<Text type="0" align="0" value="[ENERALOFTHEARM]" size="3">五星上将</Text>
+</Large>
+<Values>
+	<Text type="0" align="0" value="(Easy)" size="0">(容易)</Text>
+	<Text type="0" align="0" value="(Normal)" size="0">(一般)</Text>
+	<Text type="0" align="0" value="(Hard)" size="0">(困难)</Text>
+	<Text type="0" align="0" value="(Extreme)" size="0">(终极)</Text>
+	<Text type="0" align="0" value="<MOVEFORWARD>" size="0">&lt;前进&gt;</Text>
+	<Text type="0" align="0" value="<MOVEBACKWARD>" size="0">&lt;后退&gt;</Text>
+	<Text type="0" align="0" value="<ROTATELEFT>" size="0">&lt;左转&gt;</Text>
+	<Text type="0" align="0" value="<ROTATERIGHT>" size="0">&lt;右转&gt;</Text>
+	<Text type="0" align="0" value="<STRAFELEFT>" size="0">&lt;左移动&gt;</Text>
+	<Text type="0" align="0" value="<STRAFERIGHT>" size="0">&lt;右移动&gt;</Text>
+	<Text type="0" align="0" value="<LEANLEFT>" size="0">&lt;左倾斜&gt;</Text>
+	<Text type="0" align="0" value="<LEANRIGHT>" size="0">&lt;右倾斜&gt;</Text>
+	<Text type="0" align="0" value="<WALK>" size="0">&lt;静走&gt;</Text>
+	<Text type="0" align="0" value="<STAND/KNEEL/PRONE>" size="0">&lt;站立/蹲下/趴下&gt;</Text>
+	<Text type="0" align="0" value="<TOGGLESTAND/PRONE>" size="0">&lt;切换 站立/趴下&gt;</Text>
+	<Text type="0" align="0" value="<CROUCHTOGGLE>" size="0">&lt;切换 蹲下&gt;</Text>
+	<Text type="0" align="0" value="<FIREWEAPON>" size="0">&lt;武器开火&gt;</Text>
+	<Text type="0" align="0" value="<ACTION>" size="0">&lt;动作&gt;</Text>
+	<Text type="0" align="0" value="<RELOADWEAPON>" size="0">&lt;重新装填武器&gt;</Text>
+	<Text type="0" align="0" value="<ZOOMTOGGLE>" size="0">&lt;切换 瞄准&gt;</Text>
+	<Text type="0" align="0" value="<AIMMODETOGGLE>" size="0">&lt;切换 缩放&gt;</Text>
+	<Text type="0" align="0" value="<VISIONMODE>" size="0">&lt;视觉模式&gt;</Text>
+	<Text type="0" align="0" value="<SELECTKNIFE>" size="0">&lt;选择匕首&gt;</Text>
+	<Text type="0" align="0" value="<SELECTPISTOL>" size="0">&lt;选择手枪&gt;</Text>
+	<Text type="0" align="0" value="<SELECTPRIMARYWEAPON>" size="0">&lt;选择主要武器&gt;</Text>
+	<Text type="0" align="0" value="<SELECTSECONDARYWEAPON>" size="0">&lt;选择次要武器&gt;</Text>
+	<Text type="0" align="0" value="<SELECTFRAGGRENADE>" size="0">&lt;选择破片手雷&gt;</Text>
+	<Text type="0" align="0" value="<SELECTSMOKEGRENADE>" size="0">&lt;选择烟雾弹&gt;</Text>
+	<Text type="0" align="0" value="<SELECTWPGRENADE>" size="0">&lt;选择白磷手雷&gt;</Text>
+	<Text type="0" align="0" value="<SELECTFLASHBANG>" size="0">&lt;选择闪光弹&gt;</Text>
+	<Text type="0" align="0" value="<SELECTMEDICALKIT>" size="0">&lt;选择医疗包&gt;</Text>
+	<Text type="0" align="0" value="<SWITCHWEAPONMODE>" size="0">&lt;切换武器模式&gt;</Text>
+	<Text type="0" align="0" value="<LASERTOGGLE>" size="0">&lt;切换激光瞄准器&gt;</Text>
+	<Text type="0" align="0" value="<THROWGRENADE>" size="0">&lt;投掷手雷&gt;</Text>
+	<Text type="0" align="0" value="<OPENINVENTORY>" size="0">&lt;打开物品栏&gt;</Text>
+	<Text type="0" align="0" value="<USEINVENTORYITEM>" size="0">&lt;使用物品&gt;</Text>
+	<Text type="0" align="0" value="<NEXTINVENTORYITEM>" size="0">&lt;下一个物品&gt;</Text>
+	<Text type="0" align="0" value="<PREVIOUSINVENTORYITEM>" size="0">&lt;上一个物品&gt;</Text>
+	<Text type="0" align="0" value="<GIVE/TAKE>" size="0">&lt;给予/拿取&gt;</Text>
+	<Text type="0" align="0" value="<TRANSFERAMMO>" size="0">&lt;转移弹药&gt;</Text>
+	<Text type="0" align="0" value="<PREVIOUSQUICKTHROWGRENADE>" size="0">&lt;上一个快速投掷手雷&gt;</Text>
+	<Text type="0" align="0" value="<NEXTQUICKTHROWGRENADE>" size="0">&lt;下一个快速投掷手雷&gt;</Text>
+	<Text type="0" align="0" value="<OBJECTIVES>" size="0">&lt;查看目标&gt;</Text>
+	<Text type="0" align="0" value="<SELECTBRADLEY>" size="0">&lt;选择布拉德利&gt;</Text>
+	<Text type="0" align="0" value="<SELECTJONES>" size="0">&lt;选择琼斯&gt;</Text>
+	<Text type="0" align="0" value="<SELECTCONNORS>" size="0">&lt;选择康纳斯&gt;</Text>
+	<Text type="0" align="0" value="<SELECTFOLEY/SHERMAN>" size="0">&lt;选择弗利/希尔曼&gt;</Text>
+	<Text type="0" align="0" value="<SELECTPREVIOUSSOLDIER>" size="0">&lt;选择上一个队员&gt;</Text>
+	<Text type="0" align="0" value="<SELECTNEXTSOLDIER>" size="0">&lt;选择下一个队员&gt;</Text>
+	<Text type="0" align="0" value="<BRADLEYFOLLOW/HALT>" size="0">&lt;布拉德利 跟随/停止&gt;</Text>
+	<Text type="0" align="0" value="<JONESFOLLOW/HALT>" size="0">&lt;琼斯 跟随/停止&gt;</Text>
+	<Text type="0" align="0" value="<CONNORSFOLLOW/HALT>" size="0">&lt;康纳斯 跟随/停止&gt;</Text>
+	<Text type="0" align="0" value="<FOLEY/SHERMANFOLLOW/HALT>" size="0">&lt;弗利/希尔曼 跟随/停止&gt;</Text>
+	<Text type="0" align="0" value="<GROUPFOLLOW/HALT>" size="0">&lt;小队 跟随/停止&gt;</Text>
+	<Text type="0" align="0" value="<GROUPFIREATWILL/STANDDOWN>" size="0">&lt;小队 随意开火/停火&gt;</Text>
+	<Text type="0" align="0" value="<DELAYORDER>" size="0">&lt;部署命令&gt;</Text>
+	<Text type="0" align="0" value="<GROUPHITTHEDIRT/STANDUP>" size="0">&lt;小队 卧倒/起立&gt;</Text>
+	<Text type="0" align="0" value="<GOORDER>" size="0">&lt;执行命令&gt;</Text>
+	<Text type="0" align="0" value="<ORDERMENU>" size="0">&lt;命令&gt;</Text>
+	<Text type="0" align="0" value="<ADVANCE>" size="0">&lt;拓展命令&gt;</Text>
+	<Text type="0" align="0" value="<NEXTACTION>" size="0">&lt;下一个动作&gt;</Text>
+	<Text type="0" align="0" value="<PREVIOUSACTION>" size="0">&lt;上一个动作&gt;</Text>
+	<Text type="0" align="0" value="<SENDMULTIPLAYERMESSAGE>" size="0">&lt;发送多人消息&gt;</Text>
+	<Text type="0" align="0" value="<VOICE>" size="0">&lt;语音&gt;</Text>
+</Values>
