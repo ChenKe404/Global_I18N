@@ -26,7 +26,7 @@ void patch()
 
 	patch_resolution();
 	patch_render();
-	//patch_text();
+	patch_text();
 	patch_text_render();
 	patch_sprite_render();
 	patch_video();

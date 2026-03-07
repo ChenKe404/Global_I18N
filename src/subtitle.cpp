@@ -113,13 +113,22 @@ static inline void load(CSubtitle& that, Rd& _rd)
 			that.d.emplace_back(std::make_pair(rg, str));
 			got_time = false;
 		}
-		else if (lead == '@')	// 属性
+		else if (lead == '@')	// 标签/属性
 		{
 			line.erase(0, 1);
 			trim(line);
 			if (line.empty())
 				continue;
-			that.tags.insert(std::move(line));
+			auto pos = line.find(':');
+			if(pos == line.npos)
+				that.tags.insert(std::move(line));
+			else {
+				auto k = line.substr(0, pos);
+				auto v = line.substr(pos + 1);
+				trim(k); trim(v);
+				if(!k.empty())
+					that.props[k] = v;
+			}
 		}
 		/*
 		else if (lead == '@')	// 属性
