@@ -211,11 +211,69 @@ ck::HookItPtr H_Direct3DCreate9;
 ck::HookItPtr H_CreateDevice;
 ck::HookItPtr H_EndScene;
 
+class TextDrawer {
+public:
+	TextDrawer(IDirect3DDevice9* dev, int height = 13)
+		: dev(dev) 
+	{
+		D3DXCreateSprite(dev, &sprite);
+		auto create_font = [dev,height,this](const char* name) {
+			return D3DXCreateFont(
+				dev, height, 0, FW_NORMAL, 1, FALSE,
+				DEFAULT_CHARSET, OUT_DEFAULT_PRECIS,
+				DEFAULT_QUALITY, DEFAULT_PITCH | FF_DONTCARE,
+				name, &font
+			);
+		};
+		if (FAILED(create_font("Arial")))
+			create_font(0);
+	}
+
+	~TextDrawer() {
+		if(sprite) sprite->Release();
+		if (font) font->Release();
+	}
+
+	// 绘制文本(仅英文)
+	void draw(const char* text,RECT rc, D3DCOLOR color = D3DCOLOR_ARGB(255,255,255,255), int align = DT_LEFT | DT_TOP) {
+		if (sprite && font && SUCCEEDED(sprite->Begin(D3DXSPRITE_ALPHABLEND))) {
+			font->DrawText(sprite, text, -1, &rc, align | DT_NOCLIP, color);
+			sprite->End();
+		}
+	}
+private:
+	IDirect3DDevice9* dev;
+	LPD3DXSPRITE sprite = nullptr;
+	LPD3DXFONT font = nullptr;
+};
+
+#define VERSION_STRING "CONFLICT: GLOBALSTORM I18N PATCH V" PROJECT_VERSION " By ChenKe404"
+static void draw_version(IDirect3DDevice9* dev) {
+	static auto ins = new TextDrawer(dev);
+	static int start = GetTickCount();
+
+	if (!ins) return;
+	if (GetTickCount() - start > 5000) {	// 5秒钟超时
+		delete ins;
+		ins = nullptr;
+		return;
+	}
+	IDirect3DSurface9* pBuffer = NULL;
+	if (SUCCEEDED(dev->GetBackBuffer(0, 0, D3DBACKBUFFER_TYPE_MONO, &pBuffer)) && pBuffer) {
+		D3DSURFACE_DESC desc;
+		pBuffer->GetDesc(&desc);
+		RECT rc{ 2,desc.Height-15, desc.Width, desc.Height };
+		ins->draw(VERSION_STRING, rc, D3DCOLOR_ARGB(80, 255, 0, 0));
+	}
+}
+
 HRESULT WINAPI New_EndScene(IDirect3DDevice9* dev) {
 	custom_draw();
 	smaa_draw(dev);
 	//if (g_cfg.lock_fps)
 		//limiter.delay();
+
+	draw_version(dev);
 
 	H_EndScene->unhook();
 	auto hr = dev->EndScene();

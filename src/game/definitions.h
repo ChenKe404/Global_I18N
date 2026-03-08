@@ -25,4 +25,13 @@ T* Allocate1(size_t count, int a2) {
 	return mem;
 }
 
+inline const wchar_t* __stdcall Fetch_Message(void* that, int id) {
+	__asm {
+		mov ecx, that
+		push id
+		mov eax, 0x00686A10
+		call eax
+	}
+}
+
 #endif // GAME_DEFINITIONS_H

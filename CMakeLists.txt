@@ -51,7 +51,7 @@ add_definitions(-DOUTPUT_MANGLED_NAMES -DNOMINMAX)
 add_definitions(-DPROJECT_VERSION="${PROJECT_VERSION}")
 add_library(DLL SHARED ${SOURCE} 
     src/resource.rc
- "src/game/file/FileSch.h")
+)
 target_include_directories(DLL PRIVATE src 3rd
     ${BINK_DIR}
     ${DX9_DIR}/include
@@ -75,5 +75,5 @@ file(GLOB_RECURSE SOURCE
     exe/*.h exe/*.cpp
     exe/resource.rc
 )
-#add_executable(EXE ${SOURCE})
-#set_target_properties(EXE PROPERTIES OUTPUT_NAME "Global_I18N")
+add_executable(EXE ${SOURCE})
+set_target_properties(EXE PROPERTIES OUTPUT_NAME "Global_I18N")

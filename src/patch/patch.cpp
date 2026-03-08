@@ -4,12 +4,6 @@
 std::map<std::string, std::string> g_subs_audio;	// 用于语音字幕存在判断
 std::map<std::string, std::string> g_subs_bink;	// 用于过场电影字幕存在判断
 
-BOOL __cdecl patch_available_resolution(int width, int height)
-{
-	return true;
-}
-DEF_HOOK(0x0041972D, patch_available_resolution, false, H_available_resolution);
-
 extern void patch_resolution();
 extern void patch_render();
 extern void patch_text();
@@ -18,12 +12,11 @@ extern void patch_sprite_render();
 extern void patch_video();
 extern void patch_audio();
 extern void patch_file();
+extern void patch_dialog();
 
 void on_start();
 void patch()
 {
-	//H_available_resolution.rehook();
-
 	patch_resolution();
 	patch_render();
 	patch_text();
@@ -32,7 +25,10 @@ void patch()
 	patch_video();
 	patch_audio();
 	patch_file();
-	on_start();
+	patch_dialog();
+	//on_start();
+
+	constexpr int a = KEY_ALL_ACCESS;
 }
 
 void on_start() {

@@ -44,7 +44,7 @@ struct Re_TextRender : public CTextRender
 	BOOL LoadKrn(const char* lpName) {
 		// 禁用LoadKrn, 否则游戏会使用从.krn读取到的原始字体字符水平偏移(kerning)
 		// 导致字符布局不正确
-		return false;
+		return true;
 	}
 	DEF_HOOKMEM(0x005364DA, &Re_TextRender::LoadKrn, false, H_LoadKrn);
 
@@ -77,10 +77,12 @@ struct Re_TextRender : public CTextRender
 	}
 	DEF_HOOKMEM(0x00536728, &Re_TextRender::Bind, false, H_Bind);
 
+	/*
 	void DrawStringW(const wchar_t* text, int x, int y, int flag) {
 
 	}
 	DEF_HOOKMEM(0x00536A48, &Re_TextRender::DrawStringW, false, H_DrawStringW);
+	*/
 };
 
 void* __cdecl patch_DoAllocate(int size, int a2) {
