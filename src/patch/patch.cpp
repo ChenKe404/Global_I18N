@@ -19,13 +19,13 @@ void patch()
 {
 	patch_resolution();
 	patch_render();
-	patch_text();
-	patch_text_render();
-	patch_sprite_render();
-	patch_video();
-	patch_audio();
-	patch_file();
-	patch_dialog();
+	//patch_text();
+	//patch_text_render();
+	//patch_sprite_render();
+	//patch_video();
+	//patch_audio();
+	//patch_file();
+	//patch_dialog();
 	//on_start();
 
 	constexpr int a = KEY_ALL_ACCESS;

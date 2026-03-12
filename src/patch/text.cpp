@@ -32,6 +32,47 @@ struct Fetch
 		return loc.c_str();
     }
     DEF_HOOKMEM(0x00686A10, &Fetch::Fetch_Message, false, H_Fetch_Message)
+
+    // 多人游戏角色选择
+    const wchar_t* GetRoleName(int16_t id) {
+        static std::map<std::wstring, std::wstring> map;
+        auto src = H_GetRoleName(this, id);
+        auto iter = map.find(src);
+        if (iter != map.end())
+            return iter->second.c_str();
+
+        auto grp = g_text.get();
+        if (!grp) return src;
+        std::string u8;
+        wide_to_u8(src, u8);
+        auto trs = grp->u8(u8.c_str());
+        if (!trs) return src;
+        auto& it = map[src];
+        u8_to_wide(trs, it);
+        return it.c_str();
+    }
+    DEF_HOOKMEM(0x004EC7A0, &Fetch::GetRoleName, false, H_GetRoleName)
+
+    // 原本返回const char*
+    const wchar_t* GetRoleName1(bool lower) {
+        using wstr_t = const wchar_t*;
+        static std::map<std::string, std::wstring> map;
+        auto src = (const char*)H_GetRoleName1(this, lower);
+        auto iter = map.find(src);
+        if (iter != map.end())
+            return iter->second.c_str();
+        auto& it = map[src];
+        u8_to_wide(src, it);
+
+        auto grp = g_text.get();
+        if (grp) {
+            auto trs = grp->u8(src);
+            if (trs) u8_to_wide(trs, it);
+        }
+
+        return it.c_str();
+    }
+    DEF_HOOKMEM(0x0048E7B0, &Fetch::GetRoleName1, false, H_GetRoleName1)
 };
 
 struct RenderDevice {
@@ -91,60 +132,56 @@ void DrawStringW(
 }
 DEF_HOOK(0x00413E3E, DrawStringW, false, H_DrawStringW);
 
-/*
-std::mutex g_mtx;
-ck::HookItPtr H_CreateBuffer;
-ck::HookItPtr H_Play;
-
-HRESULT WINAPI patch_Play(LPDIRECTSOUNDBUFFER that, DWORD dwReserved1, DWORD dwPriority, DWORD dwFlags) {
-    std::lock_guard<std::mutex> lock(g_mtx);
-    H_Play->unhook();
-    auto hr = that->Play(dwReserved1, dwPriority, dwFlags);
-    H_Play->hook();
-    return hr;
+static int __cdecl patch_wsprintf(wchar_t* buf, cwstr fmt, cwstr key, cwstr action, cwstr name) {
+    return wsprintfW(buf, L"<%s> %s %s", key, action, name);
 }
 
-HRESULT WINAPI patch_CreateSoundBuffer(LPDIRECTSOUND8 that, __in LPCDSBUFFERDESC pcDSBufferDesc, __out LPDIRECTSOUNDBUFFER* ppDSBuffer, __null LPUNKNOWN pUnkOuter) {
-    H_CreateBuffer->unhook();
-    auto hr = that->CreateSoundBuffer(pcDSBufferDesc, ppDSBuffer, pUnkOuter);
-    if (ppDSBuffer && *ppDSBuffer) {
-        std::lock_guard<std::mutex> lock(g_mtx);
-        H_Play = ck::make_hook(*ppDSBuffer, 13, patch_Play);
-        H_Play->hook();
-    }
-    return hr;
+static int __cdecl patch_wsprintf1(wchar_t* buf, cwstr fmt, cwstr a1, cwstr name) {
+    return wsprintfW(buf, L"%s %s", a1, name);
 }
 
-HRESULT WINAPI patch_DirectSoundCreate8(__in_opt LPCGUID pcGuidDevice, __deref_out LPDIRECTSOUND8* ppDS8, __null LPUNKNOWN pUnkOuter);
-DEF_HOOK(0x006B9480, patch_DirectSoundCreate8, false, H_DirectSoundCreate8);
-HRESULT WINAPI patch_DirectSoundCreate8(__in_opt LPCGUID pcGuidDevice, __deref_out LPDIRECTSOUND8* ppDS8, __null LPUNKNOWN pUnkOuter) {
-    auto hr = H_DirectSoundCreate8(pcGuidDevice, ppDS8, pUnkOuter);
-    if (ppDS8 && *ppDS8) {
-        H_CreateBuffer = ck::make_hook(*ppDS8, 4, patch_CreateSoundBuffer);
-        H_CreateBuffer->hook();
-    }
-
-    return hr;
+static int __cdecl patch_snwprintf1(wchar_t* buf, int max, cwstr fmt, cwstr a1, cwstr a2, cwstr name) {
+    return _snwprintf(buf, max, L"%s\t%s %s\n", a1, a2, name);
 }
-*/
+
+static wchar_t* __cdecl patch_ansi2wide(wchar_t* a1, cwstr str) {
+    memcpy_s(a1, 18 * sizeof(wchar_t), str, wcslen(str) * sizeof(wchar_t));
+    return a1;
+}
+
 
 void patch_text() {
     using namespace ck;
     Fetch::H_Fetch_Message.hook();
+    Fetch::H_GetRoleName.hook();
+    //Fetch::H_GetRoleName1.hook(); // 按需启用
     RenderDevice::H_InitGuiTexture.hook();
 
     // 禁用按单词换行, 强制断词换行
     write_nop<4>(0x00536E44);
     write_nop<2>(0x00536E4B);
 
-    //CTextRender::H_DrawStringW.hook();
-    //CTextRender::H_DrawStringA.hook();
-    //H_DrawStringW.hook();
-    //CTextRender::H_Func01.hook();
-    //CTextRender::H_Func02.hook();
-    //CTextRender::H_Func03.hook();
-     //CTextRender::H_Func04.hook();
-    //write_op(0x005366E2, sub_5366E2, OP_JMP);
+    auto fp = whatever_cast<void*>(&Fetch::GetRoleName1);
+    write_call(0x004FE14D, fp);
+    write_call(0x004FE178, patch_wsprintf);  // 站在角色旁边的动作
 
-    //CTextRender::H_AddTexture.hook();
+    write_call(0x00500BDF, fp);
+    write_call(0x00500BF8, patch_wsprintf1); // 
+
+    write_jmp(0x011A0BCA, fp);
+    write_op<OP_PUSH_32>(0x011A0BF0, patch_wsprintf1);  // 启动命令时右下角动作中的人名
+
+    write_call(0x004FE572, fp); 
+    write_call(0x004FE596, patch_snwprintf1);   // 命令菜单中的角色名称
+
+    //write_call(0x0046CE6B, fp);
+    //write_call(0x0046CE76, patch_ansi2wide);    // 指向角色头顶显示的名称
+
+    //write_call(0x004FC70C, fp);
+    //write_call(0x004FC717, patch_ansi2wide);    // 指向角色头顶显示的名称
+
+    write_call(0x0118DAD8, fp); // 载入任务时读取
+    
+
+    
 }

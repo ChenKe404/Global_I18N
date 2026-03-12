@@ -102,6 +102,6 @@ void patch_text_render() {
 	//Re_TextRender::H_DrawStringW.hook();
 
 	// 使游戏创建Re_TextRender对象
-	write_op(0x0059AAC6, patch_DoAllocate, OP_CALL);
-	write_op(0x0059AB57, patch_DoAllocate, OP_CALL);
+	write_call(0x0059AAC6, patch_DoAllocate);
+	write_call(0x0059AB57, patch_DoAllocate);
 }

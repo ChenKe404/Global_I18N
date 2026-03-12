@@ -299,16 +299,16 @@ void patch_dialog()
 
 	// 分辨率下拉框相关
 	H_available_resolution.hook();
-	write_op(0x00418896, patch_on_add_resolution, OP_JMP);
-	write_op(0x0041897D, patch_on_sel_resolution, OP_JMP);
+	write_jmp(0x00418896, patch_on_add_resolution);
+	write_jmp(0x0041897D, patch_on_sel_resolution);
 	// 窗口文本设置相关
-	write_op(0x00417F2E, patch_set_window_text_0, OP_JMP);
-	write_op(0x00418BD0, patch_set_window_text_1, OP_JMP);
-	write_op(0x0041958C, patch_set_window_text_2, OP_JMP);
+	write_jmp(0x00417F2E, patch_set_window_text_0);
+	write_jmp(0x00418BD0, patch_set_window_text_1);
+	write_jmp(0x0041958C, patch_set_window_text_2);
 	// 颜色深度下拉框的三个选项
-	write_op(0x0041901D, patch_send_message_0, OP_JMP);
-	write_op(0x00419067, patch_send_message_1, OP_JMP);
-	write_op(0x004190B1, patch_send_message_2, OP_JMP);
+	write_jmp(0x0041901D, patch_send_message_0);
+	write_jmp(0x00419067, patch_send_message_1);
+	write_jmp(0x004190B1, patch_send_message_2);
 }
 
 #define RID constexpr int

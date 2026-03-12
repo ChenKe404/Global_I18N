@@ -127,6 +127,6 @@ void patch_new_sprite_render() {
 
 void patch_sprite_render() {
 	using namespace ck;
-	write_op(0x005AA361, patch_new_sprite_render, OP_JMP);
-	write_op(0x005AA3AA, &Re_CSpriteRender::Load, OP_CALL);
+	write_jmp(0x005AA361, patch_new_sprite_render);
+	write_call(0x005AA3AA, &Re_CSpriteRender::Load);
 }

@@ -69,5 +69,5 @@ int patch_StrHash()
 
 void patch_file() {
 	using namespace ck;
-	write_op(0x00521654, patch_StrHash, OP_JMP);
+	write_jmp(0x00521654, patch_StrHash);
 }

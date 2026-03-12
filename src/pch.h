@@ -46,6 +46,8 @@ extern struct {
 } g_cfg;
 
 using Box = ck::FontDrawer::Box;
+using cstr = const char*;
+using cwstr = const wchar_t*;
 
 extern void load_config();
 

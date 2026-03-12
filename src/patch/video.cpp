@@ -118,5 +118,5 @@ void patch_video() {
 	Re_Video::H_Stop.hook();
 	Re_Video::H_Close.hook();
 
-	write_op(0x006A717F, patch_load, OP_JMP);
+	write_jmp(0x006A717F, patch_load);
 }
