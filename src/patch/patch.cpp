@@ -14,21 +14,19 @@ extern void patch_audio();
 extern void patch_file();
 extern void patch_dialog();
 
-void on_start();
 void patch()
 {
 	patch_resolution();
 	patch_render();
-	//patch_text();
-	//patch_text_render();
-	//patch_sprite_render();
-	//patch_video();
-	//patch_audio();
-	//patch_file();
-	//patch_dialog();
-	//on_start();
-
-	constexpr int a = KEY_ALL_ACCESS;
+	patch_dialog();
+	if (!g_english) {
+		patch_text();
+		patch_text_render();
+		patch_sprite_render();
+		patch_video();
+		patch_audio();
+		patch_file();
+	}
 }
 
 void on_start() {

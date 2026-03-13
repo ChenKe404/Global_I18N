@@ -1,5 +1,6 @@
 #include <time.h>
 #include <minidumpapiset.h>
+#include "reg.hpp"
 #pragma comment(lib, "dbghelp.lib")
 
 extern "C" {
@@ -63,34 +64,33 @@ extern void patch();
 extern bool init_resource();
 
 void load_config() {
-    /*
     CReg reg;
     if (!OpenGameReg(reg))
         return;
     int value = 0;
-    if (reg.read_value("Windowed", value))
+    if (reg.Read("Windowed", value))
         g_cfg.windowed = value;
-    if (reg.read_value("MovieSubtitle", value))
+    if (reg.Read("MovieSubtitle", value))
         g_cfg.sub_movie = value;
-    if (reg.read_value("AudioSubtitle", value))
+    if (reg.Read("AudioSubtitle", value))
         g_cfg.sub_audio = value;
-    if (reg.read_value("DXVK", value))
+    if (reg.Read("DXVK", value))
         g_cfg.dxvk = value;
-    if (reg.read_value("LockFPS", value))
+    if (reg.Read("LockFPS", value))
         g_cfg.lock_fps = value;
-    if (reg.read_value("VSync", value))
+    if (reg.Read("VSync", value))
         g_cfg.vsync = value;
-    if (reg.read_value("SMAALevel", value)) {
+    if (reg.Read("SMAALevel", value)) {
         g_cfg.smaa_level = value;
         fix_in_range(g_cfg.smaa_level, 0, 4);
     }
-    if (reg.read_value("SMAAType", value)) {
+    if (reg.Read("SMAAType", value)) {
         g_cfg.smaa_type = value;
         fix_in_range(g_cfg.smaa_type, 0, 2);
     }
 
     char tmp[12];
-    auto ret = reg.read_data("Language", tmp, 12);
+    auto ret = reg.Read("Language", tmp, 12);
     tmp[11] = 0;
     if (ret && strlen(tmp) > 0)
         g_cfg.loc = tmp;
@@ -100,7 +100,6 @@ void load_config() {
         std::transform(loc.begin(), loc.end(), loc.begin(), ::tolower);
         g_cfg.loc = std::move(loc);
     }
-    */
 }
 
 void get_module_dir() {
@@ -132,8 +131,8 @@ extern "C" BOOL WINAPI DllMain(
         get_module_dir();
         g_english = equalnc(g_cfg.loc.c_str(), "en-us");
 
-        g_english = false;
-        g_cfg.loc = "zh-cn";
+        //g_english = false;
+        //g_cfg.loc = "zh-cn";
 
         g_loc_dir = g_res_dir + g_cfg.loc + "/";
         // 非英语时加载资源, 资源加载失败则可选从英语启动
