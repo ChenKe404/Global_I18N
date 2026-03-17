@@ -21,14 +21,12 @@
 extern std::string g_module_dir;    // 麦模块目录
 extern std::string g_res_dir;       // 资源目录
 extern std::string g_loc_dir;       // 本地语言资源目录
-extern bool g_windowed;
 extern int g_width;
 extern int g_height;
 extern CFont g_font_s;
 extern CFont g_font_m;
 extern CFont g_font_l;
 extern CFont g_font_sub;
-//extern CFontDrawer g_font_dwr;
 extern ck::Text g_text;
 extern ck::zipo g_zip_loc;
 extern HINSTANCE g_hInstance;
@@ -37,8 +35,8 @@ extern struct {
 	bool windowed = false;
 	bool sub_movie = true; // 过场动画字幕
 	bool sub_audio = true; // 语音字幕
-	bool dxvk = false;
-	bool lock_fps = true;
+	//bool dxvk = false;
+	bool lock_fps = false;
 	bool vsync = false;
 	int smaa_level = 0;
 	int smaa_type = 2;

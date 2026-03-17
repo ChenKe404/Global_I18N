@@ -10,7 +10,6 @@ extern "C" {
 std::string g_module_dir;
 std::string g_res_dir;
 std::string g_loc_dir;
-bool g_windowed = true;
 int g_width = 800;
 int g_height = 600;
 ck::zipo g_zip;
@@ -74,8 +73,8 @@ void load_config() {
         g_cfg.sub_movie = value;
     if (reg.Read("AudioSubtitle", value))
         g_cfg.sub_audio = value;
-    if (reg.Read("DXVK", value))
-        g_cfg.dxvk = value;
+    //if (reg.Read("DXVK", value))
+        //g_cfg.dxvk = value;
     if (reg.Read("LockFPS", value))
         g_cfg.lock_fps = value;
     if (reg.Read("VSync", value))
@@ -131,9 +130,6 @@ extern "C" BOOL WINAPI DllMain(
         get_module_dir();
         g_english = equalnc(g_cfg.loc.c_str(), "en-us");
 
-        //g_english = false;
-        //g_cfg.loc = "zh-cn";
-
         g_loc_dir = g_res_dir + g_cfg.loc + "/";
         // 非英语时加载资源, 资源加载失败则可选从英语启动
         if (!g_english && !init_resource())
@@ -144,7 +140,7 @@ extern "C" BOOL WINAPI DllMain(
             g_english = true;
             g_loc_dir = g_res_dir + g_cfg.loc + "/";
         }
-        //SetUnhandledExceptionFilter(_UnhandledExceptionFilter_);
+        SetUnhandledExceptionFilter(_UnhandledExceptionFilter_);
         patch();
     }
     break;

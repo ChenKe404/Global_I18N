@@ -80,52 +80,6 @@ struct RenderDevice {
     DEF_HOOKMEM(0x0053C45A, &RenderDevice::InitGuiTexture, false, H_InitGuiTexture)
 };
 
-
-struct CTextRender {
-    // 地面道具等名称用到
-    void CTextRender::DrawStringW(wchar_t* lpString, int a3, int a4, int a5) {
-        H_DrawStringW(this, lpString, a3, a4, a5);
-    }
-    DEF_HOOKMEM(0x00536A48, &CTextRender::DrawStringW, false, H_DrawStringW)
-
-    int CTextRender::DrawStringA(char* lpString, int a3, int a4, int a5) {
-        return 0;
-    }
-    DEF_HOOKMEM(0x00537CE4, &CTextRender::DrawStringA, false, H_DrawStringA)
-
-	//CTexturePage* AddTexture(
-	//	IDirect3DTexture9* pTex,
-	//	const char* lpName,
-	//	signed int nFlag
-	//) 
- //   {
- //       auto ret = H_AddTexture(this, pTex, lpName, nFlag);
- //       return ret;
-	//}
-	//DEF_HOOKMEM(0x0054554E, &CTextRender::AddTexture, false, H_AddTexture)
-};
-
-// 菜单文本等, 会有文本从左到右闪烁出现的效果
-NAKED_FUNC_NOINLINE
-void DrawStringW(
-    wchar_t* lpString,
-    int* a4, int a5, int a6, int a7, int a8, int a9, 
-    int a10, int a11, int a12, int a13, int a14, int a15
-)
-{
-    __asm {
-        //mov eax, 0x00536B6A
-        //jmp eax
-
-        //pop     edi
-        //pop     ebx
-        //pop     esi
-        leave  // 恢复调用者栈帧
-        retn 34h
-    }
-}
-DEF_HOOK(0x00413E3E, DrawStringW, false, H_DrawStringW);
-
 static int __cdecl patch_swprintf(wchar_t* buf, cwstr fmt, cwstr key, cwstr action, cwstr name) {
     return wsprintfW(buf, L"<%s> %s %s", key, action, name);
 }
@@ -156,7 +110,6 @@ static wchar_t* __cdecl patch_ansi2wide(wchar_t* a1, cwstr str) {
     wcscpy_s(a1, N, str);
     return a1;
 }
-
 
 void patch_text() {
     using namespace ck;

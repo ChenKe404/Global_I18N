@@ -4,7 +4,7 @@
 
 int main()
 {
-	if (do_inject("I:\\Global_I18N\\out\\debug\\Global.bin", "Global.dll"))
+	if (do_inject("Global.bin", "Global.dll"))
 		return 0;
 	MessageBoxA(NULL, "Failed to start game!", "Error", MB_OK | MB_ICONERROR);
 	return 1;

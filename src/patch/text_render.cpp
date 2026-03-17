@@ -52,14 +52,8 @@ struct Re_TextRender : public CTextRender
 		_fnt = nullptr;
 		if (render == g_srdr_font_s)
 			_fnt = g_srdr_font_s->_fnt;
-
 		else if (render == g_srdr_font_m)
-		{
 			_fnt = g_srdr_font_m->_fnt;
-			//g_font_dwr.initialize(g_d3d9_dev);
-			//g_font_dwr.setFont(_fnt);
-		}
-
 		else if (render == g_srdr_font_l)
 			_fnt = g_srdr_font_l->_fnt;
 
@@ -70,20 +64,73 @@ struct Re_TextRender : public CTextRender
 			krn.nDefaultWidth = hdr.maxWidth * 0.5;
 			krn.nLineHeight = hdr.lineHeight + hdr.padding[1] + hdr.padding[3];
 		}
-		//krn.field_18 = 0;
-		//krn.nY = 0;
-		//krn.field_24 = 0;
 		return ret;
 	}
 	DEF_HOOKMEM(0x00536728, &Re_TextRender::Bind, false, H_Bind);
 
-	/*
-	void DrawStringW(const wchar_t* text, int x, int y, int flag) {
-
-	}
-	DEF_HOOKMEM(0x00536A48, &Re_TextRender::DrawStringW, false, H_DrawStringW);
-	*/
 };
+
+namespace DrawTitleW
+{
+
+enum {
+	AL_LEFT = 1 << 1,
+	AL_RIGHT = 1 << 2,
+	// 
+	AL_TOP = 1 << 4,
+	AL_BOTTOM = 1 << 5
+};
+
+static void __stdcall handle_before(CTextRender* that, const wchar_t*& text, int& align) {
+	align = AL_TOP;
+}
+
+
+static void __stdcall handle_after(CTextRender* that, const wchar_t* text, RECT* rc, int align) {
+	const auto text1 = (const char*)text;
+}
+
+NAKED_FUNC_NOINLINE
+static void patch_before() {
+	__asm {
+		sub esp, 0x00000464
+
+		//lea eax, [ebp + 0x10]
+		//push eax
+		//lea eax, [ebp + 0x8]
+		//push eax
+		//push ecx
+		//call handle_before
+
+		push [ebp + 0x10]
+		push [ebp + 0xC]
+		push [ebp + 8]
+		push ecx
+
+		mov eax, 0x00413E3E
+		jmp eax
+	}
+}
+
+NAKED_FUNC_NOINLINE
+static void patch_after() {
+	__asm {
+		pop esi
+
+		call handle_after
+
+		leave
+		retn 0x34
+	}
+}
+
+void patch() {
+	ck::write_jmp(0x00413E38, patch_before);
+	ck::write_jmp(0x00537539, patch_after);
+}
+
+}
+
 
 void* __cdecl patch_DoAllocate(int size, int a2) {
 	return Allocate<Re_TextRender>(1, a2);
@@ -91,15 +138,13 @@ void* __cdecl patch_DoAllocate(int size, int a2) {
 
 void patch_text_render() {
 	using namespace ck;
-	//Re_TextRender::H_constructor.hook();
 	Re_TextRender::H_GetID.hook();
 	Re_TextRender::H_GetScaleCharWidth.hook();
 	Re_TextRender::H_GetScaleCharWidth1.hook();
 	Re_TextRender::H_GetTextHeight.hook();
 	Re_TextRender::H_LoadKrn.hook();
-	//Re_TextRender::H_Load.hook();
 	Re_TextRender::H_Bind.hook();
-	//Re_TextRender::H_DrawStringW.hook();
+	//DrawTitleW::patch();
 
 	// 使游戏创建Re_TextRender对象
 	write_call(0x0059AAC6, patch_DoAllocate);

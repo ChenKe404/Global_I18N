@@ -105,8 +105,7 @@ struct StartWndClass
 		g_sel_width = g_width;
 		g_sel_height = g_height;
 		g_resolutions.clear();
-		auto ret = H_OnCobResolution(this, a1, a2, a3, a4, a5, a6);
-		return ret;
+		return H_OnCobResolution(this, a1, a2, a3, a4, a5, a6);
 	}
 	DEF_HOOKMEM(0x0045B306, &StartWndClass::OnCobResolution, false, H_OnCobResolution)
 
@@ -127,6 +126,11 @@ struct StartWndClass
 
 void __stdcall add_pair(int width, int height) {
 	g_resolutions.push_back(std::make_pair(width, height));
+}
+
+void __stdcall resolution_unique() {
+	auto iter = std::unique(g_resolutions.begin(), g_resolutions.end());
+	g_resolutions.erase(iter, g_resolutions.end());
 }
 
 // 当前分辨率索引
@@ -178,6 +182,7 @@ void patch_on_sel_resolution()
 		mov wnd, eax	// 分辨率下拉框句柄
 	}
 
+	resolution_unique();
 	idx = resolution_index();
 
 	_asm {
@@ -317,6 +322,7 @@ RID IDC_BTN_OK = 1;
 RID IDC_BTN_CANCEL = 2;
 RID IDC_CHK_WINDOWED = 1025;
 RID IDC_COB_LANGUAGE = 1074;
+RID IDC_COB_RESOLUTION = 1020;
 // 新控件ID
 RID IDC_CHK_MOVIE_SUB = 1075;	// 过场动画字幕	
 RID IDC_CHK_AUDIO_SUB = 1076;	// 音频字幕
@@ -427,6 +433,9 @@ void on_dlg_setting_init(HWND hDlg) {
 	auto item = GetDlgItem(hDlg, 1017);
 	if (item) DestroyWindow(item);
 
+	auto idx = resolution_index();
+	SendMessageA(GetDlgItem(hDlg, IDC_COB_RESOLUTION), CB_SETCURSEL, idx, 0);
+
 	RECT rc;
 	GetWindowRect(hDlg, &rc);
 	{
@@ -515,8 +524,8 @@ void on_dlg_setting_init(HWND hDlg) {
 	item = CreateCheckBox(hDlg, IDC_CHK_AUDIO_SUB, "Audio Subtitle", { 112,172,81,10 });
 	SetCheck(item, g_cfg.sub_audio);
 	// DXVK
-	item = CreateCheckBox(hDlg, IDC_CHK_DXVK, "DXVK", { 112,190,81,10 });
-	SetCheck(item, g_cfg.dxvk);
+	//item = CreateCheckBox(hDlg, IDC_CHK_DXVK, "DXVK", { 112,190,81,10 });
+	//SetCheck(item, g_cfg.dxvk);
 	// 锁帧
 	item = CreateCheckBox(hDlg, IDC_CHK_FPS, "Lock FPS 60", { 112,207,65,10 });
 	SetCheck(item, g_cfg.lock_fps);
@@ -668,6 +677,7 @@ void on_dlg_setting_ok(HWND hDlg) {
 		reg.Set("SMAAType", idx);
 	}
 	
+	/*
 	item = GetDlgItem(hDlg, IDC_CHK_DXVK);
 	if (item) {
 		bool dxvk = IsChecked(item);
@@ -675,6 +685,7 @@ void on_dlg_setting_ok(HWND hDlg) {
 		if (g_cfg.dxvk != dxvk)
 			info_tr("The \"DXVK\" option has been changed, please restart game to activate it.", hDlg);
 	}
+	*/
 
 	item = GetDlgItem(hDlg, IDC_COB_LANGUAGE);
 	if (item) {

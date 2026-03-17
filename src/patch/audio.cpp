@@ -138,48 +138,9 @@ void SetVolume(CSoundPlayer* that, double vol, double max_vol) {
 	g_mtx_audio.unlock();
 }
 
-/*
-static double max_volume = 1;
-NAKED_FUNC_NOINLINE
-void patch_SetVolume_0() {
-	__asm {
-		// 原代码
-		mov eax, [esi + 0x18]
-		fmulp st(1), st
-		//
-		fst qword ptr[max_volume]
-			mov ecx, 0x0052208A
-				jmp ecx
-	}
-}
-
-NAKED_FUNC_NOINLINE
-void patch_SetVolume_1() {
-	__asm {
-		fld max_volume		// 将 max_volume 压入fpu栈
-		sub esp, 8			// 为 max_volume 参数分配栈空间
-		fstp qword ptr[esp]	// 弹出 max_volume 到esp栈顶
-			sub esp, 8			// 为 st0 参数分配栈空间
-				fst qword ptr[esp]	// 将 st0 的值存入栈顶(不弹出), 保持原始fpu栈
-				push esi			// CSoundPlayer的指针
-					call SetVolume
-					add esp, 20			// 栈平衡
-
-					// 原代码
-					mov edi, 0x0FFFFD8F0
-					mov ecx, edi
-					//
-					mov eax, 0x0052211A
-					jmp eax
-	}
-}
-*/
-
 void patch_audio() {
 	using namespace ck;
 
-	//write_op(0x00522085, patch_SetVolume_0, OP_JMP);
-	//write_op(0x00522115, patch_SetVolume_1, OP_JMP);
 	Re_CSoundPlayer::H_Bind.hook();
 	Re_CSoundPlayer::H_Frame.hook();
 	Re_CSoundPlayer::H_ToggleState.hook();

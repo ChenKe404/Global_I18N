@@ -210,6 +210,7 @@ static void custom_draw() {
 ck::HookItPtr H_Direct3DCreate9;
 ck::HookItPtr H_CreateDevice;
 ck::HookItPtr H_EndScene;
+ck::HookItPtr H_Present;
 
 class TextDrawer {
 public:
@@ -267,17 +268,18 @@ static void draw_version(IDirect3DDevice9* dev) {
 	}
 }
 
-HRESULT WINAPI New_EndScene(IDirect3DDevice9* dev) {
+HRESULT WINAPI New_Present(IDirect3DDevice9* dev, const RECT* pSrcRC, const RECT* pDstRC, HWND hDestWindowOverride, const RGNDATA* pDirtyRegion) {
 	custom_draw();
 	smaa_draw(dev);
-	//if (g_cfg.lock_fps)
-		//limiter.delay();
+
+	if (g_cfg.lock_fps)
+		limiter.delay();
 
 	draw_version(dev);
 
-	H_EndScene->unhook();
-	auto hr = dev->EndScene();
-	H_EndScene->hook();
+	H_Present->unhook();
+	auto hr = dev->Present(pSrcRC, pDstRC, hDestWindowOverride, pDirtyRegion);
+	H_Present->hook();
 	return hr;
 }
 
@@ -288,18 +290,21 @@ New_CreateDevice(LPDIRECT3D9 pDx9,
 	D3DDEVTYPE				DeviceType,
 	HWND					hFocusWindow,
 	DWORD					BehaviorFlags,
-	D3DPRESENT_PARAMETERS* pPresentsentationParameters,
-	IDirect3DDevice9** pPresentturnedDeviceInterface
+	D3DPRESENT_PARAMETERS* pp,
+	IDirect3DDevice9** pdi
 ) {
-	g_width = pPresentsentationParameters->BackBufferWidth;
-	g_height = pPresentsentationParameters->BackBufferHeight;
-	pPresentsentationParameters->Windowed = g_windowed;
+	g_width = pp->BackBufferWidth;
+	g_height = pp->BackBufferHeight;
+	pp->Windowed = g_cfg.windowed;
+	if (g_cfg.vsync)
+		pp->PresentationInterval = D3DPRESENT_INTERVAL_ONE;
+
 	H_CreateDevice->unhook();
-	auto hr = pDx9->CreateDevice(Adapter, DeviceType, hFocusWindow, BehaviorFlags, pPresentsentationParameters, pPresentturnedDeviceInterface);
+	auto hr = pDx9->CreateDevice(Adapter, DeviceType, hFocusWindow, BehaviorFlags, pp, pdi);
 	if (SUCCEEDED(hr)) {
-		auto dev = *pPresentturnedDeviceInterface;
-		H_EndScene = ck::make_hook(dev, 43, New_EndScene);
-		H_EndScene->hook();
+		auto dev = *pdi;
+		H_Present = ck::make_hook(dev, 18, New_Present);
+		H_Present->hook();
 
 		const bool small_size = g_width <= 1024;
 		auto dat = g_zip_loc.read(small_size ? "font_sub_s.ckf" : "font_sub_l.ckf");
@@ -313,9 +318,29 @@ New_CreateDevice(LPDIRECT3D9 pDx9,
 IDirect3D9*
 WINAPI
 New_Direct3DCreate9(UINT SDKVersion) {
+	using func_t = IDirect3D9 * (WINAPI*)(UINT);
 	H_Direct3DCreate9->unhook();
-	IDirect3D9* pD3D = Direct3DCreate9(SDKVersion);
-	if (!pD3D) H_Direct3DCreate9->hook();
+
+	/*
+	IDirect3D9* pD3D = nullptr;
+	if (g_cfg.dxvk)
+	{
+		auto hDll = LoadLibraryA("d3d9_dxvk.dll");
+		if (!hDll)
+			warning_tr("The \"d3d9_dxvk.dll\" cannot be found, using \"d3d9.dll\" now.");
+		else {
+			auto func = (func_t)GetProcAddress(hDll, "Direct3DCreate9");
+			pD3D = func ? func(SDKVersion) : nullptr;
+		}
+	}
+
+	if(!pD3D)
+		pD3D = Direct3DCreate9(SDKVersion);
+	*/
+
+	auto pD3D = Direct3DCreate9(SDKVersion);
+	if (!pD3D) 
+		H_Direct3DCreate9->hook();
 	else
 	{
 		H_CreateDevice = ck::make_hook(pD3D, 17, New_CreateDevice);
@@ -328,7 +353,4 @@ void patch_render() {
 	using namespace ck;
 	H_Direct3DCreate9 = ck::make_hook("d3d9.dll", "Direct3DCreate9", New_Direct3DCreate9);
 	H_Direct3DCreate9->hook();
-
-	g_cfg.smaa_type = 0;
-	g_cfg.smaa_level = 4;
 }

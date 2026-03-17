@@ -35,5 +35,5 @@ DEF_HOOK(0x00435DFD, patch_set_rect, false, H_patch_set_rect)
 void patch_resolution()
 {
 	H_SetRect.hook();
-	//H_patch_set_rect.hook();
+	H_patch_set_rect.hook();
 }
