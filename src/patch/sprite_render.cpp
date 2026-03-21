@@ -81,7 +81,7 @@ BOOL Re_CSpriteRender::Load(const char* lpName, int nFlag, int a4, int a5, int a
 	const auto count_page = (int)pages.size();
 	const auto pageSize = _fnt->pageSize();
 
-	const auto bit32 = hdr.flag & ck::Font::FL_BIT32;
+	const auto bit32 = hdr.flag & ckf::FL_BIT32;
 	pInfo = Allocate<CSpriteInfo>(1, 55);
 	pInfo->field_0 = 28009;	// 可能是什么标志
 	pInfo->field_2 = 26215;	// 可能是什么标志

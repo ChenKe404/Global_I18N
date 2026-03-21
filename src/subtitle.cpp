@@ -228,7 +228,7 @@ void CSubtitleDrawer::add(const std::wstring* str, float opacity)
 
 void CSubtitleDrawer::end(int flags)
 {
-	using AL = ck::FontDrawer::Align;
+	using AL = ckf::Align;
 	const auto count = _strs.size();
 	if (!_dwr || count < 1)
 		return;
@@ -239,7 +239,7 @@ void CSubtitleDrawer::end(int flags)
 		std::reverse(_strs.begin(), _strs.end());
 
 	float max_opacity = 0;
-	std::list<std::pair<float,ck::FontDrawer::CharPtrList>> list;
+	std::list<std::pair<float,ckf::CharPtrArray>> list;
 	_dwr->beginDraw();
 	for (int i = 0;i < count;++i)
 	{
@@ -277,7 +277,7 @@ void CSubtitleDrawer::end(int flags)
 			}
 
 			if (!(flags & FL_BKG_TOTAL))
-				_dwr->drawBackground(box, ck::argb(round(opacity * 0x44), 0, 0, 0));
+				_dwr->drawBackground(box, ckf::argb(round(opacity * 0x44), 0, 0, 0));
 			else
 			{
 				box_total.x = std::min(box_total.x, box.x);
@@ -289,13 +289,13 @@ void CSubtitleDrawer::end(int flags)
 	if ((flags & FL_BKG) && (flags & FL_BKG_TOTAL))
 	{
 		box_total.h -= box_total.y;
-		_dwr->drawBackground(box_total, ck::argb(round(max_opacity * 0x44), 0, 0, 0));
+		_dwr->drawBackground(box_total, ckf::argb(round(max_opacity * 0x44), 0, 0, 0));
 	}
 	y = _box.y;
 	// 最后绘制文本
 	for (auto &it : list)
 	{
-		_dwr->setColor(ck::argb(round(it.first * 0xff), 0xff, 0xff, 0xff));
+		_dwr->setColor(ckf::argb(round(it.first * 0xff), 0xff, 0xff, 0xff));
 		auto box = _dwr->draw(it.second, false, _box.x, y, _box.w, _box.h, _opt);
 		if (_opt.align & AL::AL_BOTTOM)
 			y -= box.h + 6;

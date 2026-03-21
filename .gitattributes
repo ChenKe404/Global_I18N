@@ -1,1 +1,2 @@
 ConflictGlobal.exe.i64 filter=lfs diff=lfs merge=lfs -text
+assest/Data/FMV/FeBgPal.bik filter=lfs diff=lfs merge=lfs -text

@@ -3,10 +3,10 @@
 #include <d3dx9core.h>
 #include <bit>
 
-static inline D3DCOLOR to_d3dcolor(ck::color clr) {
+static inline D3DCOLOR to_d3dcolor(ckf::color clr) {
 	return D3DCOLOR_ARGB(
-		ck::ca(clr), ck::cr(clr),
-		ck::cg(clr), ck::cb(clr)
+		ckf::ca(clr), ckf::cr(clr),
+		ckf::cg(clr), ckf::cb(clr)
 	);
 }
 
@@ -29,9 +29,9 @@ static inline void fill_texture(
 	tex->UnlockRect(0);
 }
 
-class FTC : public ck::FontTextureCreator
+class FTC : public ckf::TextureCreator
 {
-	using super = ck::FontTextureCreator;
+	using super = ckf::TextureCreator;
 public:
 	FTC(uint32_t width, IDirect3DDevice9* dev)
 		: super(width, width, 2), _dev(dev),
@@ -39,15 +39,15 @@ public:
 	{
 	}
 
-	bool start(
-		const ck::Font& fnt,  // 字体
-		ck::FontTexture& out
+	bool create(
+		const ckf::File& fnt,  // 字体
+		ckf::Texture& out
 	)
 	{
 		auto& hdr = fnt.header();
-		_b32 = hdr.flag & ck::Font::FL_BIT32;
+		_b32 = hdr.flag & ckf::FL_BIT32;
 		_transparent = hdr.transparent;
-		return super::start(fnt, out);;
+		return super::create(fnt, out);
 	}
 
 	void* newTexture() override
@@ -59,9 +59,9 @@ public:
 			throw std::runtime_error("Failed to create font texture!");
 	}
 
-	void perchar(const ck::Font& fnt, const Char& c, const ck::Font::DataPtr& d, void* texture)
+	void perchar(const ckf::File& fnt, const Char& c, const ckf::DataPtr& d, void* texture)
 	{
-		using namespace ck;
+		using namespace ckf;
 
 		auto pTex = (IDirect3DTexture9*)texture;
 		D3DLOCKED_RECT rcLocked;
@@ -87,10 +87,10 @@ public:
 private:
 	IDirect3DDevice9* _dev;
 	bool _b32;
-	ck::color _transparent;
+	ckf::color _transparent;
 };
 
-ck::Font& CFont::get()
+ckf::File& CFont::get()
 {
 	return _fnt;
 }
@@ -113,7 +113,7 @@ bool CFont::valid() const {
 	return _fnt.valid();
 }
 
-const ck::Font::Header& CFont::header() const
+const ckf::Header& CFont::header() const
 {
 	return _fnt.header();
 }
@@ -134,7 +134,7 @@ uint32_t CFont::pageSize() const
 	return _pageSize;
 }
 
-const CFont::CharList& CFont::chrs() const
+const CFont::CharArray& CFont::chrs() const
 {
 	return _chrs;
 }
@@ -174,9 +174,9 @@ const CFont::Char& CFont::c(char32_t c) const
 }
 
 template<typename C>
-inline CFont::CharPtrList __cs(const CFont& f, const C* str)
+inline CFont::CharPtrArray __cs(const CFont& f, const C* str)
 {
-	CFont::CharPtrList ret;
+	CFont::CharPtrArray ret;
 	if (!str)
 		return ret;
 	const auto len = std::char_traits<C>::length(str);
@@ -187,7 +187,7 @@ inline CFont::CharPtrList __cs(const CFont& f, const C* str)
 	return ret;
 }
 
-CFont::CharPtrList CFont::cs(const char32_t* cstr) const
+CFont::CharPtrArray CFont::cs(const char32_t* cstr) const
 {
 	return __cs<char32_t>(*this,cstr);
 }
@@ -205,9 +205,9 @@ bool CFont::load(IDirect3DDevice9* dev)
 		size = 512;
 	_pageSize = size;
 
-	ck::FontTexture ft;
+	ckf::Texture ft;
 	FTC ftc(size, dev);
-	if (!ftc.start(_fnt, ft))
+	if (!ftc.create(_fnt, ft))
 		return false;
 
 	clear();
@@ -253,7 +253,7 @@ CFont* CFontDrawer::font() const {
 	return _fnt;
 }
 
-void CFontDrawer::setColor(ck::color color)
+void CFontDrawer::setColor(ckf::color color)
 {
 	_color = to_d3dcolor(color);
 }
@@ -278,7 +278,7 @@ void CFontDrawer::endDraw()
 	_dev->SetRenderState(D3DRS_ZWRITEENABLE, _state.zWriteeable);
 }
 
-ck::FontDrawer::CharPtrList CFontDrawer::cs(const wchar_t* text)
+ckf::CharPtrArray CFontDrawer::cs(const wchar_t* text)
 {
 	std::u32string u32;
 	ck::Text::u16to32(u32, text);
@@ -286,8 +286,8 @@ ck::FontDrawer::CharPtrList CFontDrawer::cs(const wchar_t* text)
 	return { chrs.begin(),chrs.end() };
 }
 
-ck::FontDrawer::Box CFontDrawer::draw(
-	const CharPtrList& chrs, bool measure,
+ckf::Box CFontDrawer::draw(
+	const CharPtrArray& chrs, bool measure,
 	int x, int y, int w, int h,
 	const Options& opts
 ) const
@@ -304,7 +304,7 @@ ck::FontDrawer::Box CFontDrawer::draw(
 
 void CFontDrawer::drawBackground(
 	const Box& box,
-	ck::color color
+	ckf::color color
 )
 {
 	if (!_tex_bkg)

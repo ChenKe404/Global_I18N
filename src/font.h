@@ -1,73 +1,78 @@
 #ifndef MY_FONT_H
 #define MY_FONT_H
 
-#include <ckfont/font_texture.h>
+#include <ckfont/texture.h>
 #include <ckfont/drawer.h>
 #include <d3d9.h>
+
+namespace ckf = ck::font;
+using Box = ckf::Box;
 
 struct ID3DXSprite;
 
 class CFont
 {
 public:
-	using Char = ck::FontTexture::Char;
-	using CharList = std::vector<Char>;
-	using CharPtrList = std::vector<const Char*>;
+	using Char = ckf::Texture::Char;
+	using CharArray = std::vector<Char>;
+	using CharPtrArray = std::vector<const Char*>;
 public:
-	ck::Font& get();
+	ckf::File& get();
 
 	bool open(const char* filename,IDirect3DDevice9*dev);
 	bool load(const uint8_t* buf,size_t size,IDirect3DDevice9*dev);
 	bool valid() const;
-	const ck::Font::Header& header() const;
+	const ckf::Header& header() const;
 	void clear();
 	uint32_t pageSize() const;
-	const CharList& chrs() const;
+	const CharArray& chrs() const;
 	const std::vector<IDirect3DTexture9*>& pages() const;
 
 	int id(char32_t) const;
 
 	const Char& c(char32_t) const;
-	CharPtrList cs(const char32_t*) const;
-	CharPtrList cs(const std::u32string& s) const {
+	CharPtrArray cs(const char32_t*) const;
+	CharPtrArray cs(const std::u32string& s) const {
 		return cs(s.c_str());
 	}
 private:
 	bool load(IDirect3DDevice9* dev);
 private:
-	ck::Font _fnt;
+	ckf::File _fnt;
 
-	CharList _chrs;
+	CharArray _chrs;
 	uint32_t _pageSize;	// 纹理尺寸, 正方形宽度
 	std::unordered_map<char32_t, Char*> _map;
 	std::vector<IDirect3DTexture9*> _pages;
 	friend class CFontDrawer;
 };
 
-class CFontDrawer : ck::FontDrawer
+class CFontDrawer : ckf::Drawer
 {
-	using super = ck::FontDrawer;
+	using super = ckf::Drawer;
+public:
+	using CharPtrArray = ckf::CharPtrArray;
 public:
 	bool ready() const;
 	bool initialize(IDirect3DDevice9* device);
 	void setFont(CFont* fnt);
 	CFont* font() const;
-	void setColor(ck::color color);
+	void setColor(ckf::color color);
 	bool beginDraw();
 	void endDraw();
-	CharPtrList cs(const wchar_t* text);
+	CharPtrArray cs(const wchar_t* text);
 	Box draw(
-		const CharPtrList& chrs, bool measure,
+		const CharPtrArray& chrs, bool measure,
 		int x, int y, int w = -1, int h = -1,
 		const Options& opts = {}
 	) const;
 	void drawBackground(
 		const Box& box,
-		ck::color color = ck::argb(0xFF, 0, 0, 0)
+		ckf::color color = ckf::argb(0xFF, 0, 0, 0)
 	);
 private:
 	void perchar(int x, int y, const CFont::Char* chr, IDirect3DTexture9* tex) const;
-	inline void perchar(int x, int y, const ck::Font::Char* chr, const ck::Font::DataPtr& d) const override {
+	inline void perchar(int x, int y, const ckf::Char* chr, const ckf::DataPtr& d) const override {
 		auto c = (CFont::Char*)chr;
 		perchar(x, y, c, _fnt->_pages[c->page]);
 	}
