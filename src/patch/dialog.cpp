@@ -12,6 +12,16 @@ void on_dlg_setting_init(HWND hDlg);
 void on_dlg_setting_ok(HWND hDlg);
 void on_restore_default(HWND hDlg);
 
+HBITMAP read_bitmap(const void* buf) {
+	auto hdr = (BITMAPFILEHEADER*)buf;
+	BITMAPINFO* pBMI = (BITMAPINFO*)((BYTE*)buf + sizeof(BITMAPFILEHEADER));
+	void* pBits = (BYTE*)buf + hdr->bfOffBits;
+	HDC hdc = GetDC(NULL);
+	HBITMAP hBitmap = CreateDIBitmap(hdc, &pBMI->bmiHeader, CBM_INIT, pBits, pBMI, DIB_RGB_COLORS);
+	ReleaseDC(NULL, hdc);
+	return hBitmap;
+}
+
 WPARAM __stdcall patch_proc_start(HWND, UINT, WPARAM, LPARAM);
 DEF_HOOK(0x0041A6A0, patch_proc_start, false, H_patch_proc_start)
 WPARAM __stdcall patch_proc_start(HWND hDlg, UINT msg, WPARAM wParam, LPARAM lParam) {
@@ -21,9 +31,11 @@ WPARAM __stdcall patch_proc_start(HWND hDlg, UINT msg, WPARAM wParam, LPARAM lPa
 		auto item = GetDlgItem(hDlg, 1042);
 		if (item)
 		{
-			auto path = g_loc_dir + "startup.bmp";
-			auto bmp = (HBITMAP)LoadImageA(NULL, path.c_str(), IMAGE_BITMAP, 0, 0, LR_LOADFROMFILE);
-			if (bmp) SendMessage(item, STM_SETIMAGE, (WPARAM)IMAGE_BITMAP, (LPARAM)bmp);
+			auto dat = g_zip_loc.read("startup.bmp");
+			if (dat) {
+				auto bmp = read_bitmap(dat.get());
+				if (bmp) SendMessage(item, STM_SETIMAGE, (WPARAM)IMAGE_BITMAP, (LPARAM)bmp);
+			}
 		}
 	}
 	return ret;

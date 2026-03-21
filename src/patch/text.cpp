@@ -105,6 +105,10 @@ static int __cdecl patch_swprintf3(wchar_t* buf, wchar_t* fmt, cwstr name) {
     return swprintf(buf, fmt, name);
 }
 
+static int __cdecl patch_snprintf(wchar_t* Buffer, const size_t BufferCount, const char* const Format, cwstr a4, double a5) {
+    return _snwprintf(Buffer, 15, L"%s:%.2f", a4, a5);
+}
+
 template<int N>
 static wchar_t* __cdecl patch_ansi2wide(wchar_t* a1, cwstr str) {
     wcscpy_s(a1, N, str);
@@ -146,7 +150,7 @@ void patch_text() {
     write_call(0x004FC717, patch_ansi2wide<22>);
 
     // GetRoleName2
-    auto fp1 = whatever_cast<void*>(&Fetch::GetRoleName2);
+    auto fp1 = whatever_cast<void*>(&Fetch::GetRoleName2); 
     write_call(0x0041D7B5, fp1);
     write_call(0x0041D7C0, patch_ansi2wide<16>);
 
@@ -167,6 +171,9 @@ void patch_text() {
 
     write_op<OP_PUSH_32>(0x011A9345, fp1);
     write_jmp(0x011A9363, patch_swprintf2);    // 暗杀奖励 : xx
+
+    write_call(0x00455215, patch_snprintf);    // 锁定中 (格式化)
+    write_call(0x00455244, 0x00536A48); // 锁定中 (DrawStringA换成DrawStringW)
 
     
     //write_call(0x0118DAD8, fp); // 载入任务时读取

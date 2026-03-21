@@ -6,7 +6,9 @@
 
 extern Re_CSpriteRender* g_srdr_font_s;
 extern Re_CSpriteRender* g_srdr_font_m;
+extern Re_CSpriteRender* g_srdr_font_m_hi;
 extern Re_CSpriteRender* g_srdr_font_l;
+extern Re_CSpriteRender* g_srdr_font_l_hi;
 
 struct Re_TextRender : public CTextRender
 {
@@ -54,8 +56,12 @@ struct Re_TextRender : public CTextRender
 			_fnt = g_srdr_font_s->_fnt;
 		else if (render == g_srdr_font_m)
 			_fnt = g_srdr_font_m->_fnt;
+		else if (render == g_srdr_font_m_hi)
+			_fnt = g_srdr_font_m_hi->_fnt;
 		else if (render == g_srdr_font_l)
 			_fnt = g_srdr_font_l->_fnt;
+		else if (render == g_srdr_font_l_hi)
+			_fnt = g_srdr_font_l_hi->_fnt;
 
 		auto ret = H_Bind(this, render, chStart, chEnd, nDefaultWidth, nSpacing, bIsHiFont);
 		if (_fnt) {

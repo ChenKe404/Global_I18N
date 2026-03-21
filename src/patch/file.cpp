@@ -1,4 +1,5 @@
 #include "game/definitions.h"
+#include "game/file/FileCache2.h"
 #include <hack/hook.h>
 
 /*
@@ -105,6 +106,55 @@ static void patch_CopyWideToAnsi() {
 	}
 }
 
+inline FILE* load_file(const std::string& filename) {
+	auto path = g_loc_dir + filename;
+	// 优先从本地化目录打开
+	// 因为编译器版本差异, 必须使用游戏内标准库实现
+	auto hf = fopen_h(path.c_str(), "rb");
+	if (!hf)
+	{
+		path = g_res_dir + filename;
+		hf = fopen_h(path.c_str(), "rb");
+	}
+	return hf;
+}
+
+struct Re_CFileCache2 : public CFileCache2
+{
+	BOOL Open(const char* lpName) {
+		std::string name = lpName;
+		std::replace(name.begin(), name.end(), '\\', '/');
+		auto pos = name.rfind('/');
+		if (pos != name.npos)
+			name = name.substr(pos + 1);
+		std::transform(name.begin(), name.end(), name.begin(), ::toupper);
+		if (name.find("C04_INT_OPT0") != name.npos)
+			int a = 0;
+
+		FILE* hf = nullptr;
+		if (is_wide_screen())	// 加载适用宽屏的文件
+			hf = load_file("wide_" + name);
+		if (!hf)	// 加载通用的文件
+			hf = load_file(name);
+		if (hf)
+		{
+			this->nFlag = 0;
+			this->file = hf;
+			this->field_20 = 0;
+			this->field_1C = 0;
+			this->field_10 = 0;
+			this->field_2C = 0x7FFFFFFF;
+			this->field_28 = 0;
+			this->field_24 = 0;
+			this->field_14 = 0;
+			return TRUE;
+		}
+
+		return H_Open(this, lpName);
+	}
+	DEF_HOOKMEM(0x005214AE, &Re_CFileCache2::Open, false, H_Open)
+};
+
 void patch_file() {
 	using namespace ck;
 	//write_jmp(0x00521654, patch_StrHash);
@@ -120,4 +170,6 @@ void patch_file() {
 	write_op<OP_PUSH_32>(0x00413C6D, My_CopyAnsiToWide<32>);	// 具体多少容量不清楚, 应该有32个字符
 	// 确定保存后转换为本地多字节
 	write_jmp(0x0119B321, patch_CopyWideToAnsi);
+
+	Re_CFileCache2::H_Open.hook();
 }

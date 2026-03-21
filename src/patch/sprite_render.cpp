@@ -8,11 +8,15 @@
 
 CFont g_font_s;
 CFont g_font_m;
+CFont g_font_m_hi;
 CFont g_font_l;
+CFont g_font_l_hi;
 
 Re_CSpriteRender* g_srdr_font_s = nullptr;
 Re_CSpriteRender* g_srdr_font_m = nullptr;
+Re_CSpriteRender* g_srdr_font_m_hi = nullptr;
 Re_CSpriteRender* g_srdr_font_l = nullptr;
+Re_CSpriteRender* g_srdr_font_l_hi = nullptr;
 
 inline double normalize(int x, int width) {
 	return(double)x / (1.0 / width + width) + 1.0 / (width + width);
@@ -33,24 +37,36 @@ BOOL Re_CSpriteRender::Load(const char* lpName, int nFlag, int a4, int a5, int a
 		return true;
 	};
 
+	const auto res_small = g_height < 768;
+
 	const char* name = 0;
-	if (equal(lpName, "FONT_S")) {
-		name = "font_s";
+	if (equal(lpName, "FONT_S.img")) {
+		name = res_small ? "font_s_lo" : "font_s";
 		_fnt = &g_font_s;
 		g_srdr_font_s = this;
 	}
-	else if (equal(lpName, "FONT_M")) {
-		name = "font_s";
+	else if (equal(lpName, "FONT_M.img")) {
+		name = res_small ? "font_s" : "font_m";
 		_fnt = &g_font_m;
 		g_srdr_font_m = this;
 	}
-	else if (equal(lpName, "FONT_L")) {
+	else if (equal(lpName, "FONT_M_HR.img")) {
+		name = res_small ? "font_m" : "font_m_hi";
+		_fnt = &g_font_m_hi;
+		g_srdr_font_m_hi = this;
+	}
+	else if (equal(lpName, "FONT_L.img")) {
+		name = res_small ? "font_m" : "font_l";
 		_fnt = &g_font_l;
-		name = "font_s";
 		g_srdr_font_l = this;
 	}
+	else if (equal(lpName, "FONT_L_HR.img")) {
+		name = res_small ? "font_l" : "font_l_hi";
+		_fnt = &g_font_l_hi;
+		g_srdr_font_l_hi = this;
+	}
 	else {
-		name = "font_s";
+		name = "font_m";
 		_fnt = &g_font_m;
 		g_srdr_font_m = this;
 	}

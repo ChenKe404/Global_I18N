@@ -36,3 +36,7 @@ DEF_IMP(void __cdecl DoFree(
 DEF_IMP(void* __cdecl DoAllocate1(
 	int a1, int a2
 ), 0x005A1E10);
+
+DEF_IMP(FILE* __cdecl fopen_h(
+	const char*, const char* mode
+), 0x006A7F10)

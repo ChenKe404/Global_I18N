@@ -8,6 +8,7 @@ int __cdecl StrHash(const char* a1);
 void* __cdecl DoAllocate(int Size, int a2);
 void __cdecl DoFree(void* Block);
 void* __cdecl DoAllocate1(int a1, int a2);
+FILE* __cdecl fopen_h(const char* lpFileName, const char* mode);
 
 template<typename T>
 T* Allocate(size_t count, size_t a2) {
