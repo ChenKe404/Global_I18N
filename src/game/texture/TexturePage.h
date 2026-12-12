@@ -20,6 +20,8 @@ struct CTexturePage
 	BOOL bFlag;
 	int field_30;
 	int field_34;
+
+	void ReadTextureSize();
 };
 
 struct ListNode_CTexturePage

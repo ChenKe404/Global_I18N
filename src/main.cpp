@@ -18,6 +18,7 @@ ck::Text g_text;
 bool g_english = true;
 HINSTANCE g_hInstance;
 decltype(g_cfg) g_cfg;
+metadata g_metadata;
 
 static LONG WINAPI _UnhandledExceptionFilter_(PEXCEPTION_POINTERS pExceptionInfo)
 {
@@ -101,6 +102,21 @@ void load_config() {
     }
 }
 
+bool query_file(std::string& out, const char* name) {
+    auto is_file = [](const std::string& path) { return fs::exists(path) && !fs::is_directory(path); };
+    out = g_loc_dir + "wide_" + name;
+    if (is_file(out))
+        return true;
+    out = g_loc_dir + name;
+    if (is_file(out))
+        return true;
+    out = g_res_dir + "wide_" + name;
+    if (is_file(out))
+        return true;
+    out = g_res_dir + name;
+    return is_file(out);
+}
+
 void get_module_dir() {
     if (!g_module_dir.empty())
         return;
@@ -131,6 +147,7 @@ extern "C" BOOL WINAPI DllMain(
         g_english = equalnc(g_cfg.loc.c_str(), "en-us");
 
         g_loc_dir = g_res_dir + g_cfg.loc + "/";
+        g_metadata.load(g_res_dir + "/metadata.ini");
         // 非英语时加载资源, 资源加载失败则可选从英语启动
         if (!g_english && !init_resource())
         {

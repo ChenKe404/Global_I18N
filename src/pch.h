@@ -14,9 +14,12 @@
 #include <algorithm>
 #include <cktext/text.h>
 #include <hack/patch.h>
+#include <filesystem>
 #include "font.h"
 #include "zip.h"
+#include "metadata.h"
 #include "common.hpp"
+namespace fs = std::filesystem;
 
 extern std::string g_module_dir;    // 麦模块目录
 extern std::string g_res_dir;       // 资源目录
@@ -42,11 +45,14 @@ extern struct {
 	int smaa_type = 2;
 	std::string loc = "en-us";
 } g_cfg;
+extern metadata g_metadata;
 
 using cstr = const char*;
 using cwstr = const wchar_t*;
 
 extern void load_config();
+
+bool query_file(std::string& out, const char* name);
 
 inline bool is_wide_screen() {
 	auto v1 = int(((float)g_width / g_height) * 10) / 10.f;

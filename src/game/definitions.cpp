@@ -12,6 +12,8 @@ CTextureManager*& g_mgr_texture = make_global<CTextureManager*>(0x00761084);
 CTextRender*& g_trdr_s = make_global<CTextRender*>(0x00727C50);
 CTextRender*& g_trdr_m = make_global<CTextRender*>(0x00727C54);
 CTextRender*& g_trdr_l = make_global<CTextRender*>(0x00727C58);
+float& g_fTexWidth = make_global<float>(0x006FE6CC);
+float& g_fTexHeight = make_global<float>(0x006FE6D0);
 
 DEF_IMP(double __cdecl XtoU(
 	int
