@@ -1,8 +1,0 @@
-# Control: The uploaded data is broken into two parts.
-% 0.000000 : 48.697175
-> 指挥: 上传的数据被分为了两部分
-
-# Control: We need both parts before we can decrypt it.
-% 54.368294 : 100.000000
-> 指挥: 我们必须全部拿到才能进行解密
-

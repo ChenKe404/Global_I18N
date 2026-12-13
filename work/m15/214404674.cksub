@@ -1,8 +1,0 @@
-# Control: The door is locked.
-% 0.000000 : 35.735736
-> 指挥: 这门锁上了
-
-# Control: Try and find a key card.
-% 47.232947 : 100.000000
-> 指挥: 尝试找到钥匙卡
-
