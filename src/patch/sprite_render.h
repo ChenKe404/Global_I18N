@@ -13,14 +13,11 @@ struct Re_CSpriteRender : public CSpriteRender
 		void* a1,
 		void* a2,
 		void* a3
-	);
-	/*
-	Re_CSpriteRender* constructor1(
-		void* a1,
-		void* a2,
-		void* a3
-	);
-	*/
+	) {
+		H_constructor(this, a1, a2, a3);
+		_fnt = nullptr;
+		return this;
+	}
 	DEF_HOOKMEM(0x005437C2, &Re_CSpriteRender::constructor, false, H_constructor)
 
 	BOOL Load(

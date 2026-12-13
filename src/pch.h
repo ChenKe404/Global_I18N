@@ -17,7 +17,6 @@
 #include <filesystem>
 #include "font.h"
 #include "zip.h"
-#include "metadata.h"
 #include "common.hpp"
 namespace fs = std::filesystem;
 
@@ -45,7 +44,6 @@ extern struct {
 	int smaa_type = 2;
 	std::string loc = "en-us";
 } g_cfg;
-extern metadata g_metadata;
 
 using cstr = const char*;
 using cwstr = const wchar_t*;
